@@ -38,6 +38,83 @@ const esc = value => String(value)
 
 const format = (template, values) => template.replace(/\{(\w+)\}/g, (_, key) => values[key] ?? `{${key}}`)
 
+// Literal carriage returns are normalized by the HTML parser; character references are not.
+const escDescription = value => esc(value).replaceAll('\r', '&#13;')
+
+export function renderDescription(description, annotations, context = 'description') {
+  if (!Array.isArray(annotations)) throw new Error(`${context}: annotations must be an array`)
+  const ranges = []
+  for (const annotation of annotations) {
+    if (!annotation || typeof annotation !== 'object' || Array.isArray(annotation)) {
+      throw new Error(`${context}: annotation must be an object`)
+    }
+    for (const key of Object.keys(annotation)) {
+      if (!['text', 'lang', 'occurrence'].includes(key)) throw new Error(`${context}: unknown annotation property ${key}`)
+    }
+    const { text, lang, occurrence } = annotation
+    if (typeof text !== 'string' || text.length === 0) throw new Error(`${context}: annotation text must be a nonempty string`)
+    if (typeof lang !== 'string' || !lang) throw new Error(`${context}: invalid language tag`)
+    try {
+      Intl.getCanonicalLocales(lang)
+    } catch {
+      throw new Error(`${context}: invalid language tag ${JSON.stringify(lang)}`)
+    }
+    if (occurrence !== undefined && (!Number.isSafeInteger(occurrence) || occurrence < 0)) {
+      throw new Error(`${context}: occurrence must be a nonnegative integer`)
+    }
+    const matches = []
+    for (let start = description.indexOf(text); start !== -1; start = description.indexOf(text, start + 1)) {
+      matches.push(start)
+    }
+    if (!matches.length) throw new Error(`${context}: annotation text ${JSON.stringify(text)} has no match`)
+    if (occurrence !== undefined && occurrence >= matches.length) {
+      throw new Error(`${context}: occurrence ${occurrence} is out of range for ${JSON.stringify(text)}`)
+    }
+    for (const start of occurrence === undefined ? matches : [matches[occurrence]]) {
+      const end = start + text.length
+      const splitsPair = index => index > 0 && index < description.length
+        && description.charCodeAt(index - 1) >= 0xD800 && description.charCodeAt(index - 1) <= 0xDBFF
+        && description.charCodeAt(index) >= 0xDC00 && description.charCodeAt(index) <= 0xDFFF
+      if (splitsPair(start) || splitsPair(end)) throw new Error(`${context}: annotation splits a Unicode character`)
+      ranges.push({ start, end, lang })
+    }
+  }
+  ranges.sort((a, b) => a.start - b.start || a.end - b.end)
+  const merged = []
+  for (const range of ranges) {
+    const previous = merged.at(-1)
+    if (previous && range.start < previous.end) throw new Error(`${context}: overlapping annotations`)
+    if (previous && range.start === previous.end && range.lang === previous.lang) previous.end = range.end
+    else merged.push({ ...range })
+  }
+  let offset = 0
+  let html = ''
+  for (const range of merged) {
+    html += escDescription(description.slice(offset, range.start))
+    html += `<span lang="${esc(range.lang)}">${escDescription(description.slice(range.start, range.end))}</span>`
+    offset = range.end
+  }
+  return html + escDescription(description.slice(offset))
+}
+
+function descriptionHtml() {
+  return new Map(locales.map(({ code }) => {
+    const path = join(root, `content/description-languages/${code}.json`)
+    const annotations = JSON.parse(readFileSync(path, 'utf8'))
+    if (!annotations || typeof annotations !== 'object' || Array.isArray(annotations)) {
+      throw new Error(`${code}: description annotations must be an object`)
+    }
+    for (const id of Object.keys(annotations)) {
+      if (!ids.has(id)) throw new Error(`${code}: unknown entry ${id} in description annotations`)
+    }
+    const descriptions = new Map(entries.map(entry => [
+      entry.id,
+      renderDescription(t(code, `entries.${entry.id}.description`), Object.hasOwn(annotations, entry.id) ? annotations[entry.id] : [], `${code}:${entry.id}`),
+    ]))
+    return [code, descriptions]
+  }))
+}
+
 // The intended and misread strings are often in the sign's own language, not
 // the page language. Declaring it lets the browser pick the right CJK face.
 const sampleLang = (value, entry) => {
@@ -108,7 +185,7 @@ ${ogAlternates}
 <link rel="stylesheet" href="${prefix}style.css">`
 }
 
-function card(entry, locale) {
+function card(entry, locale, descriptions) {
   const code = locale.code
   const tags = [entry.language, entry.kind]
   const tagsHtml = tags
@@ -140,7 +217,7 @@ ${image}
 <div class="tags">${tagsHtml}</div>
 <h3 lang="${entry.titleLang}">${esc(entry.title)}</h3>
 <div class="direction"><span class="dir"><span>${esc(t(code, 'labels.intended'))}</span><b${langAttr(intended, 'intended', entry, code)}>${esc(intended)}</b></span><span class="dir-arrow">→</span><span class="dir"><span>${esc(t(code, 'labels.misread'))}</span><b${langAttr(misread, 'misread', entry, code)}>${esc(misread)}</b></span></div>
-<p>${esc(t(code, `entries.${entry.id}.description`))}</p>
+<p>${descriptions.get(code).get(entry.id)}</p>
 <div class="card-footer"><span>${credit}</span>${reading}</div>
 </div>
 </article>`
@@ -179,7 +256,7 @@ function localePrefix(code) {
   return code === 'en' ? '' : '../'
 }
 
-function page(locale) {
+function page(locale, descriptions) {
   const prefix = localePrefix(locale.code)
   const code = locale.code
   const kindCounts = Object.fromEntries(kindKeys.map(key => [
@@ -220,7 +297,7 @@ ${sponsorButton(code, prefix, 'topbar')}
 </div>
 </div>
 <div class="cards">
-${entries.map(entry => card(entry, locale)).join('\n')}
+${entries.map(entry => card(entry, locale, descriptions)).join('\n')}
 </div>
 <div class="cards-sentinel" aria-hidden="true" hidden></div>
 <p class="gallery-status sr-only" role="status" aria-live="polite" data-template="${esc(t(code, 'gallery.status'))}"></p>
@@ -256,13 +333,18 @@ function webManifest(locale) {
   }, null, 2)}\n`
 }
 
-for (const locale of locales) {
-  const dir = join(root, locale.path)
-  mkdirSync(dir, { recursive: true })
+function build() {
+  const descriptions = descriptionHtml()
+  for (const locale of locales) {
+    const dir = join(root, locale.path)
+    mkdirSync(dir, { recursive: true })
 
-  writeFileSync(join(dir, 'index.html'), page(locale))
-  console.log(`wrote ${locale.path || './'}index.html`)
+    writeFileSync(join(dir, 'index.html'), page(locale, descriptions))
+    console.log(`wrote ${locale.path || './'}index.html`)
 
-  writeFileSync(join(dir, 'site.webmanifest'), webManifest(locale))
-  console.log(`wrote ${locale.path || './'}site.webmanifest`)
+    writeFileSync(join(dir, 'site.webmanifest'), webManifest(locale))
+    console.log(`wrote ${locale.path || './'}site.webmanifest`)
+  }
 }
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) build()

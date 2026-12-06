@@ -1,0 +1,85 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { cpSync, mkdtempSync, mkdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { dirname, join, resolve } from 'node:path'
+import { spawnSync } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
+import { renderDescription } from './build.mjs'
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+
+test('renders every occurrence or a selected zero-based occurrence', () => {
+  assert.equal(renderDescription('hi hi hi', [{ text: 'hi', lang: 'ja' }]), '<span lang="ja">hi</span> <span lang="ja">hi</span> <span lang="ja">hi</span>')
+  assert.equal(renderDescription('hi hi hi', [{ text: 'hi', lang: 'ja', occurrence: 1 }]), 'hi <span lang="ja">hi</span> hi')
+  assert.throws(() => renderDescription('hi hi', [{ text: 'hi', lang: 'ja', occurrence: 2 }]), /out of range/)
+  assert.throws(() => renderDescription('hi', [{ text: 'hi', lang: 'ja', occurrence: -1 }]), /nonnegative integer/)
+})
+
+test('rejects overlapping annotations, including overlapping repeated matches', () => {
+  assert.throws(() => renderDescription('abcdef', [{ text: 'abc', lang: 'ja' }, { text: 'cde', lang: 'ko' }]), /overlapping/)
+  assert.throws(() => renderDescription('aaa', [{ text: 'aa', lang: 'ja' }]), /overlapping/)
+  assert.equal(renderDescription('aaa', [{ text: 'aa', lang: 'ja', occurrence: 1 }]), 'a<span lang="ja">aa</span>')
+  assert.equal(renderDescription('abcd', [{ text: 'cd', lang: 'ko' }, { text: 'ab', lang: 'ja' }]), '<span lang="ja">ab</span><span lang="ko">cd</span>')
+  assert.equal(renderDescription('abcd', [{ text: 'cd', lang: 'ja' }, { text: 'ab', lang: 'ja' }]), '<span lang="ja">abcd</span>')
+})
+
+test('rejects missing and empty text and malformed annotation lists', () => {
+  assert.throws(() => renderDescription('hello', [{ text: 'no', lang: 'ja' }]), /no match/)
+  assert.throws(() => renderDescription('hello', [{ text: '', lang: 'ja' }]), /nonempty/)
+  assert.throws(() => renderDescription('hello', [{ lang: 'ja' }]), /nonempty/)
+  assert.throws(() => renderDescription('hello', [{ text: 'hello', lang: 'ja', occurence: 0 }]), /unknown annotation property/)
+  assert.throws(() => renderDescription('hello', null), /must be an array/)
+})
+
+test('validates BCP 47 language tags and escapes all description text', () => {
+  assert.throws(() => renderDescription('hello', [{ text: 'hello', lang: 'en" onmouseover="x' }]), /invalid language tag/)
+  assert.throws(() => renderDescription('hello', [{ text: 'hello', lang: 'not_a_tag' }]), /invalid language tag/)
+  assert.throws(() => renderDescription('hello', [{ text: 'hello' }]), /invalid language tag/)
+  assert.equal(renderDescription('<b> & "hi" </b>', [{ text: '& "hi"', lang: 'zh-Hans' }]), '&lt;b&gt; <span lang="zh-Hans">&amp; &quot;hi&quot;</span> &lt;/b&gt;')
+  assert.equal(renderDescription('<img src=x>', []), '&lt;img src=x&gt;')
+  assert.equal(renderDescription('a\r\nb', [{ text: '\r\n', lang: 'en' }]), 'a<span lang="en">&#13;\n</span>b')
+  assert.throws(() => renderDescription('A😀B', [{ text: '\ud83d', lang: 'ja' }]), /splits a Unicode character/)
+  assert.throws(() => renderDescription('A😀B', [{ text: '\ude00', lang: 'ja' }]), /splits a Unicode character/)
+  assert.equal(renderDescription('A😀B', [{ text: '😀', lang: 'ja' }]), 'A<span lang="ja">😀</span>B')
+})
+
+test('build requires annotation files, renders curated descriptions, and rejects unknown entries before writing', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'description-languages-'))
+  try {
+    mkdirSync(join(dir, 'scripts'))
+    mkdirSync(join(dir, 'content'))
+    cpSync(join(root, 'scripts/build.mjs'), join(dir, 'scripts/build.mjs'))
+    cpSync(join(root, 'content/entries.json'), join(dir, 'content/entries.json'))
+    cpSync(join(root, 'locales'), join(dir, 'locales'), { recursive: true })
+    const run = () => spawnSync(process.execPath, [join(dir, 'scripts/build.mjs')], { encoding: 'utf8' })
+    const withoutFiles = run()
+    assert.notEqual(withoutFiles.status, 0)
+    const entry = JSON.parse(readFileSync(join(dir, 'content/entries.json'), 'utf8'))[0]
+    const description = JSON.parse(readFileSync(join(dir, 'locales/en.json'), 'utf8')).entries[entry.id].description
+    const text = description.slice(0, 3)
+    const annotationDir = join(dir, 'content/description-languages')
+    mkdirSync(annotationDir)
+    const localeFiles = ['en', 'ja', 'zh-Hans', 'ko'].map(locale => join(annotationDir, `${locale}.json`))
+    for (const path of localeFiles) writeFileSync(path, '{}')
+    for (const path of localeFiles) {
+      unlinkSync(path)
+      writeFileSync(join(dir, 'index.html'), 'unchanged')
+      assert.notEqual(run().status, 0, `missing ${path} should fail`)
+      assert.equal(readFileSync(join(dir, 'index.html'), 'utf8'), 'unchanged')
+      writeFileSync(path, '{}')
+    }
+    writeFileSync(join(annotationDir, 'en.json'), JSON.stringify({ [entry.id]: [{ text, lang: 'ja', occurrence: 0 }] }))
+    const curated = run()
+    assert.equal(curated.status, 0, curated.stderr)
+    assert.ok(readFileSync(join(dir, 'index.html'), 'utf8').includes(renderDescription(description, [{ text, lang: 'ja', occurrence: 0 }])))
+    writeFileSync(join(annotationDir, 'ko.json'), JSON.stringify({ 'unknown-entry': [] }))
+    writeFileSync(join(dir, 'index.html'), 'unchanged')
+    const invalid = run()
+    assert.notEqual(invalid.status, 0)
+    assert.match(invalid.stderr, /unknown entry unknown-entry/)
+    assert.equal(readFileSync(join(dir, 'index.html'), 'utf8'), 'unchanged')
+  } finally {
+    rmSync(dir, { recursive: true, force: true })
+  }
+})

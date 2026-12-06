@@ -22,11 +22,14 @@ The favicon and app icons live in `assets/`, with `favicon.ico` at the root for 
 
 ```sh
 bun install
+bun run test
 bun run build
 bun run check
 ```
 
-`bun run build` writes the four HTML pages. `bun run check` runs [x18n](https://x18n.dev/) against the catalogues for missing, unused and invalid keys. `bun run verify` runs the check, rebuilds and fails when the committed pages are out of date. CI runs the same steps.
+`bun run build` writes the four HTML pages. `bun run check` runs [x18n](https://x18n.dev/) against the catalogues for missing, unused and invalid keys. `bun run verify` runs the tests and check, rebuilds and fails when the committed pages are out of date. CI runs the same steps.
+
+Foreign-language excerpts in descriptions are listed by entry in `content/description-languages/<locale>.json`. Each annotation has an exact `text` and a `lang`; it applies to every match unless a zero-based `occurrence` selects one. The build rejects missing or overlapping matches.
 
 ## Sponsor
 
