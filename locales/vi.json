@@ -192,7 +192,7 @@
       "misread": "Ngang, trái sang phải"
     },
     "yoyaku": {
-      "description": "Các tấm biển đọc ngang là ご予約 ở hàng trên và 受付中 ở hàng dưới; đọc dọc từng tấm lại thành ご受予付約中.",
+      "description": "Các tấm biển đọc ngang là ご予約 (“đặt chỗ”) ở hàng trên và 受付中 (“đang nhận”) ở hàng dưới; đọc dọc từng tấm lại thành ご受予付約中.",
       "alt": "Ba tấm biển đỏ gắn trên hàng rào, mỗi tấm xếp chồng hai chữ trắng",
       "intended": "Ngang, trái sang phải",
       "misread": "Dọc, trái sang phải"
@@ -222,7 +222,7 @@
       "misread": "666"
     },
     "noren": {
-      "description": "Rèm noren của quán lươn 小川菊 viết chữ うなぎ từ phải sang trái; đọc từ trái sang phải, chính các chữ kana ấy thành ぎなう.",
+      "description": "Rèm noren của quán lươn 小川菊 viết chữ うなぎ (“lươn”) từ phải sang trái; đọc từ trái sang phải, dãy kana ấy thành ぎなう.",
       "alt": "Rèm noren xanh đậm có chữ 小川菊 màu trắng bên trái và dòng kana ぎなう trải ngang",
       "intended": "Ngang, phải sang trái",
       "misread": "Ngang, trái sang phải"
@@ -234,7 +234,7 @@
       "misread": "Ngang, trái sang phải"
     },
     "florist": {
-      "description": "Biển tiệm hoa viết chữ ハナ từ phải sang trái nên dòng kana đọc thành ナハ—trong khi chữ FLORIST ngay phía trên lại chạy theo chiều thông thường.",
+      "description": "Biển tiệm hoa viết chữ ハナ (“hoa”) từ phải sang trái nên dòng kana đọc thành ナハ (“Naha”)—trong khi chữ FLORIST ngay phía trên lại chạy theo chiều thông thường.",
       "alt": "Biển treo màu xanh lá ghi FLORIST phía trên dòng kana ナハ và số điện thoại viết từ phải sang trái",
       "intended": "Ngang, phải sang trái",
       "misread": "Ngang, trái sang phải"
@@ -246,7 +246,7 @@
       "misread": "Ngang, trái sang phải"
     },
     "tenpura": {
-      "description": "Rèm noren của quán tempura viết 天婦羅 từ phải sang trái; đọc từ trái sang phải, ba chữ biến thành 羅婦天.",
+      "description": "Rèm noren của quán tempura viết chữ 天婦羅 (“tempura”) từ phải sang trái; đọc từ trái sang phải, các chữ Hán thành 羅婦天.",
       "alt": "Rèm noren tối màu in chữ 羅婦天 màu trắng phía trên mặt tiền gỗ của quán",
       "intended": "Ngang, phải sang trái",
       "misread": "Ngang, trái sang phải"
@@ -264,7 +264,7 @@
       "misread": "ンョ゛ハー"
     },
     "kaoliang": {
-      "description": "Nhãn chai cũ viết 特級高粱酒 từ phải sang trái, nên người đọc từ trái sang phải sẽ thấy 酒粱高級特; rượu Cao Lương Kim Môn đổi hướng chữ trên nhãn vào khoảng năm 1980.",
+      "description": "Nhãn chai cũ xếp chữ 特級高粱酒 (“rượu cao lương thượng hạng”) từ phải sang trái, nên đọc từ trái sang phải thành 酒粱高級特; nhãn rượu Kim Môn đổi chiều vào khoảng năm 1980.",
       "alt": "Chai rượu Cao Lương Kim Môn cũ có chữ trên nhãn đỏ chạy từ phải sang trái",
       "intended": "Ngang, phải sang trái",
       "misread": "Ngang, trái sang phải"
@@ -294,7 +294,7 @@
       "misread": "Lật gương"
     },
     "kitasenju": {
-      "description": "Biển ga mới của ga 北千住 in chữ 干 thay cho 千 nên thành 北干住, trong khi dòng phiên âm furigana bên dưới vẫn ghi đúng きたせんじゅ.",
+      "description": "Biển ga 北千住 (Kita-Senju) khi làm mới đã in nhầm chữ 干 (“khô”) thay cho chữ 千 (“nghìn”), thành 北干住 dù dòng phiên âm bên dưới vẫn ghi きたせんじゅ.",
       "alt": "Biển nhà ga ghi 北干住 với dòng furigana きたせんじゅ và Kita-senju bên dưới",
       "intended": "北千住",
       "misread": "北干住"
@@ -306,7 +306,7 @@
       "misread": "wifeあります"
     },
     "mataichi": {
-      "description": "Biển bãi đỗ xe của quán lươn うなぎの又一, nhưng tên quán 又一 được cách điệu đến mức trông như chữ katakana ヌー.",
+      "description": "Biển bãi đỗ xe của quán lươn うなぎの又一, nhưng tên quán 又一 được cách điệu đến mức trông như chữ katakana ヌー (“linh dương đầu bò”).",
       "alt": "Biển bãi đỗ xe của quán lươn có tên quán trông giống chữ katakana ヌー",
       "intended": "又一",
       "misread": "ヌー"
@@ -336,7 +336,7 @@
       "misread": "Sold Out"
     },
     "lunch": {
-      "description": "Băng rôn quảng cáo ランチ 1000円～ (bữa trưa từ 1000 yên); viết bằng chữ hiragana rồi bị gió thổi gấp nếp, chữ ら cong thành う, biến bữa trưa thành うんち (phân).",
+      "description": "Băng rôn quảng cáo ランチ 1000円～ (“bữa trưa từ 1.000 yên”); viết bằng chữ hiragana rồi bị gió thổi gấp nếp, chữ ら cong thành う, biến bữa trưa thành うんち (“phân”).",
       "alt": "Băng rôn trắng bay trong gió hiện chữ うんち phía trên số 0",
       "intended": "ランチ",
       "misread": "うんち"
@@ -348,7 +348,7 @@
       "misread": "理系直売所"
     },
     "irasshai": {
-      "description": "Cùng kiểu lộn mặt trên băng rôn cửa tiệm: lời chào いらっしゃいませ biến thành りさっしゃいまサ.",
+      "description": "Cùng kiểu lộn mặt trên băng rôn cửa tiệm: lời chào いらっしゃいませ (“xin chào quý khách”) biến thành りさっしゃいまサ.",
       "alt": "Băng rôn đỏ nhìn từ mặt sau với chữ kana lật gương đọc thành りさっしゃいまサ",
       "intended": "いらっしゃいませ",
       "misread": "りさっしゃいまサ"
@@ -420,7 +420,7 @@
       "misread": "No Fried Fish"
     },
     "menu-rhythm": {
-      "description": "Một quán trà đá (cha chaan teng) ở Du Ma Địa ghi thực đơn theo âm đọc: món 黑椒雞扒飯 biến thành 克召雞扒反, chỉ hiểu được khi đọc to bằng tiếng Quảng Đông.",
+      "description": "Một quán trà đá (cha chaan teng) ở Du Ma Địa ghi thực đơn theo âm đọc: món 黑椒雞扒飯 (“cơm gà tiêu đen”) biến thành 克召雞扒反, chỉ hiểu được khi đọc to bằng tiếng Quảng Đông.",
       "alt": "Thực đơn viết tay của quán trà đá ghi tên món theo cách đọc âm",
       "intended": "黑椒雞扒飯",
       "misread": "克召雞扒反"
@@ -516,7 +516,7 @@
       "misread": "关爱成年人"
     },
     "henan-beijing": {
-      "description": "Biển lối ra 出口 374 ghi 河北 và 南京, mỗi địa danh một dòng. Đọc dọc theo hai cột, bốn chữ ấy biến thành 河南 và 北京. Bức ảnh này là ảnh chỉnh sửa; tấm biển gốc không rõ ở đâu.",
+      "description": "Biển lối ra 出口 374 (“Lối ra 374”) ghi 河北 (Hà Bắc) và 南京 (Nam Kinh), mỗi địa danh một dòng. Đọc dọc theo hai cột, bốn chữ ấy biến thành 河南 (Hà Nam) và 北京 (Bắc Kinh). Bức ảnh này là ảnh chỉnh sửa; tấm biển gốc không rõ ở đâu.",
       "alt": "Biển cao tốc màu xanh lá 出口 374 ghi 河北 phía trên 南京, kèm mũi tên chỉ lên chếch sang phải",
       "intended": "Ngang, trái sang phải",
       "misread": "Đọc dọc"
@@ -576,7 +576,7 @@
       "misread": "ご迷惑をお願いします"
     },
     "unchi": {
-      "description": "Quán sườn cốt lết 豬排屋 bán các suất trưa 極上, 絶品中華 và 和風, nhưng mọi chữ ラ đều biến thành う: 極上うンチ, 絶品中華うンチ và 和風うンチ.",
+      "description": "Quán sườn cốt lết 豬排屋 bán các suất trưa (ランチ) 極上, 絶品中華 và 和風, nhưng mọi chữ ラ đều biến thành う—khiến bữa trưa thành うンチ (“phân”): 極上うンチ, 絶品中華うンチ và 和風うンチ.",
       "alt": "Biển hiệu màu đỏ ghi 美味 豬排屋 với ba dòng suất ăn trưa đều in thành うンチ",
       "intended": "ランチ",
       "misread": "うンチ"
@@ -618,13 +618,13 @@
       "misread": "咖喱肉片反"
     },
     "guzhang": {
-      "description": "Bị góp ý rằng chữ 壞咗 (“hư rồi”) trên giấy nhắn của nhân viên quá khẩu ngữ, quản lý liền sửa lại thành 固障—từ đúng cho sự cố phải là 故障.",
+      "description": "Bị góp ý rằng từ tiếng Quảng Đông 壞咗 (“hư rồi”) trên giấy nhắn nhân viên quá khẩu ngữ, quản lý liền sửa lại thành 固障—từ đúng cho sự cố phải là 故障.",
       "alt": "Mẩu giấy ghi 固障 dán trên quầy cửa hàng",
       "intended": "故障",
       "misread": "固障"
     },
     "wuxian": {
-      "description": "Biển tranh cử định viết 你＋台北 就是無限 (“Bạn + Đài Bắc là vô hạn”) nhưng treo lên lại thành 就無是限, đảo chỗ chữ 是 và 無 khiến khẩu hiệu không còn nghĩa.",
+      "description": "Biển tranh cử định viết 你＋台北 就是無限 (“Bạn + Đài Bắc là vô hạn”) nhưng treo lên lại thành 就無是限, đảo chỗ chữ 是 và 無 khiến khẩu hiệu mất nghĩa.",
       "alt": "Biển tranh cử ghi 台北 就無是限, được khoanh đỏ",
       "intended": "就是無限",
       "misread": "就無是限"
@@ -714,13 +714,13 @@
       "misread": "らロひレ"
     },
     "dumpling-menu": {
-      "description": "Bảng 新增：水饺 liệt kê bốn loại nhân sủi cảo—猪肉大葱, 猪肉芹菜, 猪肉香菇 và 韭菜鸡蛋—cùng món 炒方便面, xếp thành năm hàng, mỗi hàng bốn chữ. Đọc dọc từng cột sẽ gom mỗi món một chữ thành 葱菜菇蛋面, 大芹香鸡便, 肉肉肉菜方 và 猪猪猪韭炒.",
+      "description": "Bảng 新增：水饺 (“Món mới: sủi cảo”) liệt kê bốn loại nhân—猪肉大葱 (thịt heo hành lá), 猪肉芹菜 (thịt heo cần tây), 猪肉香菇 (thịt heo nấm hương) và 韭菜鸡蛋 (hẹ trứng)—cùng món 炒方便面 (mì gói xào), xếp thành năm hàng bốn chữ. Đọc dọc từng cột sẽ thành 葱菜菇蛋面, 大芹香鸡便, 肉肉肉菜方 và 猪猪猪韭炒.",
       "alt": "Biển in thông báo 新增：水饺, tên các món được xếp thành bốn cột chữ đơn",
       "intended": "Ngang, trái sang phải",
       "misread": "Dọc, phải sang trái"
     },
     "tray-return": {
-      "description": "Biển trả khay ở một nhà hàng trạm dừng chân tại Hokkaido in 食器返却口 kèm tiếng Trung giản thể bên cạnh 返還窓口 và 반환구. Hai chữ không quen mặt bị chép nhầm thành chữ gần giống: 还 thành 逐 và 窗 thành 雷, biến 返还窗口 thành 返逐雷口.",
+      "description": "Biển trả khay ở một nhà hàng trạm dừng chân tại Hokkaido in 食器返却口 (“nơi trả khay”) kèm tiếng Trung giản thể bên cạnh 返還窓口 và 반환구. Hai chữ không quen mặt bị chép nhầm thành chữ gần giống: 还 (“trả”) thành 逐 (“đuổi”) và 窗 (“cửa sổ”) thành 雷 (“sấm”), biến 返还窗口 thành 返逐雷口.",
       "alt": "Biển trả khay ốp gỗ ghi 食器返却口 và RETURN TRAYS HERE phía trên dải trắng in 返逐雷口/返還窓口/반환구",
       "intended": "返还窗口",
       "misread": "返逐雷口"
@@ -744,13 +744,13 @@
       "misread": "des Hauptweges"
     },
     "dune-de-sud": {
-      "description": "Biển tên đường ở quần đảo Magdalen, Quebec ghi Chemin de la Dune-du-Sud thành CH. DE LA DUNE-DE-SUD, đánh mất mạo từ rút gọn du.",
+      "description": "Biển tên đường ở quần đảo Magdalen, Quebec ghi Chemin de la Dune-du-Sud (“Đường Đụn Cát Nam”) thành CH. DE LA DUNE-DE-SUD, đánh mất mạo từ rút gọn du.",
       "alt": "Biển tên đường màu xanh trên nền trời quang ghi CH. DE LA DUNE-DE-SUD",
       "intended": "Dune-du-Sud",
       "misread": "Dune-de-Sud"
     },
     "feed-monarch": {
-      "description": "Màn hình máy in HP LaserJet 4 yêu cầu nạp phong bì cỡ Monarch vào khay tay (Manual Envelope) nhưng viết tắt thành ME FEED MONARCH, đọc như “tôi cho vua ăn”.",
+      "description": "Màn hình máy in HP LaserJet 4 yêu cầu nạp phong bì cỡ Monarch vào khay tay (Manual Envelope) nhưng viết gọn thành ME FEED MONARCH, đọc như “tôi cho vua ăn”.",
       "alt": "Màn hình ma trận điểm xanh phát sáng của máy in hiển thị dòng chữ ME FEED MONARCH",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"

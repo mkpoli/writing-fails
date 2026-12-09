@@ -192,7 +192,7 @@
       "misread": "Horizontal LTR"
     },
     "yoyaku": {
-      "description": "The panels read ご予約 along the top and 受付中 along the bottom; read down each panel instead and they become ご受予付約中.",
+      "description": "The panels read ご予約 (“reservations”) along the top and 受付中 (“accepted”) along the bottom; read down each panel instead and they scramble into ご受予付約中.",
       "alt": "Three red panels on a fence, each stacked with two white characters",
       "intended": "Horizontal LTR",
       "misread": "Vertical LTR"
@@ -222,7 +222,7 @@
       "misread": "666"
     },
     "noren": {
-      "description": "The noren at the eel restaurant 小川菊 sets うなぎ right to left; read left to right, the same kana spell ぎなう.",
+      "description": "The noren at the eel restaurant 小川菊 sets うなぎ (“eel”) right to left; read left to right, the same kana spell ぎなう.",
       "alt": "A navy noren with 小川菊 in white at the left and the kana ぎなう across it",
       "intended": "Horizontal RTL",
       "misread": "Horizontal LTR"
@@ -234,7 +234,7 @@
       "misread": "Horizontal LTR"
     },
     "florist": {
-      "description": "The florist's sign sets ハナ right to left, so the kana read ナハ—while FLORIST above it runs the ordinary way.",
+      "description": "The florist's sign sets ハナ (“flower”) right to left, so the kana read ナハ (“Naha”)—while FLORIST above it runs the ordinary way.",
       "alt": "A green hanging sign reading FLORIST above the kana ナハ and a right-to-left phone line",
       "intended": "Horizontal RTL",
       "misread": "Horizontal LTR"
@@ -246,7 +246,7 @@
       "misread": "Horizontal LTR"
     },
     "tenpura": {
-      "description": "The tempura shop's noren sets 天婦羅 right to left; read left to right, the characters become 羅婦天.",
+      "description": "The tempura shop's noren sets 天婦羅 (“tempura”) right to left; read left to right, the characters become 羅婦天.",
       "alt": "A dark noren reading 羅婦天 in white above a wooden shop front",
       "intended": "Horizontal RTL",
       "misread": "Horizontal LTR"
@@ -264,7 +264,7 @@
       "misread": "ンョ゛ハー"
     },
     "kaoliang": {
-      "description": "The old label sets 特級高粱酒 right to left, so a left-to-right reader gets 酒粱高級特; Kinmen's labels switched direction around 1980.",
+      "description": "The old label sets 特級高粱酒 (“special-grade kaoliang liquor”) right to left, so a left-to-right reader gets 酒粱高級特; Kinmen's labels switched direction around 1980.",
       "alt": "An old Kinmen Kaoliang bottle whose red label text runs right to left",
       "intended": "Horizontal RTL",
       "misread": "Horizontal LTR"
@@ -294,7 +294,7 @@
       "misread": "Mirrored"
     },
     "kitasenju": {
-      "description": "The renewed board for 北千住 printed 干 in place of 千, so it reads 北干住 while the furigana below still says きたせんじゅ.",
+      "description": "The renewed board for 北千住 (Kita-Senju) printed 干 (“dry”) in place of 千 (“thousand”), so it reads 北干住 while the furigana below still says きたせんじゅ.",
       "alt": "A station board reading 北干住 with the furigana きたせんじゅ and Kita-senju underneath",
       "intended": "北千住",
       "misread": "北干住"
@@ -306,7 +306,7 @@
       "misread": "wifeあります"
     },
     "mataichi": {
-      "description": "The parking sign belongs to うなぎの又一, but the shop name 又一 is drawn so that it reads as the katakana ヌー.",
+      "description": "The parking sign belongs to うなぎの又一 (Mataichi Eel), but the shop name 又一 is drawn so that it reads as the katakana ヌー (“gnu”).",
       "alt": "A parking sign for an eel restaurant whose name reads as the katakana ヌー",
       "intended": "又一",
       "misread": "ヌー"
@@ -336,7 +336,7 @@
       "misread": "Sold Out"
     },
     "lunch": {
-      "description": "The banner advertises ランチ 1000円～; written in hiragana and caught by the wind, the ら bends into う, so lunch reads as うんち.",
+      "description": "The banner advertises ランチ 1000円～ (“lunch from ¥1,000”); written in hiragana and caught by the wind, ら bends into う, turning lunch into うんち (“poop”).",
       "alt": "A white banner in the wind reading うんち above a 0",
       "intended": "ランチ",
       "misread": "うんち"
@@ -348,7 +348,7 @@
       "misread": "理系直売所"
     },
     "irasshai": {
-      "description": "The same inside-out trick on a shop banner: いらっしゃいませ comes back as りさっしゃいまサ.",
+      "description": "The same inside-out trick on a shop banner: いらっしゃいませ (“welcome”) comes back as りさっしゃいまサ.",
       "alt": "A red banner seen from the back whose mirrored kana read りさっしゃいまサ",
       "intended": "いらっしゃいませ",
       "misread": "りさっしゃいまサ"
@@ -420,7 +420,7 @@
       "misread": "No Fried Fish"
     },
     "menu-rhythm": {
-      "description": "A Yau Ma Tei cha chaan teng writes its menu by sound: 黑椒雞扒飯 comes out 克召雞扒反, legible only if you say it aloud in Cantonese.",
+      "description": "A Yau Ma Tei cha chaan teng writes its menu by sound: 黑椒雞扒飯 (“black-pepper chicken chop rice”) comes out 克召雞扒反, legible only if you say it aloud in Cantonese.",
       "alt": "A handwritten cha chaan teng menu whose items are spelled by sound",
       "intended": "黑椒雞扒飯",
       "misread": "克召雞扒反"
@@ -516,7 +516,7 @@
       "misread": "关爱成年人"
     },
     "henan-beijing": {
-      "description": "The 出口 374 board names 河北 and 南京, one per line. Read down the columns and the four characters become 河南 and 北京. The picture is an edit; the original sign is unknown.",
+      "description": "The 出口 374 (“Exit 374”) board names 河北 (Hebei) and 南京 (Nanjing), one per line. Read down the columns and the four characters become 河南 (Henan) and 北京 (Beijing). The picture is an edit; the original sign is unknown.",
       "alt": "A green 出口 374 highway sign showing 河北 over 南京, with an arrow below pointing up and to the right",
       "intended": "Horizontal LTR",
       "misread": "Vertical"
@@ -576,7 +576,7 @@
       "misread": "ご迷惑をお願いします"
     },
     "unchi": {
-      "description": "The pork-chop shop 豬排屋 lists 極上, 絶品中華 and 和風 lunches, but every ラ came out as う: 極上うンチ, 絶品中華うンチ and 和風うンチ.",
+      "description": "The pork-chop shop 豬排屋 lists 極上, 絶品中華 and 和風 lunches (ランチ), but every ラ came out as う—turning lunch into うンチ (“poop”): 極上うンチ, 絶品中華うンチ and 和風うンチ.",
       "alt": "A red signboard reading 美味 豬排屋 with three lunch lines set as うンチ",
       "intended": "ランチ",
       "misread": "うンチ"
@@ -618,13 +618,13 @@
       "misread": "咖喱肉片反"
     },
     "guzhang": {
-      "description": "Told that a staff notice's 壞咗 was too colloquial, the manager rewrote it as 固障—the word for a fault is 故障.",
+      "description": "Told that a staff notice's Cantonese 壞咗 (“broken”) was too colloquial, the manager rewrote it as 固障—the word for a fault is 故障.",
       "alt": "A slip reading 固障 stuck to a shop counter",
       "intended": "故障",
       "misread": "固障"
     },
     "wuxian": {
-      "description": "A campaign billboard promised 你＋台北 就是無限 but went up as 就無是限, with 是 and 無 swapped, so the slogan stops parsing.",
+      "description": "A campaign billboard promised 你＋台北 就是無限 (“You + Taipei = limitless”) but went up as 就無是限, with 是 and 無 swapped, so the slogan stops parsing.",
       "alt": "A campaign billboard reading 台北 就無是限, circled in red",
       "intended": "就是無限",
       "misread": "就無是限"
@@ -714,13 +714,13 @@
       "misread": "らロひレ"
     },
     "dumpling-menu": {
-      "description": "The 新增：水饺 board lists four dumpling fillings—猪肉大葱, 猪肉芹菜, 猪肉香菇 and 韭菜鸡蛋—plus 炒方便面, set as five rows of four characters. Each column gathers one character from every dish; read down and they become 葱菜菇蛋面, 大芹香鸡便, 肉肉肉菜方 and 猪猪猪韭炒.",
+      "description": "The 新增：水饺 (“New: dumplings”) board lists four fillings—猪肉大葱 (pork & scallion), 猪肉芹菜 (pork & celery), 猪肉香菇 (pork & shiitake) and 韭菜鸡蛋 (chive & egg)—plus 炒方便面 (fried instant noodles) as five rows of four characters. Read down the columns, they scramble into 葱菜菇蛋面 (“scallion-veg-mushroom-egg noodles”), 大芹香鸡便, 肉肉肉菜方 and 猪猪猪韭炒.",
       "alt": "A printed sign announcing 新增：水饺, its dishes set in four columns of single characters",
       "intended": "Horizontal LTR",
       "misread": "Vertical RTL"
     },
     "tray-return": {
-      "description": "A tray-return sign at a Hokkaido rest-area restaurant prints 食器返却口 with Simplified Chinese beside 返還窓口 and 반환구. Both unfamiliar characters slipped into look-alikes: 还 became 逐 and 窗 became 雷, turning 返还窗口 into 返逐雷口.",
+      "description": "A tray-return sign at a Hokkaido rest-area restaurant prints 食器返却口 (“tray return”) with Simplified Chinese beside 返還窓口 and 반환구. Both unfamiliar characters slipped into look-alikes—还 (“return”) became 逐 (“chase”) and 窗 (“window”) became 雷 (“thunder”)—turning 返还窗口 into 返逐雷口.",
       "alt": "A wood-panel tray-return sign reading 食器返却口 and RETURN TRAYS HERE above a white strip printed 返逐雷口/返還窓口/반환구",
       "intended": "返还窗口",
       "misread": "返逐雷口"
@@ -744,13 +744,13 @@
       "misread": "des Hauptweges"
     },
     "dune-de-sud": {
-      "description": "A street blade in Quebec's Magdalen Islands labels Chemin de la Dune-du-Sud as CH. DE LA DUNE-DE-SUD, dropping the contracted article du.",
+      "description": "A street blade in Quebec's Magdalen Islands labels Chemin de la Dune-du-Sud (“South Dune Road”) as CH. DE LA DUNE-DE-SUD, dropping the contracted article du (“of the”).",
       "alt": "A blue street sign against a clear sky reading CH. DE LA DUNE-DE-SUD",
       "intended": "Dune-du-Sud",
       "misread": "Dune-de-Sud"
     },
     "feed-monarch": {
-      "description": "An HP LaserJet 4 display asks for a Monarch-size envelope in the manual envelope tray by shortening it to ME FEED MONARCH.",
+      "description": "An HP LaserJet 4 display asks for a Monarch-size envelope in the manual envelope tray by shortening it to ME FEED MONARCH—reading like a caveman offering food to a king.",
       "alt": "A glowing blue dot-matrix printer display reading ME FEED MONARCH",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
