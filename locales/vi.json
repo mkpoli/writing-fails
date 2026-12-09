@@ -65,7 +65,8 @@
     "sign": "BIỂN HIỆU",
     "text": "VĂN BẢN",
     "notice": "THÔNG BÁO",
-    "marking": "VẠCH KẺ ĐƯỜNG"
+    "marking": "VẠCH KẺ ĐƯỜNG",
+    "subtitle": "PHỤ ĐỀ"
   },
   "tags": {
     "korean": "TIẾNG HÀN",
@@ -756,6 +757,12 @@
       "alt": "Màn hình ma trận điểm xanh phát sáng của máy in hiển thị dòng chữ ME FEED MONARCH",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
+    },
+    "sea-memory": {
+      "description": "Phụ đề phồn thể của iQIYI khi chuyển đổi câu thơ 海内存知己 của Vương Bột đã hiểu nhầm 内存 (“trong bốn bể có”) thành thuật ngữ bộ nhớ RAM đại lục và thay bằng 記憶體 của Đài Loan.",
+      "alt": "Máy tính bảng chiếu phim cổ trang trên iQIYI với phụ đề 海記憶體知己,天涯若比鄰",
+      "intended": "海內存知己",
+      "misread": "海記憶體知己"
     }
   },
   "sponsor": {

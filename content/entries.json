@@ -2158,5 +2158,25 @@
     },
     "reading": null,
     "keywords": "English printer display HP LaserJet ME FEED MONARCH Manual Envelope wording"
+  },
+  {
+    "id": "sea-memory",
+    "type": "subtitle",
+    "language": "chinese",
+    "kind": "conversion",
+    "title": "海記憶體知己",
+    "titleLang": "zh-Hant",
+    "image": {
+      "src": "assets/sea-memory.jpg",
+      "href": "https://www.ptt.cc/bbs/joke/M.1523103503.A.B2C.html"
+    },
+    "credit": {
+      "role": "spotted-by",
+      "label": "HELPERS VIA PTT",
+      "href": "https://www.ptt.cc/bbs/joke/M.1523103503.A.B2C.html"
+    },
+    "reading": null,
+    "keywords": "Chinese subtitle 海内存知己 海內存知己 海記憶體知己 天涯若比鄰 iQIYI conversion",
+    "number": 109
   }
 ]

@@ -65,7 +65,8 @@
     "sign": "SIGN",
     "text": "TEXT",
     "notice": "NOTICE",
-    "marking": "MARKING"
+    "marking": "MARKING",
+    "subtitle": "SUBTITLE"
   },
   "tags": {
     "korean": "KOREAN",
@@ -756,6 +757,12 @@
       "alt": "A glowing blue dot-matrix printer display reading ME FEED MONARCH",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
+    },
+    "sea-memory": {
+      "description": "An iQIYI Traditional Chinese subtitle converts Wang Bo’s line 海内存知己, reading 内存 (“within [the seas] exists”) as the Mainland computing term for RAM and replacing it with Taiwan’s 記憶體.",
+      "alt": "A tablet playing a historical Chinese drama on iQIYI with the subtitle 海記憶體知己,天涯若比鄰",
+      "intended": "海內存知己",
+      "misread": "海記憶體知己"
     }
   },
   "sponsor": {

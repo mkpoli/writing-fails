@@ -65,7 +65,8 @@
     "sign": "간판",
     "text": "텍스트",
     "notice": "안내",
-    "marking": "노면 표시"
+    "marking": "노면 표시",
+    "subtitle": "자막"
   },
   "tags": {
     "korean": "한국어",
@@ -756,6 +757,12 @@
       "alt": "프린터의 파란 도트 매트릭스 화면에 ME FEED MONARCH가 표시된 모습",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
+    },
+    "sea-memory": {
+      "description": "아이치이 번체 자막이 왕발의 시구 '海内存知己'를 변환하면서 '内存'('바다 안에 있다')을 중국 본토의 컴퓨터 용어인 메모리로 오인해 대만식 용어 '記憶體'로 바꿔 놓았다.",
+      "alt": "태블릿에서 재생 중인 아이치이 사극 화면에 '海記憶體知己,天涯若比鄰' 자막이 뜬 모습",
+      "intended": "海內存知己",
+      "misread": "海記憶體知己"
     }
   },
   "sponsor": {
