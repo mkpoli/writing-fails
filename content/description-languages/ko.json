@@ -242,5 +242,22 @@
     {"text": "逐", "lang": "zh-Hans", "occurrence": 1},
     {"text": "窗", "lang": "zh-Hans", "occurrence": 1},
     {"text": "雷", "lang": "zh-Hans", "occurrence": 1}
+  ],
+  "buglar-alarms": [{"text": "Buglar Alarms", "lang": "en"}, {"text": "Burglar", "lang": "en"}],
+  "princess-st": [{"text": "Princes Street", "lang": "en"}, {"text": "Princess St.", "lang": "en"}],
+  "hauptweg": [
+    {"text": "Das Lärmen im Innenhof sowie des gesamten Hauptweges", "lang": "de"},
+    {"text": "des", "lang": "de", "occurrence": 1}
+  ],
+  "dune-de-sud": [
+    {"text": "Chemin de la Dune-du-Sud", "lang": "fr"},
+    {"text": "CH. DE LA DUNE-DE-SUD", "lang": "fr"},
+    {"text": "du", "lang": "fr", "occurrence": 1},
+    {"text": "de", "lang": "fr", "occurrence": 1}
+  ],
+  "feed-monarch": [
+    {"text": "Manual Envelope", "lang": "en"},
+    {"text": "Monarch", "lang": "en"},
+    {"text": "ME FEED MONARCH", "lang": "en"}
   ]
 }

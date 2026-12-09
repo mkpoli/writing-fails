@@ -724,6 +724,36 @@
       "alt": "Biển trả khay ốp gỗ ghi 食器返却口 và RETURN TRAYS HERE phía trên dải trắng in 返逐雷口/返還窓口/반환구",
       "intended": "返还窗口",
       "misread": "返逐雷口"
+    },
+    "buglar-alarms": {
+      "description": "Biểu ngữ của một công ty an ninh ở Canterbury quảng cáo “Buglar Alarms”, đánh rơi chữ r đầu tiên trong Burglar.",
+      "alt": "Biểu ngữ xanh đỏ ghi Locksmiths, Key Cutting phía trên Buglar Alarms, CCTV, Fire",
+      "intended": "Burglar Alarms",
+      "misread": "Buglar Alarms"
+    },
+    "princess-st": {
+      "description": "Biển báo giao thông trên phố Frederick ở Edinburgh cảnh báo hạn chế vào “Princess St.”, thêm thừa một chữ s vào Princes Street.",
+      "alt": "Biển đường màu xanh ghi Entry to Princess St. restricted 80 yards ahead với lâu đài Edinburgh phía sau",
+      "intended": "Princes St.",
+      "misread": "Princess St."
+    },
+    "hauptweg": {
+      "description": "Biển nhắc nhở ở Schwechat cấm Das Lärmen im Innenhof sowie des gesamten Hauptweges. Chuyển sang sở hữu cách des khiến tấm biển cấm chính con đường gây ồn.",
+      "alt": "Biển kim loại trắng viền đỏ ghi DAS LÄRMEN IM INNENHOF SOWIE DES GESAMTEN HAUPTWEGES IST VERBOTEN!",
+      "intended": "am Hauptweg",
+      "misread": "des Hauptweges"
+    },
+    "dune-de-sud": {
+      "description": "Biển tên đường ở quần đảo Magdalen, Quebec ghi Chemin de la Dune-du-Sud thành CH. DE LA DUNE-DE-SUD, đánh mất mạo từ rút gọn du.",
+      "alt": "Biển tên đường màu xanh trên nền trời quang ghi CH. DE LA DUNE-DE-SUD",
+      "intended": "Dune-du-Sud",
+      "misread": "Dune-de-Sud"
+    },
+    "feed-monarch": {
+      "description": "Màn hình máy in HP LaserJet 4 yêu cầu nạp phong bì cỡ Monarch vào khay tay (Manual Envelope) nhưng viết tắt thành ME FEED MONARCH, đọc như “tôi cho vua ăn”.",
+      "alt": "Màn hình ma trận điểm xanh phát sáng của máy in hiển thị dòng chữ ME FEED MONARCH",
+      "intended": "Load Monarch",
+      "misread": "ME FEED MONARCH"
     }
   },
   "sponsor": {

@@ -2058,5 +2058,105 @@
     },
     "reading": null,
     "keywords": "Chinese sign 返逐雷口 返还窗口 返還窓口 食器返却口 Hokkaido unfamiliar"
+  },
+  {
+    "id": "buglar-alarms",
+    "number": 104,
+    "type": "banner",
+    "language": "english",
+    "kind": "typo",
+    "title": "Buglar Alarms",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/buglar-alarms.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Buglar_Alarms_-_geograph.org.uk_-_2017674.jpg"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "ARJEN BAX",
+      "href": "https://commons.wikimedia.org/wiki/File:Buglar_Alarms_-_geograph.org.uk_-_2017674.jpg"
+    },
+    "reading": null,
+    "keywords": "English banner Burglar Buglar Alarms Canterbury security typo"
+  },
+  {
+    "id": "princess-st",
+    "number": 105,
+    "type": "sign",
+    "language": "english",
+    "kind": "typo",
+    "title": "Princess St.",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/princess-st.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Misspelt_Princes_(Princess)_Street_sign_in_Frederick_Street,_Edinburgh,_26_December_2009.jpg"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "ЗЕЛЕНЫЙ КАБИНЕТ",
+      "href": "https://commons.wikimedia.org/wiki/File:Misspelt_Princes_(Princess)_Street_sign_in_Frederick_Street,_Edinburgh,_26_December_2009.jpg"
+    },
+    "reading": null,
+    "keywords": "English sign Princes Princess Street Edinburgh Frederick Street typo"
+  },
+  {
+    "id": "hauptweg",
+    "number": 106,
+    "type": "sign",
+    "language": "german",
+    "kind": "wording",
+    "title": "Lärmen des Hauptweges",
+    "titleLang": "de",
+    "image": {
+      "src": "assets/hauptweg.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Das_L%C3%A4rmen_des_Hauptweges_ist_verboten,_Schwechat.jpg"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "HERZI PINKI",
+      "href": "https://commons.wikimedia.org/wiki/File:Das_L%C3%A4rmen_des_Hauptweges_ist_verboten,_Schwechat.jpg"
+    },
+    "reading": null,
+    "keywords": "German sign Lärmen Hauptweg Schwechat Felmayergarten wording genitive"
+  },
+  {
+    "id": "dune-de-sud",
+    "number": 107,
+    "type": "sign",
+    "language": "french",
+    "kind": "typo",
+    "title": "DUNE-DE-SUD",
+    "titleLang": "fr",
+    "image": {
+      "src": "assets/dune-de-sud.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Chemin_de_la_Dune-de-Sud.jpg"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "LILIANA VESS",
+      "href": "https://commons.wikimedia.org/wiki/File:Chemin_de_la_Dune-de-Sud.jpg"
+    },
+    "reading": null,
+    "keywords": "French sign Chemin Dune-du-Sud Dune-de-Sud Magdalen Islands Quebec typo"
+  },
+  {
+    "id": "feed-monarch",
+    "number": 108,
+    "type": "text",
+    "language": "english",
+    "kind": "wording",
+    "title": "ME FEED MONARCH",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/feed-monarch.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:ME_FEED_MONARCH_(cropped).jpg"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "AHECHT",
+      "href": "https://commons.wikimedia.org/wiki/File:ME_FEED_MONARCH_(cropped).jpg"
+    },
+    "reading": null,
+    "keywords": "English printer display HP LaserJet ME FEED MONARCH Manual Envelope wording"
   }
 ]

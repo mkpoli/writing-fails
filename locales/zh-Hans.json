@@ -724,6 +724,36 @@
       "alt": "木纹底板上的餐具回收标识，印有「食器返却口」「RETURN TRAYS HERE」，下方白条写着「返逐雷口/返還窓口/반환구」",
       "intended": "返还窗口",
       "misread": "返逐雷口"
+    },
+    "buglar-alarms": {
+      "description": "英国坎特伯雷一家安防公司的横幅写着「Buglar Alarms」，漏掉了Burglar里的第一个r。",
+      "alt": "蓝红双色横幅，上行写着Locksmiths, Key Cutting，下行写着Buglar Alarms, CCTV, Fire",
+      "intended": "Burglar Alarms",
+      "misread": "Buglar Alarms"
+    },
+    "princess-st": {
+      "description": "爱丁堡弗雷德里克街上的交通牌把著名的Princes Street多加了一个s，写成了「Princess St.」。",
+      "alt": "爱丁堡城堡前的蓝色路牌，写着Entry to Princess St. restricted 80 yards ahead",
+      "intended": "Princes St.",
+      "misread": "Princess St."
+    },
+    "hauptweg": {
+      "description": "奥地利施韦夏特的一块告示写着「Das Lärmen im Innenhof sowie des gesamten Hauptweges」。后半句误用属格des，读起来成了禁止主路本身发出噪音。",
+      "alt": "红框白底的德语告示牌，写着DAS LÄRMEN IM INNENHOF SOWIE DES GESAMTEN HAUPTWEGES IST VERBOTEN!",
+      "intended": "am Hauptweg",
+      "misread": "des Hauptweges"
+    },
+    "dune-de-sud": {
+      "description": "加拿大魁北克马德莱娜群岛的一块路牌把Chemin de la Dune-du-Sud印成了「CH. DE LA DUNE-DE-SUD」，把缩合冠词du错写成了de。",
+      "alt": "蓝天下的蓝色路牌，写着CH. DE LA DUNE-DE-SUD",
+      "intended": "Dune-du-Sud",
+      "misread": "Dune-de-Sud"
+    },
+    "feed-monarch": {
+      "description": "一台HP LaserJet 4打印机将手动信封槽（Manual Envelope）装入Monarch规格信封的提示简写成了「ME FEED MONARCH」，读起来像是「我喂君主」。",
+      "alt": "打印机蓝色点阵屏幕上显示着ME FEED MONARCH",
+      "intended": "Load Monarch",
+      "misread": "ME FEED MONARCH"
     }
   },
   "sponsor": {
