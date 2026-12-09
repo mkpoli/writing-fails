@@ -232,5 +232,15 @@
   ],
   "donizzetti": [{"text": "Donizzetti", "lang": "it"}],
   "observatoly": [{"text": "Observatory Road", "lang": "en"}, {"text": "Observatoly Road", "lang": "en"}],
-  "califorina": [{"text": "California Street", "lang": "en"}, {"text": "Califorina St", "lang": "en"}]
+  "califorina": [{"text": "California Street", "lang": "en"}, {"text": "Califorina St", "lang": "en"}],
+  "tray-return": [
+    {"text": "食器返却口", "lang": "ja"},
+    {"text": "返還窓口", "lang": "zh-Hant"},
+    {"text": "返逐雷口", "lang": "zh-Hans"},
+    {"text": "返还窗口", "lang": "zh-Hans"},
+    {"text": "还", "lang": "zh-Hans", "occurrence": 1},
+    {"text": "逐", "lang": "zh-Hans", "occurrence": 1},
+    {"text": "窗", "lang": "zh-Hans", "occurrence": 1},
+    {"text": "雷", "lang": "zh-Hans", "occurrence": 1}
+  ]
 }

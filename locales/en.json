@@ -715,6 +715,12 @@
       "alt": "A printed sign announcing 新增：水饺, its dishes set in four columns of single characters",
       "intended": "Horizontal LTR",
       "misread": "Vertical RTL"
+    },
+    "tray-return": {
+      "description": "A tray-return sign at a Hokkaido rest-area restaurant prints 食器返却口 with Simplified Chinese beside 返還窓口 and 반환구. Both unfamiliar characters slipped into look-alikes: 还 became 逐 and 窗 became 雷, turning 返还窗口 into 返逐雷口.",
+      "alt": "A wood-panel tray-return sign reading 食器返却口 and RETURN TRAYS HERE above a white strip printed 返逐雷口/返還窓口/반환구",
+      "intended": "返还窗口",
+      "misread": "返逐雷口"
     }
   },
   "sponsor": {
