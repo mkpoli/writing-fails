@@ -5,7 +5,7 @@ import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
-import { renderDescription } from './build.mjs'
+import { renderDescription, structuredData } from './build.mjs'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -60,7 +60,7 @@ test('build requires annotation files, renders curated descriptions, and rejects
     const text = description.slice(0, 3)
     const annotationDir = join(dir, 'content/description-languages')
     mkdirSync(annotationDir)
-    const localeFiles = ['en', 'ja', 'zh-Hans', 'ko'].map(locale => join(annotationDir, `${locale}.json`))
+    const localeFiles = ['en', 'ja', 'zh-Hans', 'zh-Hant', 'ko', 'vi'].map(locale => join(annotationDir, `${locale}.json`))
     for (const path of localeFiles) writeFileSync(path, '{}')
     for (const path of localeFiles) {
       unlinkSync(path)
@@ -82,4 +82,19 @@ test('build requires annotation files, renders curated descriptions, and rejects
   } finally {
     rmSync(dir, { recursive: true, force: true })
   }
+})
+
+test('structuredData emits WebSite, CollectionPage and ItemList with Glyph Atlas publisher', () => {
+  const data = structuredData({ code: 'zh-Hant', path: 'zh-Hant/' })
+  assert.equal(data['@context'], 'https://schema.org')
+  assert.equal(data['@graph'].length, 2)
+  const [website, page] = data['@graph']
+  assert.equal(website['@type'], 'WebSite')
+  assert.equal(website.publisher.url, 'https://glyphatlas.org/')
+  assert.equal(page['@type'], 'CollectionPage')
+  assert.equal(page.url, 'https://writing-fails.mkpo.li/zh-Hant/')
+  assert.equal(page.inLanguage, 'zh-Hant')
+  assert.equal(page.mainEntity['@type'], 'ItemList')
+  assert.ok(page.mainEntity.numberOfItems > 0)
+  assert.match(page.mainEntity.itemListElement[0].url, /^https:\/\/writing-fails\.mkpo\.li\/zh-Hant\/#/)
 })

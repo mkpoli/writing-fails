@@ -101,7 +101,10 @@
     "license": "사이트 텍스트와 코드: {cc0} · 이미지: 출처 참고",
     "backToTop": "맨 위로 ↑",
     "related": "관련 프로젝트",
-    "gallery": "문자 특집"
+    "atlas": "자형대도보",
+    "compendium": "진자집람",
+    "gallery": "문자 특집",
+    "chat": "Matrix 채팅"
   },
   "entries": {
     "land": {
