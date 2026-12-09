@@ -10,9 +10,13 @@ const submitUrl = 'https://github.com/mkpoli/writing-fails/issues/new?template=e
 const locales = [
   { code: 'en', path: '', label: 'EN', ogLocale: 'en_US' },
   { code: 'ja', path: 'ja/', label: '日本語', ogLocale: 'ja_JP' },
-  { code: 'zh-Hans', path: 'zh/', label: '中文', ogLocale: 'zh_CN' },
+  { code: 'zh-Hans', path: 'zh-Hans/', label: '简体中文', ogLocale: 'zh_CN' },
+  { code: 'zh-Hant', path: 'zh-Hant/', label: '繁體中文', ogLocale: 'zh_TW' },
   { code: 'ko', path: 'ko/', label: '한국어', ogLocale: 'ko_KR' },
+  { code: 'vi', path: 'vi/', label: 'Tiếng Việt', ogLocale: 'vi_VN' },
 ]
+
+const galleryLocales = new Set(['ja', 'zh-Hans', 'zh-Hant', 'ko'])
 
 const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'damage']
 const langOrder = ['korean', 'chinese', 'japanese', 'english', 'french', 'spanish', 'german', 'italian', 'portuguese', 'other']
@@ -304,7 +308,7 @@ ${entries.map(entry => card(entry, locale, descriptions)).join('\n')}
 <p class="empty" hidden>${esc(t(code, 'empty'))}</p>
 </section>
 </main>
-<nav class="related" aria-label="${esc(t(code, 'footer.related'))}"><h2>${esc(t(code, 'footer.related'))}</h2><a href="https://moji.mkpo.li/${code === 'en' ? '' : `${code}/`}">${esc(t(code, 'footer.gallery'))} ↗</a></nav>
+<nav class="related" aria-label="${esc(t(code, 'footer.related'))}"><h2>${esc(t(code, 'footer.related'))}</h2><a href="https://moji.mkpo.li/${galleryLocales.has(code) ? `${code}/` : ''}">${esc(t(code, 'footer.gallery'))} ↗</a></nav>
 <footer><span>${format(esc(t(code, 'footer.license')), { cc0: '<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>' })}</span><a class="footer-brand" href="#top">writing <b>fails.</b></a><span></span><a href="#top">${esc(t(code, 'footer.backToTop'))}</a></footer>
 ${sponsorDialog(code, prefix)}
 <script src="${prefix}script.js"></script>
@@ -333,6 +337,25 @@ function webManifest(locale) {
   }, null, 2)}\n`
 }
 
+function redirectPage(targetPath) {
+  const targetUrl = `${site}/${targetPath}`
+  return `<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="${targetUrl}">
+<meta http-equiv="refresh" content="0; url=../${targetPath}">
+<script>location.replace('../${targetPath}' + location.search + location.hash)</script>
+</head>
+<body>
+<p>Redirecting to <a href="../${targetPath}">${targetUrl}</a>…</p>
+</body>
+</html>
+`
+}
+
 function build() {
   const descriptions = descriptionHtml()
   for (const locale of locales) {
@@ -345,6 +368,11 @@ function build() {
     writeFileSync(join(dir, 'site.webmanifest'), webManifest(locale))
     console.log(`wrote ${locale.path || './'}site.webmanifest`)
   }
+
+  const legacyZhDir = join(root, 'zh')
+  mkdirSync(legacyZhDir, { recursive: true })
+  writeFileSync(join(legacyZhDir, 'index.html'), redirectPage('zh-Hans/'))
+  console.log('wrote zh/index.html (redirect)')
 
   const alternateLinks = [
     ...locales.map(target => ({ lang: target.code, href: `${site}/${target.path}` })),

@@ -1,0 +1,743 @@
+{
+  "meta": {
+    "title": "誤寫｜誤讀與排版失誤",
+    "description": "收錄因閱讀方向、排版、字形、錯字、用詞、生疏文字與翻譯失誤而產生的誤讀。"
+  },
+  "nav": {
+    "collection": "合集",
+    "submit": "提交案例",
+    "label": "主導覽"
+  },
+  "langs": {
+    "label": "語言"
+  },
+  "hero": {
+    "tagline": "詞句讀錯方向或順序，就會變成別的意思。"
+  },
+  "filters": {
+    "label": "篩選合集",
+    "all": "全部{count}",
+    "langLabel": "語言",
+    "direction": "方向",
+    "layout": "排版",
+    "flipped": "翻轉",
+    "lookalike": "形近字",
+    "typo": "錯字",
+    "wording": "用詞",
+    "unfamiliar": "生疏",
+    "translation": "翻譯",
+    "damage": "破損",
+    "korean": "韓語",
+    "chinese": "中文",
+    "japanese": "日語",
+    "english": "英語",
+    "spanish": "西班牙語",
+    "french": "法語",
+    "german": "德語",
+    "italian": "義大利語"
+  },
+  "search": {
+    "placeholder": "搜尋合集",
+    "label": "搜尋合集"
+  },
+  "gallery": {
+    "status": "已顯示{shown}筆，共{total}筆。"
+  },
+  "empty": "找不到符合的項目。換個關鍵字或篩選條件試試。",
+  "labels": {
+    "intended": "原意",
+    "misread": "誤讀"
+  },
+  "types": {
+    "bag": "袋子",
+    "banner": "橫幅",
+    "billboard": "廣告看板",
+    "board": "告示牌",
+    "label": "標籤",
+    "menu": "菜單",
+    "noren": "暖簾",
+    "note": "便條",
+    "packaging": "包裝",
+    "pass": "通行證",
+    "post": "貼文",
+    "poster": "海報",
+    "sign": "招牌",
+    "text": "文章",
+    "notice": "告示",
+    "marking": "路面標線"
+  },
+  "tags": {
+    "korean": "韓語",
+    "chinese": "中文",
+    "japanese": "日語",
+    "direction": "方向",
+    "layout": "排版",
+    "flipped": "翻轉",
+    "lookalike": "形近字",
+    "typo": "錯字",
+    "wording": "用詞",
+    "unfamiliar": "生疏",
+    "translation": "翻譯",
+    "damage": "破損",
+    "english": "英語",
+    "spanish": "西班牙語",
+    "french": "法語",
+    "german": "德語",
+    "italian": "義大利語"
+  },
+  "credits": {
+    "photo-by": "圖片：{name}",
+    "photo": "圖片：{name}",
+    "photo-via": "圖片：{name}",
+    "spotted-by": "發現：{name}",
+    "reported-by": "報導：{name}",
+    "photo-reading": "圖片·解讀：{name}",
+    "edited-via": "合成圖片：{name}",
+    "source-unknown": "來源不明",
+    "via": "{a}（經{b}）"
+  },
+  "reading": "解讀",
+  "footer": {
+    "license": "站內文字與程式碼：{cc0}；圖片：見來源",
+    "backToTop": "回到頂部 ↑",
+    "related": "相關專案",
+    "gallery": "文字專題"
+  },
+  "entries": {
+    "land": {
+      "description": "「임야、대지、상가」（林地、建地、店面）橫著讀成了「상대임 가지야」，一串看不出意思的音節。",
+      "alt": "直排文字的韓國房產招牌",
+      "intended": "直排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "poem": {
+      "description": "一篇講貧困與讀書的文章，換個讀法就成了「吃人吃人」。",
+      "alt": "直排排版的中文文章",
+      "intended": "直排·左→右",
+      "misread": "橫排·左→右"
+    },
+    "sign": {
+      "description": "四道以「탕」結尾的湯品排在一起，成了「탕탕탕탕」，聽起來像槍聲。",
+      "alt": "排版容易讓人讀錯的韓國招牌",
+      "intended": "直排·左→右",
+      "misread": "橫排·左→右"
+    },
+    "udon": {
+      "description": "「うどん・そば」（烏龍麵與蕎麥麵）直排橫讀，就成了「そどうばん」。",
+      "alt": "烏龍麵與蕎麥麵店招牌的照片",
+      "intended": "直排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "converter": {
+      "description": "「HD video converter」裡的HD看起來像日語「エロ」（色情），於是成了「色情影片轉換器」。",
+      "alt": "HD影片轉換器包裝的照片",
+      "intended": "HD",
+      "misread": "エロ"
+    },
+    "meat": {
+      "description": "「肉のこーべや」這家肉店的招牌從右往左讀，成了「やべーこの肉」，意思是「這肉不妙」。",
+      "alt": "寫著「肉のこーべや」的紅色肉店招牌",
+      "intended": "橫排·左→右",
+      "misread": "橫排·右→左"
+    },
+    "menu": {
+      "description": "順著菜單每行的末尾往下讀，就成了一串有節奏的音節：「ばんばんばん…」。",
+      "alt": "餐廳菜單上重複字元的特寫",
+      "intended": "橫排·左→右",
+      "misread": "直排"
+    },
+    "warning": {
+      "description": "提醒屋頂觀景台地滑的告示，直著讀下去像一首奇怪的詩。",
+      "alt": "由簡短橫排組成的日文警告牌",
+      "intended": "橫排·左→右",
+      "misread": "直排·右→左"
+    },
+    "pillow": {
+      "description": "「スゴイまくら」（超棒的枕頭）的三條橫幅逐條直讀，就成了「スま」「ゴく」「イら」三組看不懂的字。",
+      "alt": "拼成「スゴイまくら」的三條橫幅",
+      "intended": "橫排·左→右",
+      "misread": "直排·左→右"
+    },
+    "drinks": {
+      "description": "飲料單排成三行，直著讀第三欄，假名拼出「コロン」，也就是「冒號」。",
+      "alt": "用三行大字紅色假名寫成的黃色手寫飲料單",
+      "intended": "橫排·左→右",
+      "misread": "直排"
+    },
+    "lift": {
+      "description": "「荷物リフト」「コンベヤ」「投入リフト」在牌子上直排，橫著讀時只剩假名排成「リベリ」和「フヤフ」。",
+      "alt": "白色直長車站招牌，黑色毛筆字直列，旁邊一列紅字",
+      "intended": "直排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "dental": {
+      "description": "四項診療項目從左往右排，直著讀第三欄卻成了「修正牙口」；原本的「牙口好」指牙口好、吃得香。",
+      "alt": "藍色牙科招牌，白色四行診療項目",
+      "intended": "橫排·左→右",
+      "misread": "直排"
+    },
+    "banner": {
+      "description": "從右往左讀是「指望传销致富、生活没有出路」，一句警惕傳銷的警告；從左往右讀卻成了「生活没有出路、指望传销致富」，警告變成了邀請。",
+      "alt": "藍色警方橫幅，兩列白色直排漢字",
+      "intended": "直排·右→左",
+      "misread": "直排·左→右"
+    },
+    "inari": {
+      "description": "從右往左逐級往下排的面板讀作「すべての電車が稲荷駅に停車します」（所有列車都停靠稻荷站），從左往右讀就成了「すまし車停…」。",
+      "alt": "車站牆上茶色面板，白色日文從右向左逐級向下",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "yoyaku": {
+      "description": "牌子上排是「ご予約」，下排是「受付中」；按每塊牌子直著讀，就成了「ご受予付約中」。",
+      "alt": "柵欄上的三塊紅色面板，每塊疊著兩個白字",
+      "intended": "橫排·左→右",
+      "misread": "直排·左→右"
+    },
+    "slogans": {
+      "description": "海報把「人民相信党」放在「没有好下场」上面，連成一句讀，就成了「人民相信党，没有好下场」。",
+      "alt": "紅色施工圍籬上的海報，「人民相信党」在上，「没有好下场」在下",
+      "intended": "兩行",
+      "misread": "一句"
+    },
+    "sign-order": {
+      "description": "店家本來想寫「没有科技，都是手艺」，意思是沒科技、全靠手藝；牌子把「科技」和「手艺」掛反了，成了「没有手艺，都是科技」，正好相反。這家店反而因此爆紅。",
+      "alt": "木製餐館招牌，店名下方寫著「没有手艺，都是科技」",
+      "intended": "没有科技，都是手艺",
+      "misread": "没有手艺，都是科技"
+    },
+    "rumeso": {
+      "description": "一家茶館的「ラーメン」（拉麵）橫幅大約十年前被翻面橫掛，從背面看，鏡像的假名成了「ルーメソ」，店家就這樣留著了。",
+      "alt": "店簷下橫掛的粉色橫幅，白色大假名",
+      "intended": "ラーメン",
+      "misread": "ルーメソ"
+    },
+    "billboard": {
+      "description": "999感冒灵在考試季把廣告看板倒著掛，999的標誌變成666，成了考生之間「考得順」的暗號。",
+      "alt": "倒裝的綠色公車站廣告看板，999的標誌看起來像666",
+      "intended": "999",
+      "misread": "666"
+    },
+    "noren": {
+      "description": "鰻魚店「小川菊」的暖簾把「うなぎ」從右往左寫，從左讀就成了「ぎなう」。",
+      "alt": "深藍色暖簾，左邊「小川菊」，橫排白字「ぎなう」",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "toraya": {
+      "description": "點心店「とらや」（虎屋）把暖簾上的店名從右往左寫，從左讀就成了「やらと」。",
+      "alt": "店門前白暖簾，黑字「やらと」",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "florist": {
+      "description": "花店的招牌把「ハナ」從右往左排，讀成「ナハ」；上方的FLORIST卻照常從左往右。",
+      "alt": "綠色吊牌，FLORIST下方是假名「ナハ」和從右往左寫的電話號碼",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "yamaki": {
+      "description": "老招牌把「山基産業株式会社」從右往左排，從左讀便以「社会式」開頭，公司名整個倒過來。",
+      "alt": "深色木招牌，寫著「社会式株業産基山」，後面還有舊木牌",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "tenpura": {
+      "description": "天婦羅店的暖簾把「天婦羅」從右往左寫，從左讀就成了「羅婦天」。",
+      "alt": "木製店面上一塊深色暖簾，白字「羅婦天」",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "yuujin": {
+      "description": "告示讓買這件商品的顧客去「有人レジ」（人工結帳櫃檯），卻寫成了「友人レジ」，像是不帶朋友就買不了。兩詞都讀yūjin。三列還違反直排慣例，從左往右排。",
+      "alt": "三列直排的手寫告示",
+      "intended": "有人レジ",
+      "misread": "友人レジ"
+    },
+    "nhyo": {
+      "description": "風吹日曬腐蝕了「ショッパーズ」的招牌，只剩「ンョ゛ハー」；上方屋頂的招牌還完整寫著店名。",
+      "alt": "超市外牆，風化後只剩「ンョ゛ハー」的招牌，上方屋頂招牌完好",
+      "intended": "ショッパーズ",
+      "misread": "ンョ゛ハー"
+    },
+    "kaoliang": {
+      "description": "舊標籤把「特級高粱酒」從右往左排，從左讀就成了「酒粱高級特」；金門的標籤在1980年前後改了方向。",
+      "alt": "舊金門高粱酒瓶，紅色標籤文字從右往左",
+      "intended": "橫排·右→左",
+      "misread": "橫排·左→右"
+    },
+    "karamen": {
+      "description": "店名叫「ちからラーメン」，招牌卻把「力」畫成「カ」，只把「ちから」放在小小的注音裡，路人便讀成「カラーメン」（彩色拉麵）。",
+      "alt": "黃色招牌讀作「カラーメン」，第一個字上方有小小的「ちから」",
+      "intended": "ちからラーメン",
+      "misread": "カラーメン"
+    },
+    "graduation": {
+      "description": "畢業展板本想寫「前途亦灿灿」，卻印成了「烂烂」，祝詞變成了「前途一片腐爛」。",
+      "alt": "畢業展板「人生路漫 前途亦烂烂」，「烂烂」被紅圈標出",
+      "intended": "前途亦灿灿",
+      "misread": "前途亦烂烂"
+    },
+    "poster-711": {
+      "description": "海報本想說「夯爆了」（超熱門），卻印成「劣爆了」（糟透了），廣告反而罵起自己賣的冰淇淋。",
+      "alt": "7-Eleven海報「听劝上架啦，劣爆了」，上方是冰淇淋照片",
+      "intended": "夯爆了",
+      "misread": "劣爆了"
+    },
+    "mirrored-gate": {
+      "description": "社區大門的字是用模板從反面噴的，「金秋小区」每一筆都成了鏡像；後來重刷也照舊，錯誤留了二十年。",
+      "alt": "社區大門，「金秋小区」四個字塗成了鏡像",
+      "intended": "橫排·左→右",
+      "misread": "鏡像"
+    },
+    "kitasenju": {
+      "description": "「北千住」的站牌翻新時把「千」印成了「干」，下面的注音仍是「きたせんじゅ」。",
+      "alt": "車站牌「北干住」，下方注音「きたせんじゅ」和Kita-senju",
+      "intended": "北千住",
+      "misread": "北干住"
+    },
+    "wife": {
+      "description": "店裡想寫Wi-Fi，招牌卻寫著「wifeあります」（有老婆），下面還寫著充電OK。",
+      "alt": "白板寫著「wifeあります 充電OK」，下方是牛舌菜單",
+      "intended": "Wi-Fiあります",
+      "misread": "wifeあります"
+    },
+    "mataichi": {
+      "description": "鰻魚店「うなぎの又一」的停車場招牌，把店名「又一」畫得像片假名「ヌー」。",
+      "alt": "鰻魚店的停車招牌，店名「又一」看起來像片假名「ヌー」",
+      "intended": "又一",
+      "misread": "ヌー"
+    },
+    "spouse": {
+      "description": "南三陸的避難指示牌把「スポーツ交流村」譯成「Spouse Exchange Village」；sports被錯拼成spouse（配偶）。",
+      "alt": "並列寫著「スポーツ交流村」和「Spouse Exchange Village」的牌子",
+      "intended": "Sports",
+      "misread": "Spouse"
+    },
+    "summit": {
+      "description": "登山道的牌子上寫著「山頂はこちら」（山頂往這邊），下面的機器翻譯卻是「Click here for the summit」，好像山頂是個連結。",
+      "alt": "黃色箭頭牌「山頂はこちら」，下方英文「Click here for the summit」",
+      "intended": "山頂はこちら",
+      "misread": "Click here"
+    },
+    "panda": {
+      "description": "動物園請大家安靜觀賞；中文的「静静請看」也能讀成「請看靜靜」，把副詞變成了熊貓的名字。",
+      "alt": "熊貓海報，疊著「お静かにご覧ください」「Quiet Please」「静静請看」",
+      "intended": "お静かに",
+      "misread": "静静請看"
+    },
+    "soldout": {
+      "description": "站牌列出發車時間、車廂數和車門數；8:21那班車的車門數一欄寫著「Sold Out」。這是「満席」的英譯，意思是滿座，不是售罄。",
+      "alt": "車站顯示幕，車門欄裡是8:21、8Car和Sold Out",
+      "intended": "満席",
+      "misread": "Sold Out"
+    },
+    "lunch": {
+      "description": "橫幅上寫著「ランチ 1000円～」（午餐1000日圓起）。字用平假名寫成，被風吹得「ら」彎成「う」，看起來成了「うんち」（大便）。",
+      "alt": "風中翻動的白色橫幅，「うんち」下面是「0」",
+      "intended": "ランチ",
+      "misread": "うんち"
+    },
+    "rikei": {
+      "description": "「野菜直売所」（蔬菜直銷點）的橫幅掛反了；從背面看，鏡像的字成了「理系直売所」（理科直銷點）。",
+      "alt": "從背面看，鏡像文字成了「理系直売所」的綠色橫幅",
+      "intended": "野菜直売所",
+      "misread": "理系直売所"
+    },
+    "irasshai": {
+      "description": "同樣是掛反的橫幅：「いらっしゃいませ」（歡迎光臨）從背面讀成了「りさっしゃいまサ」。",
+      "alt": "從背面看，鏡像假名成了「りさっしゃいまサ」的紅色橫幅",
+      "intended": "いらっしゃいませ",
+      "misread": "りさっしゃいまサ"
+    },
+    "shachi": {
+      "description": "「シャモ鍋」（軍雞鍋）的橫幅掛反後，鏡像的字成了「シャチ鍋」（虎鯨鍋），雞肉鍋變成了虎鯨鍋。",
+      "alt": "從背面看的白色橫幅「シャチ鍋」，配有火鍋照片",
+      "intended": "シャモ鍋",
+      "misread": "シャチ鍋"
+    },
+    "bonkhatsu": {
+      "description": "「盆提灯」的橫幅從背面讀成了「盆髪城」：盂蘭盆節的頭髮城堡。",
+      "alt": "從背面看，鏡像文字成了「盆髪城」的米色橫幅",
+      "intended": "盆提灯",
+      "misread": "盆髪城"
+    },
+    "usomasakoshi": {
+      "description": "玉米的橫幅從背面讀成了「うそまさこし」，開頭就是「うそ」（謊話）。",
+      "alt": "從背面看，紅色假名成了「うそまさこし」的玉米橫幅",
+      "intended": "とうもろこし",
+      "misread": "うそまさこし"
+    },
+    "mad": {
+      "description": "卡拉OK的橫幅掛反了，品牌名「ＤＡＭ」變成了「ＭＡＤ」。",
+      "alt": "從背面拍的紅色橫幅，頂部寫著MAD",
+      "intended": "ＤＡＭ",
+      "misread": "ＭＡＤ"
+    },
+    "ryuma": {
+      "description": "高知「リョーマの休日」（龍馬的假日）的橫幅從背面看，鏡像假名成了「リューマの村日」（龍馬的村日）。",
+      "alt": "從背面看的高知白色橫幅，假名成了「リューマの村日」",
+      "intended": "リョーマの休日",
+      "misread": "リューマの村日"
+    },
+    "huixiang": {
+      "description": "燈箱上寫著「徽乡宴府」，下面的木匾卻是「微乡宴府」，少了「徽」的上半部。店家說這是故意的。",
+      "alt": "亮燈招牌「徽乡宴府」，下方木匾「微乡宴府」",
+      "intended": "徽乡宴府",
+      "misread": "微乡宴府"
+    },
+    "polyu": {
+      "description": "中秋橫幅引用蘇軾的「千里共嬋娟」，簡轉繁時沒有校對，「里」變成了「裡」（裡面）。",
+      "alt": "紫色橫幅「但願人長久，千裡共嬋娟」",
+      "intended": "千里共嬋娟",
+      "misread": "千裡共嬋娟"
+    },
+    "haitang": {
+      "description": "吳江的店賣海棠糕，招牌卻把「棠」寫成「堂」；當地人爭論這是粗心還是行銷手法。",
+      "alt": "青綠色招牌，黃字「梅花糕 海堂糕」",
+      "intended": "海棠糕",
+      "misread": "海堂糕"
+    },
+    "disncy": {
+      "description": "香港的臨時路牌把迪士尼拼成「Disncy」，把東涌拼成「Tung Chun」，兩處都少拼或拼錯了字母。",
+      "alt": "黃色臨時路牌，寫著Tung Chun和Disncy",
+      "intended": "Disney",
+      "misread": "Disncy"
+    },
+    "human": {
+      "description": "上海新地鐵站把「呼玛路」標成「Human Road」，是輸入法自動補完的結果；「富锦路」也成了「Fujin Poad」。",
+      "alt": "地鐵標牌「呼玛路」上方是「Human Road」，n被紅圈標出",
+      "intended": "Huma Road",
+      "misread": "Human Road"
+    },
+    "friedfish": {
+      "description": "公園禁止的是「炸鱼」，即用炸藥捕魚；翻譯把「炸」當成「油炸」，於是禁止的是炸魚這道菜。",
+      "alt": "公園告示牌，「禁止炸鱼」被譯成「No Fried Fish」",
+      "intended": "禁止炸鱼",
+      "misread": "No Fried Fish"
+    },
+    "menu-rhythm": {
+      "description": "油麻地的茶餐廳按讀音寫菜單：「黑椒雞扒飯」寫成「克召雞扒反」，要用粵語唸出來才看得懂。",
+      "alt": "按讀音拼寫的茶餐廳手寫菜單",
+      "intended": "黑椒雞扒飯",
+      "misread": "克召雞扒反"
+    },
+    "nuclear": {
+      "description": "船票告示上寫著「核载12人」，即核定載客十二人；英文譯成「nuclear loading」，彷彿這艘船靠核反應爐航行。",
+      "alt": "船票告示「核载12人」和英文「nuclear loading 12 people」",
+      "intended": "核载 12人",
+      "misread": "nuclear loading"
+    },
+    "carefully": {
+      "description": "昭餘古城的廁所門口寫著「小心碰头」，提醒別撞到頭；英文逐字譯成「Carefully Meet」。",
+      "alt": "小牌子「小心碰头」，下方英文「Carefully Meet」",
+      "intended": "小心碰头",
+      "misread": "Carefully Meet"
+    },
+    "lionforest": {
+      "description": "蘇州的路燈牌給「平江路」配上了隔壁園林「狮子林」的英文名，還縮寫成「THE LION FOREST GARD」。",
+      "alt": "茶色路燈牌，把「平江路」標成「THE LION FOREST GARD」",
+      "intended": "平江路",
+      "misread": "Lion Forest Gard"
+    },
+    "slip": {
+      "description": "地磚上寫著「小心地滑」，提醒地面濕滑；逐字讀時「地」成了副詞，整句變成「小心地滑倒」。",
+      "alt": "綠色告示牌「小心地滑」，下方英文「Slip carefully」",
+      "intended": "小心地滑",
+      "misread": "Slip carefully"
+    },
+    "hottopic": {
+      "description": "咖啡館的黑板寫著「ホットドック」，比「ホットドッグ」（熱狗）少一個濁音記號；下面還寫著「Hot topic」，既不是熱狗，也不是話題。",
+      "alt": "黑板「ホットドック」，下方「Hot topic」",
+      "intended": "ホットドッグ",
+      "misread": "Hot topic"
+    },
+    "ganmo": {
+      "description": "自助餐的標籤寫著「がんも煮物」，即煮油豆腐餅；英文譯成「Boiled cancer」，把「がん」當成了癌。",
+      "alt": "自助餐卡片「がんも煮物」，下方「Boiled cancer」",
+      "intended": "がんも煮物",
+      "misread": "Boiled cancer"
+    },
+    "emu": {
+      "description": "西安至成都的列車廁所請求乘客在與其他「动车」交會時不要沖水；英文把動車縮寫成「EMU」，結果成了「遇見鴯鶓時不要沖水」。",
+      "alt": "列車廁所標牌「与动车交汇时请勿冲水」，下方「NO FLUSHING WHILE MEETING EMU」",
+      "intended": "勿与动车交汇冲水",
+      "misread": "Meeting EMU"
+    },
+    "civil": {
+      "description": "路牌請駕駛保持行車「文明」；英文卻成了「SET UP THE CIVILIZATION PASSAGE」，命令人設立一條文明通道。",
+      "alt": "藍色公路牌「建文明通道」，下方「SET UP THE CIVILIZATION PASSAGE」",
+      "intended": "建文明通道",
+      "misread": "Civil. Passage"
+    },
+    "nocandy": {
+      "description": "超市給「无糖食品专架」配上「There be no candy food」，把貨架名稱寫成了「這裡沒有糖果」的句子。",
+      "alt": "黃色超市標牌「无糖食品专架」，下方「There be no candy food」",
+      "intended": "无糖食品",
+      "misread": "no candy food"
+    },
+    "levelgap": {
+      "description": "上海渡口的「注意高低空档」（注意船與岸之間的落差）被譯成公文腔的「NOTE THAT THE LEVEL OF GAP」。",
+      "alt": "上海渡口標牌「注意高低空档」，下方「NOTE THAT THE LEVEL OF GAP」",
+      "intended": "注意高低空档",
+      "misread": "Level of Gap"
+    },
+    "climmbing": {
+      "description": "天梯山石窟的牌子寫著「请勿攀爬」；英文多了一個m、又插進一個b，成了「No climmbing」。",
+      "alt": "茶色牌子「请勿攀爬」，下方「No climmbing」",
+      "intended": "请勿攀爬",
+      "misread": "No climmbing"
+    },
+    "justdoti": {
+      "description": "桃園的活動廣告看板借用了Nike的口號，卻把最後兩個字母顛倒，印成「JUST DO TI」。",
+      "alt": "活動廣告看板，大寫「DO TI」",
+      "intended": "JUST DO IT",
+      "misread": "JUST DO TI"
+    },
+    "shijuku": {
+      "description": "JR西船橋站的指示牌把「新宿」寫成「Shijuku」，少了一個n；更正方式是在缺字母處貼一張白貼紙。",
+      "alt": "車站牌「新宿」，上面貼著「Shijuku」",
+      "intended": "Shinjuku",
+      "misread": "Shijuku"
+    },
+    "yen": {
+      "description": "貼紙印的是一排「￥」；倒過來看，筆畫就成了「夫」，小店彷彿按張賣丈夫。",
+      "alt": "一版紅色「￥」貼紙，倒過來看像「夫」",
+      "intended": "￥",
+      "misread": "夫"
+    },
+    "zibo": {
+      "description": "淄博的廣告看板漏掉了「关爱未成年人」裡的「未」，標語變成請公眾關愛成年人。",
+      "alt": "廣告看板，被紅圈標出的那行寫著「关爱和保护成年人」",
+      "intended": "关爱未成年人",
+      "misread": "关爱成年人"
+    },
+    "henan-beijing": {
+      "description": "「出口374」的路牌把「河北」和「南京」分兩行排列；按欄直讀，四個字就成了「河南」和「北京」。圖片經過編輯，原標牌不明。",
+      "alt": "綠色高速路牌「出口374」，「河北」在上「南京」在下，右下有向右上的箭頭",
+      "intended": "橫排·左→右",
+      "misread": "直排"
+    },
+    "tsutaya": {
+      "description": "高知的卡牌店祝賀冠軍時寫成「クソヘタ怪人石神」；他的暱稱本是「クセヘタ」，セ和ソ對調，變成了「玩得爛透了」。",
+      "alt": "寫著「誤:クソヘタ怪人石神」「正:クセヘタ怪人石神」的訂正貼文",
+      "intended": "クセヘタ",
+      "misread": "クソヘタ"
+    },
+    "teabag": {
+      "description": "手搖飲店的封口貼寫著「打包在忙，吸管别忘」；這裡該用「再」（再忙也別忘了吸管），錯成「在」，提醒就成了狀態回報。",
+      "alt": "飲料店封口貼「打包在忙 吸管别忘」",
+      "intended": "打包再忙",
+      "misread": "打包在忙"
+    },
+    "nowwa": {
+      "description": "Nowwa Coffee的燈箱在代言人姓名的位置寫上「帅气青年男性」，代替了他的本名。",
+      "alt": "海報上，品牌名旁直排著「帅气青年男性」",
+      "intended": "杨洋",
+      "misread": "帅气青年男性"
+    },
+    "lamb": {
+      "description": "上海的羊肉店按份標價「19元（客）」，卻把「客」打成「克」，成了「19元（克）」：一克19元，一斤要9500元。",
+      "alt": "菜單把三道羊肉菜標成「19元（克）」，被紅圈標出",
+      "intended": "19元（客）",
+      "misread": "19元（克）"
+    },
+    "tuni": {
+      "description": "上海迪士尼的年卡手冊把「迪士尼」印成「迪土尼」，「士」寫成「土」，園名多了一個「tu」。",
+      "alt": "迪士尼年卡上的一行「上海迪士尼乐园」，箭頭指向「土」",
+      "intended": "迪士尼",
+      "misread": "迪土尼"
+    },
+    "killfish": {
+      "description": "大創的稻田魚用土寫著「for killifish」（適合稻田魚），少了一個i變成「killfish」，成了「殺魚的土」。",
+      "alt": "大創的道歉告示，寫著「誤:killfish 正:killifish」",
+      "intended": "killifish",
+      "misread": "killfish"
+    },
+    "heelo": {
+      "description": "瑞幸咖啡Hello Kitty吊飾的水洗標把HELLO印成HEELO；多出來的E讓問候在網上變成了「喝喽」。",
+      "alt": "藍色水洗標，HEELO KITTY下面印著luckin coffee",
+      "intended": "HELLO KITTY",
+      "misread": "HEELO KITTY"
+    },
+    "hayabue": {
+      "description": "松戶站前支持者的手舉牌把「高市早苗」印成「高市早笛」，苗換成笛，候選人成了笛子。",
+      "alt": "寫著「高市 早笛」的街頭演講手舉牌",
+      "intended": "高市早苗",
+      "misread": "高市早笛"
+    },
+    "meiwaku": {
+      "description": "施工告示把「ご迷惑をおかけします」（造成您的困擾）和「ご協力をお願いします」（請協助）混成「ご迷惑をお願いします」，成了「請給大家添麻煩」。",
+      "alt": "寫著「ご迷惑をお願いします」和「原状回復工事を行っています」的施工牌",
+      "intended": "ご迷惑をおかけします",
+      "misread": "ご迷惑をお願いします"
+    },
+    "unchi": {
+      "description": "豬排店「豬排屋」列出極上、絕品中華、和風三款午餐，但每個「ラ」都寫成了「う」：極上うンチ、絶品中華うンチ、和風うンチ。",
+      "alt": "紅色招牌寫著「美味 豬排屋」，三行午餐都成了「うンチ」",
+      "intended": "ランチ",
+      "misread": "うンチ"
+    },
+    "noppo": {
+      "description": "のっぽくん（長腿君）的資料卡把身高寫成「10.5m」，正確單位是「10.5cm」，於是成了一隻十公尺高的倉鼠。",
+      "alt": "官方訂正圖，把10.5m與更正後的10.5cm並列",
+      "intended": "10.5cm",
+      "misread": "10.5m"
+    },
+    "imagry": {
+      "description": "杯身上把「IMAGERY」印成了「IMAGRY」，少了一個E，成了一個不存在的詞。",
+      "alt": "紙杯上的「IMAGRY」被紅框圈出",
+      "intended": "IMAGERY",
+      "misread": "IMAGRY"
+    },
+    "yisi": {
+      "description": "升職公告稱讚同事做事「一絲不苟」，卻印成「一絲不掛」，一字之差意思天差地遠。",
+      "alt": "升職公告上被標示的「處事一絲不掛」",
+      "intended": "一絲不苟",
+      "misread": "一絲不掛"
+    },
+    "double-fight": {
+      "description": "英文菜單把「雙拼」（兩種配菜）譯成「double fight」（雙重打鬥），把「腸粉」譯成「intestine powder」（腸子的粉末）。",
+      "alt": "菜單牌上「蘿蔔生菜雙拼」與「Radish and lettuce double fight」並列",
+      "intended": "雙拼",
+      "misread": "double fight"
+    },
+    "cold-is-self": {
+      "description": "告示寫「お冷はセルフサービスです」（冰水自助），英文卻譯成「cold is self」，讀來像在說「冷淡的是自己」。",
+      "alt": "寫著「お冷はセルフサービスです」和「cold is self・冷是自己」的告示牌",
+      "intended": "セルフサービス",
+      "misread": "cold is self"
+    },
+    "faan": {
+      "description": "手寫快餐牌把每道飯類的「飯」都寫成「反」，「咖喱肉片飯」成了「咖喱肉片反」。",
+      "alt": "手寫快餐牌上的「咖喱肉片反」與「雞反」",
+      "intended": "咖喱肉片飯",
+      "misread": "咖喱肉片反"
+    },
+    "guzhang": {
+      "description": "經理嫌員工告示上的「壞咗」太口語，動手改成「固障」，正確的寫法是「故障」。",
+      "alt": "貼在店鋪櫃檯上的「固障」紙條",
+      "intended": "故障",
+      "misread": "固障"
+    },
+    "wuxian": {
+      "description": "競選看板本該寫「你＋台北 就是無限」，印成了「就無是限」，是與無顛倒，口號不成句。",
+      "alt": "寫著「台北 就無是限」並畫了紅圈的競選看板",
+      "intended": "就是無限",
+      "misread": "就無是限"
+    },
+    "gimpo": {
+      "description": "金浦機場把韓文航廈名稱寫成片假名，「国際線」成了「ククチェソン」，其實是韓語「국제선」的音譯。",
+      "alt": "機場指示牌上「国际航线 ククチェソン」與「국제선」並列",
+      "intended": "国際線",
+      "misread": "ククチェソン"
+    },
+    "britian": {
+      "description": "棕色旅遊指示牌把「ss Great Britain」印成「ss Great Britian」，i和a顛倒了。",
+      "alt": "寫著「ss Great Britian」的棕色路牌",
+      "intended": "Great Britain",
+      "misread": "Great Britian"
+    },
+    "paulente": {
+      "description": "澤西島的路牌把「La Pulente」寫成「La Paulente」，多了一個a。",
+      "alt": "澤西島寫著「La Paulente」的路牌",
+      "intended": "La Pulente",
+      "misread": "La Paulente"
+    },
+    "consejales": {
+      "description": "盧克市的指示牌把市議員寫成「CONSEJALES」，正確的西班牙語是「concejales」，c被寫成了s。",
+      "alt": "用紅圈標出「CONSEJALES」的市政指示牌",
+      "intended": "CONCEJALES",
+      "misread": "CONSEJALES"
+    },
+    "patick": {
+      "description": "渥太華的綠色路牌把「St. Patrick」寫成「St. Patick」，少了一個R。",
+      "alt": "寫著「Rue St. Patick Street」的渥太華路牌",
+      "intended": "St. Patrick",
+      "misread": "St. Patick"
+    },
+    "neufchateau": {
+      "description": "萊格利斯的路牌把「Neufchâteau」寫成「Neuchâteau」，少了一個f，從2020年一直掛到有駕駛舉報。",
+      "alt": "寫著「Neuchâteau」的藍色公路指示牌",
+      "intended": "Neufchâteau",
+      "misread": "Neuchâteau"
+    },
+    "weisenfels": {
+      "description": "B91公路的高架路牌把「Weißenfels」寫成「Weisenfels」，旁邊的路牌卻正確寫著「Weißenfels-Süd」。",
+      "alt": "寫著「Weisenfels」的路牌，旁邊是「Weißenfels-Süd」",
+      "intended": "Weißenfels",
+      "misread": "Weisenfels"
+    },
+    "donizzetti": {
+      "description": "貝加莫省布雷姆巴泰的路牌把作曲家董尼采第寫成「Donizzetti」，多了一個z。",
+      "alt": "上下對照的「G. Donizetti」與「G. Donizzetti」路牌",
+      "intended": "via Donizetti",
+      "misread": "via Donizzetti"
+    },
+    "observatoly": {
+      "description": "香港的路牌把「Observatory Road」寫成「Observatoly Road」，路政署稱承辦商參照了舊而刮花的標牌。",
+      "alt": "寫著「Observatoly Road」與「天文臺道」的路牌",
+      "intended": "Observatory Road",
+      "misread": "Observatoly Road"
+    },
+    "visivting": {
+      "description": "羅塞爾橋上的歡迎橫幅寫著「Thanks for visivting」，visiting的第二個i印成了v。",
+      "alt": "寫著「Thanks for visivting」的橫幅",
+      "intended": "visiting",
+      "misread": "visivting"
+    },
+    "califorina": {
+      "description": "丹佛的「California Street」路牌印成「Califorina St」，n和i顛倒了，市長發文後路牌被更換。",
+      "alt": "寫著「Califorina St」的丹佛綠色路牌",
+      "intended": "California St",
+      "misread": "Califorina St"
+    },
+    "electirc": {
+      "description": "萊德尼的路面標線把「ELECTRIC VEHICLES」寫成「ELECTIRC VEHICLES」，市長還讓員工確認照片不是AI生成的。",
+      "alt": "寫著「ELECTIRC VEHICLES」的路面標線",
+      "intended": "ELECTRIC VEHICLES",
+      "misread": "ELECTIRC VEHICLES"
+    },
+    "vehicls": {
+      "description": "萊德尼出錯幾天後，辛德福德的電動車位標線少了一個e：「ELECTRIC VEHICLS ONLY」。兩處後來都重畫。",
+      "alt": "寫著「ELECTRIC VEHICLS ONLY」的路面標線",
+      "intended": "ELECTRIC VEHICLES",
+      "misread": "ELECTRIC VEHICLS"
+    },
+    "soul-of-coffee": {
+      "description": "泰國的SoulZen Cafe把英文「SOUL OF COFFEE」用字形相近的假名印在杯子上。按日語讀不通，換成形近的拉丁字母才讀得出來。",
+      "alt": "一個塑膠杯，上行為「らロひレ」，下行為「ロチ てロチチモモ」，下面印著菜單",
+      "intended": "SOUL",
+      "misread": "らロひレ"
+    },
+    "dumpling-menu": {
+      "description": "「新增：水饺」的告示上，猪肉大葱、猪肉芹菜、猪肉香菇、韭菜鸡蛋四種水餃和炒方便面排成五行，每行四個字。直著按欄讀，就成了「葱菜菇蛋面」「大芹香鸡便」「肉肉肉菜方」「猪猪猪韭炒」。",
+      "alt": "印著「新增：水饺」的告示，菜名被拆成一欄欄單字",
+      "intended": "橫排·左→右",
+      "misread": "直排·右→左"
+    },
+    "tray-return": {
+      "description": "北海道一處休息站餐廳的「食器返却口」標示牌在「返還窓口」「반환구」旁附了簡體中文，卻寫成了「返逐雷口」。「返还窗口」裡的「还」和「窗」分別被寫成了形近的「逐」和「雷」。",
+      "alt": "木紋底板上的餐具回收標示，印有「食器返却口」「RETURN TRAYS HERE」，下方白條寫著「返逐雷口/返還窓口/반환구」",
+      "intended": "返还窗口",
+      "misread": "返逐雷口"
+    }
+  },
+  "sponsor": {
+    "label": "贊助",
+    "close": "關閉",
+    "lead": "誤寫是我獨自開發的專案，沒有資金支持。所有人都可以免費使用，我也希望一直免費維護下去。",
+    "ask": "如果誤寫對你有幫助，你的小額贊助能讓我更有時間繼續改進它。",
+    "howTo": "如何贊助",
+    "step1": "點擊下方的任一按鈕。",
+    "step2": "選擇金額。",
+    "step3": "用信用卡付款，無需註冊。",
+    "kofi": "單次或每月贊助",
+    "ofuse": "留言贊助",
+    "company": "企業贊助",
+    "companyHint": "也歡迎企業贊助。請聯絡mkpoli@mkpo.li。",
+    "thanks": "感謝你使用誤寫💗",
+    "supporters": "最近支持者",
+    "anonymous": "某人"
+  }
+}

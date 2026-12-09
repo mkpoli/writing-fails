@@ -60,7 +60,7 @@ test('build requires annotation files, renders curated descriptions, and rejects
     const text = description.slice(0, 3)
     const annotationDir = join(dir, 'content/description-languages')
     mkdirSync(annotationDir)
-    const localeFiles = ['en', 'ja', 'zh-Hans', 'ko'].map(locale => join(annotationDir, `${locale}.json`))
+    const localeFiles = ['en', 'ja', 'zh-Hans', 'zh-Hant', 'ko', 'vi'].map(locale => join(annotationDir, `${locale}.json`))
     for (const path of localeFiles) writeFileSync(path, '{}')
     for (const path of localeFiles) {
       unlinkSync(path)

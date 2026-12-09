@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Writing fails",
+  "short_name": "Writing fails",
+  "description": "Bộ sưu tập các trường hợp đọc nhầm do hướng chữ, bố cục, hình dạng chữ, lỗi chính tả, cách diễn đạt, chữ viết xa lạ hoặc dịch thuật.",
+  "lang": "vi",
+  "start_url": "/vi/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f6f4",
+  "theme_color": "#f7f6f4",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
