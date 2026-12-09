@@ -769,6 +769,12 @@
       "alt": "Áp phích truyện tranh 鎮魂街 có tiêu đề thư pháp viết chữ 魂 thành ⿰雲鬼",
       "intended": "鎮魂街",
       "misread": "鎮⿰雲鬼街"
+    },
+    "fuck-goods": {
+      "description": "Biển siêu thị 干货计价处 (“quầy cân giá đồ khô”) gộp chữ 乾 (“khô”) và 幹 (“làm”, tiếng lóng thô tục) vào chữ giản thể 干; dịch máy đã chọn nghĩa thô tục.",
+      "alt": "Biển siêu thị màu xanh ghi 干货计价处 phía trên dòng FUCK THE CERTAIN PRICE OF GOODS cạnh mũi tên đỏ chỉ xuống",
+      "intended": "Đồ khô",
+      "misread": "Fuck … goods"
     }
   },
   "sponsor": {

@@ -2198,5 +2198,25 @@
     "reading": null,
     "keywords": "Chinese poster 镇魂街 鎮魂街 鎮⿰雲鬼街 魂 云 雲 Rakshasa Street conversion",
     "number": 110
+  },
+  {
+    "id": "fuck-goods",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Fuck the Certain Price of Goods",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/fuck-goods.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=3530"
+    },
+    "credit": {
+      "role": "photo-via",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=3530"
+    },
+    "reading": null,
+    "keywords": "Chinese sign 干货计价处 干货 乾貨 幹 fuck goods dry goods Chinglish translation",
+    "number": 111
   }
 ]

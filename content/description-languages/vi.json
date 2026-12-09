@@ -1351,5 +1351,24 @@
       "text": "⿰雲鬼",
       "lang": "zh-Hant"
     }
+  ],
+  "fuck-goods": [
+    {
+      "text": "干货计价处",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "乾",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "幹",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "干",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ]
 }
