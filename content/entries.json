@@ -944,7 +944,7 @@
     "number": 48,
     "type": "banner",
     "language": "chinese",
-    "kind": "typo",
+    "kind": "conversion",
     "title": "千裡共嬋娟",
     "titleLang": "zh-Hant",
     "image": {
@@ -957,7 +957,7 @@
       "href": "https://news.now.com/watch/content/%e3%80%90%e7%84%a1%e4%ba%ba%e6%a0%a1%e5%b0%8d%ef%bc%9f%e3%80%91%e7%90%86%e5%a4%a7%e4%b8%ad%e7%a7%8b%e6%a9%ab%e9%a1%8d%e3%80%80%e8%98%87%e8%bb%be%e5%90%8d%e4%bd%9c%e3%80%8a%e6%b0%b4%e8%aa%bf%e6%ad%8c/"
     },
     "reading": null,
-    "keywords": "Chinese Signs 千里共嬋娟 千裡共嬋娟 banner typo"
+    "keywords": "Chinese Signs 千里共嬋娟 千裡共嬋娟 banner conversion"
   },
   {
     "id": "haitang",

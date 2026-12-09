@@ -14,7 +14,7 @@ const locales = [
   { code: 'ko', path: 'ko/', label: '한국어', ogLocale: 'ko_KR' },
 ]
 
-const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'damage']
+const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'conversion', 'damage']
 const langOrder = ['korean', 'chinese', 'japanese', 'english', 'french', 'spanish', 'german', 'italian', 'portuguese', 'other']
 
 const entries = JSON.parse(readFileSync(join(root, 'content/entries.json'), 'utf8'))
