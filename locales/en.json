@@ -101,7 +101,10 @@
     "license": "Site text & code: {cc0} · Images: see sources",
     "backToTop": "BACK TO TOP ↑",
     "related": "Related projects",
-    "gallery": "Writing Systems"
+    "atlas": "Glyph Atlas",
+    "compendium": "Rare Character Compendium",
+    "gallery": "Writing Systems",
+    "chat": "Matrix chat"
   },
   "entries": {
     "land": {

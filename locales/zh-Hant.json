@@ -101,7 +101,10 @@
     "license": "站內文字與程式碼：{cc0}；圖片：見來源",
     "backToTop": "回到頂部 ↑",
     "related": "相關專案",
-    "gallery": "文字專題"
+    "atlas": "字形大圖譜",
+    "compendium": "珍字集覽",
+    "gallery": "文字專題",
+    "chat": "Matrix聊天室"
   },
   "entries": {
     "land": {
