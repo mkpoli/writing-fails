@@ -775,6 +775,12 @@
       "alt": "A green supermarket sign reading 干货计价处 above FUCK THE CERTAIN PRICE OF GOODS beside a red down arrow",
       "intended": "Dry goods",
       "misread": "Fuck … goods"
+    },
+    "shanzuohun": {
+      "description": "A public service poster in Mainland China writes 善作魂 (“goodness as the soul”) in calligraphy, mistakenly expanding the 云 inside 魂 to 雲 as if it were a simplified character, creating the nonexistent ⿰雲鬼.",
+      "alt": "A street public service poster in China with large brush calligraphy writing 魂 as ⿰雲鬼 below 善作",
+      "intended": "善作魂",
+      "misread": "善作⿰雲鬼"
     }
   },
   "sponsor": {

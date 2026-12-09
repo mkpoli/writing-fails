@@ -775,6 +775,12 @@
       "alt": "Biển siêu thị màu xanh ghi 干货计价处 phía trên dòng FUCK THE CERTAIN PRICE OF GOODS cạnh mũi tên đỏ chỉ xuống",
       "intended": "Đồ khô",
       "misread": "Fuck … goods"
+    },
+    "shanzuohun": {
+      "description": "Áp phích tuyên truyền ở Trung Quốc đại lục viết thư pháp 善作魂 nhưng nhầm bộ phận 云 trong chữ 魂 là dạng giản thể của 雲, biến thành chữ ⿰雲鬼 không tồn tại.",
+      "alt": "Áp phích công ích ngoài đường với chữ thư pháp lớn dưới dòng 善作 viết chữ 魂 thành ⿰雲鬼",
+      "intended": "善作魂",
+      "misread": "善作⿰雲鬼"
     }
   },
   "sponsor": {
