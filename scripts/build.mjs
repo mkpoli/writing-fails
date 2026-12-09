@@ -18,7 +18,7 @@ const locales = [
 
 const galleryLocales = new Set(['ja', 'zh-Hans', 'zh-Hant', 'ko'])
 
-const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'damage']
+const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'conversion', 'damage']
 const langOrder = ['korean', 'chinese', 'japanese', 'english', 'french', 'spanish', 'german', 'italian', 'portuguese', 'other']
 
 const entries = JSON.parse(readFileSync(join(root, 'content/entries.json'), 'utf8'))

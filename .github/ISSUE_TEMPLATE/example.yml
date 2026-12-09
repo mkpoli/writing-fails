@@ -28,6 +28,7 @@ body:
         - Wording
         - Unfamiliar
         - Translation
+        - Conversion
         - Damage
     validations:
       required: true
