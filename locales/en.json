@@ -103,7 +103,10 @@
     "license": "Site text & code: {cc0} · Images: see sources",
     "backToTop": "BACK TO TOP ↑",
     "related": "Related projects",
-    "gallery": "Writing Systems"
+    "atlas": "Glyph Atlas",
+    "compendium": "Rare Character Compendium",
+    "gallery": "Writing Systems",
+    "chat": "Matrix chat"
   },
   "entries": {
     "land": {
@@ -723,6 +726,36 @@
       "alt": "A wood-panel tray-return sign reading 食器返却口 and RETURN TRAYS HERE above a white strip printed 返逐雷口/返還窓口/반환구",
       "intended": "返还窗口",
       "misread": "返逐雷口"
+    },
+    "buglar-alarms": {
+      "description": "A security firm's banner in Canterbury advertises Locksmiths, Key Cutting and “Buglar Alarms”—dropping the first r from Burglar.",
+      "alt": "A navy and red shop banner reading Locksmiths, Key Cutting above Buglar Alarms, CCTV, Fire",
+      "intended": "Burglar Alarms",
+      "misread": "Buglar Alarms"
+    },
+    "princess-st": {
+      "description": "A traffic sign on Frederick Street in Edinburgh warns of restricted access to “Princess St.”, adding an extra s to Princes Street.",
+      "alt": "A blue road sign reading Entry to Princess St. restricted 80 yards ahead with Edinburgh Castle behind it",
+      "intended": "Princes St.",
+      "misread": "Princess St."
+    },
+    "hauptweg": {
+      "description": "A notice in Schwechat forbids Das Lärmen im Innenhof sowie des gesamten Hauptweges. Switching from im to the genitive des makes the sign ban the main path itself from making noise.",
+      "alt": "A white metal sign with a red border reading DAS LÄRMEN IM INNENHOF SOWIE DES GESAMTEN HAUPTWEGES IST VERBOTEN!",
+      "intended": "am Hauptweg",
+      "misread": "des Hauptweges"
+    },
+    "dune-de-sud": {
+      "description": "A street blade in Quebec's Magdalen Islands labels Chemin de la Dune-du-Sud as CH. DE LA DUNE-DE-SUD, dropping the contracted article du.",
+      "alt": "A blue street sign against a clear sky reading CH. DE LA DUNE-DE-SUD",
+      "intended": "Dune-du-Sud",
+      "misread": "Dune-de-Sud"
+    },
+    "feed-monarch": {
+      "description": "An HP LaserJet 4 display asks for a Monarch-size envelope in the manual envelope tray by shortening it to ME FEED MONARCH.",
+      "alt": "A glowing blue dot-matrix printer display reading ME FEED MONARCH",
+      "intended": "Load Monarch",
+      "misread": "ME FEED MONARCH"
     }
   },
   "sponsor": {

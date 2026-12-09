@@ -83,5 +83,7 @@
   "weisenfels": [{"text":"Weisenfels","lang":"de"},{"text":"Weißenfels-Süd","lang":"de"}],
   "donizzetti": [{"text":"Gaetano Donizetti","lang":"it"},{"text":"via Donizzetti","lang":"it"}],
   "dumpling-menu": [{"text":"新增：水饺","lang":"zh-Hans"},{"text":"猪肉大葱","lang":"zh-Hans"},{"text":"猪肉芹菜","lang":"zh-Hans"},{"text":"猪肉香菇","lang":"zh-Hans"},{"text":"韭菜鸡蛋","lang":"zh-Hans"},{"text":"炒方便面","lang":"zh-Hans"},{"text":"葱菜菇蛋面","lang":"zh-Hans"},{"text":"大芹香鸡便","lang":"zh-Hans"},{"text":"肉肉肉菜方","lang":"zh-Hans"},{"text":"猪猪猪韭炒","lang":"zh-Hans"}],
-  "tray-return": [{"text":"食器返却口","lang":"ja"},{"text":"返還窓口","lang":"zh-Hant"},{"text":"반환구","lang":"ko"},{"text":"还","lang":"zh-Hans","occurrence":0},{"text":"逐","lang":"zh-Hans","occurrence":0},{"text":"窗","lang":"zh-Hans","occurrence":0},{"text":"雷","lang":"zh-Hans","occurrence":0},{"text":"返还窗口","lang":"zh-Hans"},{"text":"返逐雷口","lang":"zh-Hans"}]
+  "tray-return": [{"text":"食器返却口","lang":"ja"},{"text":"返還窓口","lang":"zh-Hant"},{"text":"반환구","lang":"ko"},{"text":"还","lang":"zh-Hans","occurrence":0},{"text":"逐","lang":"zh-Hans","occurrence":0},{"text":"窗","lang":"zh-Hans","occurrence":0},{"text":"雷","lang":"zh-Hans","occurrence":0},{"text":"返还窗口","lang":"zh-Hans"},{"text":"返逐雷口","lang":"zh-Hans"}],
+  "hauptweg": [{"text":"Das Lärmen im Innenhof sowie des gesamten Hauptweges","lang":"de"},{"text":"im","lang":"de","occurrence":1},{"text":"des","lang":"de","occurrence":1}],
+  "dune-de-sud": [{"text":"Chemin de la Dune-du-Sud","lang":"fr"},{"text":"CH. DE LA DUNE-DE-SUD","lang":"fr"},{"text":"du","lang":"fr","occurrence":1}]
 }
