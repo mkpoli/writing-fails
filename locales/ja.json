@@ -65,7 +65,8 @@
     "sign": "看板",
     "text": "文章",
     "notice": "お知らせ",
-    "marking": "路面標示"
+    "marking": "路面標示",
+    "subtitle": "字幕"
   },
   "tags": {
     "korean": "韓国語",
@@ -756,6 +757,12 @@
       "alt": "プリンターの青いドットマトリクス表示に「ME FEED MONARCH」と点灯している",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
+    },
+    "sea-memory": {
+      "description": "iQIYIの繁体字字幕が王勃の詩句「海内存知己」を変換する際、「内存」（「海の内にある」）を中国本土のIT用語のメモリと誤認し、台湾華語の「記憶體」に置き換えた。",
+      "alt": "iQIYIで時代劇を再生するタブレット画面に「海記憶體知己,天涯若比鄰」の字幕が出ている",
+      "intended": "海內存知己",
+      "misread": "海記憶體知己"
     }
   },
   "sponsor": {

@@ -1,263 +1,918 @@
 {
   "converter": [
-    {"text": "HD video converter", "lang": "en"},
-    {"text": "HD", "lang": "en", "occurrence": 1},
-    {"text": "エロ", "lang": "ja"}
+    {
+      "text": "HD video converter",
+      "lang": "en"
+    },
+    {
+      "text": "HD",
+      "lang": "en",
+      "occurrence": 1
+    },
+    {
+      "text": "エロ",
+      "lang": "ja"
+    }
   ],
-  "meat": [{"text": "肉のこーべや", "lang": "ja"}],
+  "meat": [
+    {
+      "text": "肉のこーべや",
+      "lang": "ja"
+    }
+  ],
   "menu-rhythm": [
-    {"text": "黑椒雞扒飯", "lang": "yue-Hant"},
-    {"text": "克召雞扒反", "lang": "yue-Hant"}
+    {
+      "text": "黑椒雞扒飯",
+      "lang": "yue-Hant"
+    },
+    {
+      "text": "克召雞扒反",
+      "lang": "yue-Hant"
+    }
   ],
-  "drinks": [{"text": "コロン", "lang": "ja"}],
-  "sign-order": [{"text": "没有科技，都是手艺", "lang": "zh-Hans"}],
-  "florist": [{"text": "FLORIST", "lang": "en"}],
+  "drinks": [
+    {
+      "text": "コロン",
+      "lang": "ja"
+    }
+  ],
+  "sign-order": [
+    {
+      "text": "没有科技，都是手艺",
+      "lang": "zh-Hans"
+    }
+  ],
+  "florist": [
+    {
+      "text": "FLORIST",
+      "lang": "en"
+    }
+  ],
   "yuujin": [
-    {"text": "有人レジ", "lang": "ja"},
-    {"text": "友人レジ", "lang": "ja"}
+    {
+      "text": "有人レジ",
+      "lang": "ja"
+    },
+    {
+      "text": "友人レジ",
+      "lang": "ja"
+    }
   ],
   "karamen": [
-    {"text": "力", "lang": "ja"},
-    {"text": "カ", "lang": "ja"}
+    {
+      "text": "力",
+      "lang": "ja"
+    },
+    {
+      "text": "カ",
+      "lang": "ja"
+    }
   ],
   "graduation": [
-    {"text": "前途亦灿灿", "lang": "zh-Hans"},
-    {"text": "烂烂", "lang": "zh-Hans"}
+    {
+      "text": "前途亦灿灿",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "烂烂",
+      "lang": "zh-Hans"
+    }
   ],
   "poster-711": [
-    {"text": "夯爆了", "lang": "zh-Hans"},
-    {"text": "劣爆了", "lang": "zh-Hans"}
+    {
+      "text": "夯爆了",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "劣爆了",
+      "lang": "zh-Hans"
+    }
   ],
   "kitasenju": [
-    {"text": "千", "lang": "ja"},
-    {"text": "干", "lang": "ja"}
+    {
+      "text": "千",
+      "lang": "ja"
+    },
+    {
+      "text": "干",
+      "lang": "ja"
+    }
   ],
   "wife": [
-    {"text": "Wi-Fi", "lang": "en"},
-    {"text": "wife", "lang": "en"},
-    {"text": "あります", "lang": "ja"},
-    {"text": "OK", "lang": "en"}
+    {
+      "text": "Wi-Fi",
+      "lang": "en"
+    },
+    {
+      "text": "wife",
+      "lang": "en"
+    },
+    {
+      "text": "あります",
+      "lang": "ja"
+    },
+    {
+      "text": "OK",
+      "lang": "en"
+    }
   ],
-  "mataichi": [{"text": "又一", "lang": "ja"}],
+  "mataichi": [
+    {
+      "text": "又一",
+      "lang": "ja"
+    }
+  ],
   "spouse": [
-    {"text": "Spouse Exchange Village", "lang": "en"},
-    {"text": "sports", "lang": "en"},
-    {"text": "spouse", "lang": "en"}
+    {
+      "text": "Spouse Exchange Village",
+      "lang": "en"
+    },
+    {
+      "text": "sports",
+      "lang": "en"
+    },
+    {
+      "text": "spouse",
+      "lang": "en"
+    }
   ],
-  "summit": [{"text": "Click here for the summit", "lang": "en"}],
-  "panda": [{"text": "静静請看", "lang": "zh-Hant"}],
-  "soldout": [{"text": "Sold Out", "lang": "en"}],
+  "summit": [
+    {
+      "text": "Click here for the summit",
+      "lang": "en"
+    }
+  ],
+  "panda": [
+    {
+      "text": "静静請看",
+      "lang": "zh-Hant"
+    }
+  ],
+  "soldout": [
+    {
+      "text": "Sold Out",
+      "lang": "en"
+    }
+  ],
   "lunch": [
-    {"text": "ら", "lang": "ja"},
-    {"text": "う", "lang": "ja"}
+    {
+      "text": "ら",
+      "lang": "ja"
+    },
+    {
+      "text": "う",
+      "lang": "ja"
+    }
   ],
   "irasshai": [
-    {"text": "いらっしゃいませ", "lang": "ja"},
-    {"text": "りさっしゃいまサ", "lang": "ja"}
+    {
+      "text": "いらっしゃいませ",
+      "lang": "ja"
+    },
+    {
+      "text": "りさっしゃいまサ",
+      "lang": "ja"
+    }
   ],
-  "bonkhatsu": [{"text": "盆髪城", "lang": "ja"}],
+  "bonkhatsu": [
+    {
+      "text": "盆髪城",
+      "lang": "ja"
+    }
+  ],
   "huixiang": [
-    {"text": "徽乡宴府", "lang": "zh-Hans"},
-    {"text": "微乡宴府", "lang": "zh-Hans"},
-    {"text": "徽", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "徽乡宴府",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "微乡宴府",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "徽",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
   "polyu": [
-    {"text": "里", "lang": "zh-Hant"},
-    {"text": "裡", "lang": "zh-Hant"}
+    {
+      "text": "里",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "裡",
+      "lang": "zh-Hant"
+    }
   ],
   "haitang": [
-    {"text": "海棠糕", "lang": "zh-Hans"},
-    {"text": "棠", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "堂", "lang": "zh-Hans"}
+    {
+      "text": "海棠糕",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "棠",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "堂",
+      "lang": "zh-Hans"
+    }
   ],
   "human": [
-    {"text": "Human Road", "lang": "en"},
-    {"text": "Fujin Poad", "lang": "en"}
+    {
+      "text": "Human Road",
+      "lang": "en"
+    },
+    {
+      "text": "Fujin Poad",
+      "lang": "en"
+    }
   ],
   "friedfish": [
-    {"text": "炸鱼", "lang": "zh-Hans"},
-    {"text": "炸", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "No Fried Fish", "lang": "en"}
+    {
+      "text": "炸鱼",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "炸",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "No Fried Fish",
+      "lang": "en"
+    }
   ],
-  "nuclear": [{"text": "nuclear loading", "lang": "en"}],
+  "nuclear": [
+    {
+      "text": "nuclear loading",
+      "lang": "en"
+    }
+  ],
   "carefully": [
-    {"text": "小心碰头", "lang": "zh-Hans"},
-    {"text": "Carefully Meet", "lang": "en"}
+    {
+      "text": "小心碰头",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "Carefully Meet",
+      "lang": "en"
+    }
   ],
-  "lionforest": [{"text": "THE LION FOREST GARD", "lang": "en"}],
+  "lionforest": [
+    {
+      "text": "THE LION FOREST GARD",
+      "lang": "en"
+    }
+  ],
   "slip": [
-    {"text": "小心地滑", "lang": "zh-Hans"},
-    {"text": "地", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "小心地滑",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "地",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
-  "hottopic": [{"text": "Hot topic", "lang": "en"}],
-  "ganmo": [{"text": "Boiled cancer", "lang": "en"}],
+  "hottopic": [
+    {
+      "text": "Hot topic",
+      "lang": "en"
+    }
+  ],
+  "ganmo": [
+    {
+      "text": "Boiled cancer",
+      "lang": "en"
+    }
+  ],
   "emu": [
-    {"text": "动车", "lang": "zh-Hans"},
-    {"text": "EMU", "lang": "en"}
+    {
+      "text": "动车",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "EMU",
+      "lang": "en"
+    }
   ],
-  "civil": [{"text": "SET UP THE CIVILIZATION PASSAGE", "lang": "en"}],
-  "nocandy": [{"text": "There be no candy food", "lang": "en"}],
+  "civil": [
+    {
+      "text": "SET UP THE CIVILIZATION PASSAGE",
+      "lang": "en"
+    }
+  ],
+  "nocandy": [
+    {
+      "text": "There be no candy food",
+      "lang": "en"
+    }
+  ],
   "levelgap": [
-    {"text": "注意高低空档", "lang": "zh-Hans"},
-    {"text": "NOTE THAT THE LEVEL OF GAP", "lang": "en"}
+    {
+      "text": "注意高低空档",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "NOTE THAT THE LEVEL OF GAP",
+      "lang": "en"
+    }
   ],
   "climmbing": [
-    {"text": "请勿攀爬", "lang": "zh-Hans"},
-    {"text": "No climmbing", "lang": "en"}
+    {
+      "text": "请勿攀爬",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "No climmbing",
+      "lang": "en"
+    }
   ],
-  "justdoti": [{"text": "JUST DO TI", "lang": "en"}],
-  "yen": [{"text": "夫", "lang": "ja"}],
+  "justdoti": [
+    {
+      "text": "JUST DO TI",
+      "lang": "en"
+    }
+  ],
+  "yen": [
+    {
+      "text": "夫",
+      "lang": "ja"
+    }
+  ],
   "zibo": [
-    {"text": "关爱未成年人", "lang": "zh-Hans"},
-    {"text": "未", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "关爱未成年人",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "未",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
   "teabag": [
-    {"text": "打包在忙，吸管别忘", "lang": "zh-Hans"},
-    {"text": "再", "lang": "zh-Hans"},
-    {"text": "在", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "打包在忙，吸管别忘",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "再",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "在",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
   "lamb": [
-    {"text": "19元(客)", "lang": "zh-Hans"},
-    {"text": "客", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "克", "lang": "zh-Hans", "occurrence": 0},
-    {"text": "19元(克)", "lang": "zh-Hans"}
+    {
+      "text": "19元(客)",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "客",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "克",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "19元(克)",
+      "lang": "zh-Hans"
+    }
   ],
-  "nowwa": [{"text": "帅气青年男性", "lang": "zh-Hans"}],
+  "nowwa": [
+    {
+      "text": "帅气青年男性",
+      "lang": "zh-Hans"
+    }
+  ],
   "tuni": [
-    {"text": "迪士尼", "lang": "zh-Hans"},
-    {"text": "迪土尼", "lang": "zh-Hans"},
-    {"text": "士", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "土", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "迪士尼",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "迪土尼",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "士",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "土",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
   "killfish": [
-    {"text": "killifish", "lang": "en"},
-    {"text": "killfish", "lang": "en"}
+    {
+      "text": "killifish",
+      "lang": "en"
+    },
+    {
+      "text": "killfish",
+      "lang": "en"
+    }
   ],
   "heelo": [
-    {"text": "喝喽", "lang": "zh-Hans"},
-    {"text": "HELLO", "lang": "en"},
-    {"text": "HEELO", "lang": "en"}
+    {
+      "text": "喝喽",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "HELLO",
+      "lang": "en"
+    },
+    {
+      "text": "HEELO",
+      "lang": "en"
+    }
   ],
   "hayabue": [
-    {"text": "高市早苗", "lang": "ja"},
-    {"text": "高市早笛", "lang": "ja"},
-    {"text": "苗", "lang": "ja", "occurrence": 1},
-    {"text": "笛", "lang": "ja", "occurrence": 1}
+    {
+      "text": "高市早苗",
+      "lang": "ja"
+    },
+    {
+      "text": "高市早笛",
+      "lang": "ja"
+    },
+    {
+      "text": "苗",
+      "lang": "ja",
+      "occurrence": 1
+    },
+    {
+      "text": "笛",
+      "lang": "ja",
+      "occurrence": 1
+    }
   ],
   "meiwaku": [
-    {"text": "ご迷惑をおかけします", "lang": "ja"},
-    {"text": "ご協力をお願いします", "lang": "ja"},
-    {"text": "ご迷惑をお願いします", "lang": "ja"}
+    {
+      "text": "ご迷惑をおかけします",
+      "lang": "ja"
+    },
+    {
+      "text": "ご協力をお願いします",
+      "lang": "ja"
+    },
+    {
+      "text": "ご迷惑をお願いします",
+      "lang": "ja"
+    }
   ],
   "unchi": [
-    {"text": "豬排屋", "lang": "zh-Hant"},
-    {"text": "ラ", "lang": "ja"},
-    {"text": "う", "lang": "ja", "occurrence": 0},
-    {"text": "極上うンチ", "lang": "ja"},
-    {"text": "絶品中華うンチ", "lang": "ja"},
-    {"text": "和風うンチ", "lang": "ja"}
+    {
+      "text": "豬排屋",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "ラ",
+      "lang": "ja"
+    },
+    {
+      "text": "う",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "極上うンチ",
+      "lang": "ja"
+    },
+    {
+      "text": "絶品中華うンチ",
+      "lang": "ja"
+    },
+    {
+      "text": "和風うンチ",
+      "lang": "ja"
+    }
   ],
   "double-fight": [
-    {"text": "雙拼", "lang": "zh-Hant"},
-    {"text": "double fight", "lang": "en"},
-    {"text": "腸粉", "lang": "zh-Hant"},
-    {"text": "intestine powder", "lang": "en"}
+    {
+      "text": "雙拼",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "double fight",
+      "lang": "en"
+    },
+    {
+      "text": "腸粉",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "intestine powder",
+      "lang": "en"
+    }
   ],
   "cold-is-self": [
-    {"text": "お冷はセルフサービスです", "lang": "ja"},
-    {"text": "cold is self", "lang": "en"}
+    {
+      "text": "お冷はセルフサービスです",
+      "lang": "ja"
+    },
+    {
+      "text": "cold is self",
+      "lang": "en"
+    }
   ],
   "faan": [
-    {"text": "飯", "lang": "zh-Hant"},
-    {"text": "反", "lang": "zh-Hant", "occurrence": 0},
-    {"text": "咖喱肉片反", "lang": "zh-Hant"}
+    {
+      "text": "飯",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "反",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "咖喱肉片反",
+      "lang": "zh-Hant"
+    }
   ],
   "guzhang": [
-    {"text": "壞咗", "lang": "yue-Hant"},
-    {"text": "经理", "lang": "zh-Hans"},
-    {"text": "固障", "lang": "yue-Hant"},
-    {"text": "故障", "lang": "yue-Hant"}
+    {
+      "text": "壞咗",
+      "lang": "yue-Hant"
+    },
+    {
+      "text": "经理",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "固障",
+      "lang": "yue-Hant"
+    },
+    {
+      "text": "故障",
+      "lang": "yue-Hant"
+    }
   ],
   "wuxian": [
-    {"text": "你＋台北 就是無限", "lang": "zh-Hant"},
-    {"text": "就無是限", "lang": "zh-Hant"},
-    {"text": "是", "lang": "zh-Hant", "occurrence": 2},
-    {"text": "無", "lang": "zh-Hant", "occurrence": 2}
+    {
+      "text": "你＋台北 就是無限",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "就無是限",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "是",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    },
+    {
+      "text": "無",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    }
   ],
   "gimpo": [
-    {"text": "国際線", "lang": "ja"},
-    {"text": "ククチェソン", "lang": "ja"}
+    {
+      "text": "国際線",
+      "lang": "ja"
+    },
+    {
+      "text": "ククチェソン",
+      "lang": "ja"
+    }
   ],
   "consejales": [
-    {"text": "CONSEJALES", "lang": "es"},
-    {"text": "concejales", "lang": "es"}
+    {
+      "text": "CONSEJALES",
+      "lang": "es"
+    },
+    {
+      "text": "concejales",
+      "lang": "es"
+    }
   ],
   "visivting": [
-    {"text": "Thanks for visivting", "lang": "en"},
-    {"text": "visiting", "lang": "en"}
+    {
+      "text": "Thanks for visivting",
+      "lang": "en"
+    },
+    {
+      "text": "visiting",
+      "lang": "en"
+    }
   ],
   "electirc": [
-    {"text": "ELECTRIC VEHICLES", "lang": "en"},
-    {"text": "ELECTIRC VEHICLES", "lang": "en"}
+    {
+      "text": "ELECTRIC VEHICLES",
+      "lang": "en"
+    },
+    {
+      "text": "ELECTIRC VEHICLES",
+      "lang": "en"
+    }
   ],
-  "vehicls": [{"text": "ELECTRIC VEHICLS ONLY", "lang": "en"}],
+  "vehicls": [
+    {
+      "text": "ELECTRIC VEHICLS ONLY",
+      "lang": "en"
+    }
+  ],
   "soul-of-coffee": [
-    {"text": "SoulZen Cafe", "lang": "en"},
-    {"text": "SOUL OF COFFEE", "lang": "en"}
+    {
+      "text": "SoulZen Cafe",
+      "lang": "en"
+    },
+    {
+      "text": "SOUL OF COFFEE",
+      "lang": "en"
+    }
   ],
   "dumpling-menu": [
-    {"text": "新增：水饺", "lang": "zh-Hans"},
-    {"text": "猪肉大葱", "lang": "zh-Hans"},
-    {"text": "猪肉芹菜", "lang": "zh-Hans"},
-    {"text": "猪肉香菇", "lang": "zh-Hans"},
-    {"text": "韭菜鸡蛋", "lang": "zh-Hans"},
-    {"text": "炒方便面", "lang": "zh-Hans"},
-    {"text": "葱菜菇蛋面", "lang": "zh-Hans"},
-    {"text": "大芹香鸡便", "lang": "zh-Hans"},
-    {"text": "肉肉肉菜方", "lang": "zh-Hans"},
-    {"text": "猪猪猪韭炒", "lang": "zh-Hans"}
+    {
+      "text": "新增：水饺",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "猪肉大葱",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "猪肉芹菜",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "猪肉香菇",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "韭菜鸡蛋",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "炒方便面",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "葱菜菇蛋面",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "大芹香鸡便",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "肉肉肉菜方",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "猪猪猪韭炒",
+      "lang": "zh-Hans"
+    }
   ],
-  "mad": [{"text": "DAM", "lang": "en"}, {"text": "MAD", "lang": "en"}],
-  "disncy": [{"text": "Disncy", "lang": "en"}, {"text": "Tung Chun", "lang": "en"}],
-  "shijuku": [{"text": "Shijuku", "lang": "en"}],
-  "imagry": [{"text": "IMAGERY", "lang": "en"}, {"text": "IMAGRY", "lang": "en"}],
-  "britian": [{"text": "ss Great Britain", "lang": "en"}, {"text": "ss Great Britian", "lang": "en"}],
-  "paulente": [{"text": "La Pulente", "lang": "en"}, {"text": "La Paulente", "lang": "en"}],
-  "patick": [{"text": "St. Patrick", "lang": "en"}, {"text": "St. Patick", "lang": "en"}],
-  "neufchateau": [{"text": "Neufchâteau", "lang": "fr"}, {"text": "Neuchâteau", "lang": "fr"}],
+  "mad": [
+    {
+      "text": "DAM",
+      "lang": "en"
+    },
+    {
+      "text": "MAD",
+      "lang": "en"
+    }
+  ],
+  "disncy": [
+    {
+      "text": "Disncy",
+      "lang": "en"
+    },
+    {
+      "text": "Tung Chun",
+      "lang": "en"
+    }
+  ],
+  "shijuku": [
+    {
+      "text": "Shijuku",
+      "lang": "en"
+    }
+  ],
+  "imagry": [
+    {
+      "text": "IMAGERY",
+      "lang": "en"
+    },
+    {
+      "text": "IMAGRY",
+      "lang": "en"
+    }
+  ],
+  "britian": [
+    {
+      "text": "ss Great Britain",
+      "lang": "en"
+    },
+    {
+      "text": "ss Great Britian",
+      "lang": "en"
+    }
+  ],
+  "paulente": [
+    {
+      "text": "La Pulente",
+      "lang": "en"
+    },
+    {
+      "text": "La Paulente",
+      "lang": "en"
+    }
+  ],
+  "patick": [
+    {
+      "text": "St. Patrick",
+      "lang": "en"
+    },
+    {
+      "text": "St. Patick",
+      "lang": "en"
+    }
+  ],
+  "neufchateau": [
+    {
+      "text": "Neufchâteau",
+      "lang": "fr"
+    },
+    {
+      "text": "Neuchâteau",
+      "lang": "fr"
+    }
+  ],
   "weisenfels": [
-    {"text": "Weißenfels", "lang": "de", "occurrence": 0},
-    {"text": "Weisenfels", "lang": "de"},
-    {"text": "Weißenfels-Süd", "lang": "de"}
+    {
+      "text": "Weißenfels",
+      "lang": "de",
+      "occurrence": 0
+    },
+    {
+      "text": "Weisenfels",
+      "lang": "de"
+    },
+    {
+      "text": "Weißenfels-Süd",
+      "lang": "de"
+    }
   ],
-  "donizzetti": [{"text": "Donizzetti", "lang": "it"}],
-  "observatoly": [{"text": "Observatory Road", "lang": "en"}, {"text": "Observatoly Road", "lang": "en"}],
-  "califorina": [{"text": "California Street", "lang": "en"}, {"text": "Califorina St", "lang": "en"}],
+  "donizzetti": [
+    {
+      "text": "Donizzetti",
+      "lang": "it"
+    }
+  ],
+  "observatoly": [
+    {
+      "text": "Observatory Road",
+      "lang": "en"
+    },
+    {
+      "text": "Observatoly Road",
+      "lang": "en"
+    }
+  ],
+  "califorina": [
+    {
+      "text": "California Street",
+      "lang": "en"
+    },
+    {
+      "text": "Califorina St",
+      "lang": "en"
+    }
+  ],
   "tray-return": [
-    {"text": "食器返却口", "lang": "ja"},
-    {"text": "返還窓口", "lang": "zh-Hant"},
-    {"text": "返逐雷口", "lang": "zh-Hans"},
-    {"text": "返还窗口", "lang": "zh-Hans"},
-    {"text": "还", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "逐", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "窗", "lang": "zh-Hans", "occurrence": 1},
-    {"text": "雷", "lang": "zh-Hans", "occurrence": 1}
+    {
+      "text": "食器返却口",
+      "lang": "ja"
+    },
+    {
+      "text": "返還窓口",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "返逐雷口",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "返还窗口",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "还",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "逐",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "窗",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "雷",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ],
-  "buglar-alarms": [{"text": "Buglar Alarms", "lang": "en"}, {"text": "Burglar", "lang": "en"}],
-  "princess-st": [{"text": "Princes Street", "lang": "en"}, {"text": "Princess St.", "lang": "en"}],
+  "buglar-alarms": [
+    {
+      "text": "Buglar Alarms",
+      "lang": "en"
+    },
+    {
+      "text": "Burglar",
+      "lang": "en"
+    }
+  ],
+  "princess-st": [
+    {
+      "text": "Princes Street",
+      "lang": "en"
+    },
+    {
+      "text": "Princess St.",
+      "lang": "en"
+    }
+  ],
   "hauptweg": [
-    {"text": "Das Lärmen im Innenhof sowie des gesamten Hauptweges", "lang": "de"},
-    {"text": "des", "lang": "de", "occurrence": 1}
+    {
+      "text": "Das Lärmen im Innenhof sowie des gesamten Hauptweges",
+      "lang": "de"
+    },
+    {
+      "text": "des",
+      "lang": "de",
+      "occurrence": 1
+    }
   ],
   "dune-de-sud": [
-    {"text": "Chemin de la Dune-du-Sud", "lang": "fr"},
-    {"text": "CH. DE LA DUNE-DE-SUD", "lang": "fr"},
-    {"text": "du", "lang": "fr", "occurrence": 1},
-    {"text": "de", "lang": "fr", "occurrence": 1}
+    {
+      "text": "Chemin de la Dune-du-Sud",
+      "lang": "fr"
+    },
+    {
+      "text": "CH. DE LA DUNE-DE-SUD",
+      "lang": "fr"
+    },
+    {
+      "text": "du",
+      "lang": "fr",
+      "occurrence": 1
+    },
+    {
+      "text": "de",
+      "lang": "fr",
+      "occurrence": 1
+    }
   ],
   "feed-monarch": [
-    {"text": "Manual Envelope", "lang": "en"},
-    {"text": "Monarch", "lang": "en"},
-    {"text": "ME FEED MONARCH", "lang": "en"}
+    {
+      "text": "Manual Envelope",
+      "lang": "en"
+    },
+    {
+      "text": "Monarch",
+      "lang": "en"
+    },
+    {
+      "text": "ME FEED MONARCH",
+      "lang": "en"
+    }
+  ],
+  "sea-memory": [
+    {
+      "text": "海内存知己",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "内存",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "記憶體",
+      "lang": "zh-Hant"
+    }
   ]
 }

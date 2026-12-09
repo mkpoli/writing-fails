@@ -65,7 +65,8 @@
     "sign": "招牌",
     "text": "文章",
     "notice": "告示",
-    "marking": "路面标线"
+    "marking": "路面标线",
+    "subtitle": "字幕"
   },
   "tags": {
     "korean": "韩语",
@@ -756,6 +757,12 @@
       "alt": "打印机蓝色点阵屏幕上显示着ME FEED MONARCH",
       "intended": "Load Monarch",
       "misread": "ME FEED MONARCH"
+    },
+    "sea-memory": {
+      "description": "爱奇艺的繁体字幕转换王勃名句「海内存知己」时，把「海内」「存」跨词误认成计算机术语「内存」，自动替换成了台湾用语「記憶體」。",
+      "alt": "平板电脑播放爱奇艺古装剧，画面字幕写着「海記憶體知己,天涯若比鄰」",
+      "intended": "海內存知己",
+      "misread": "海記憶體知己"
     }
   },
   "sponsor": {
