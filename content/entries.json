@@ -2218,5 +2218,25 @@
     "reading": null,
     "keywords": "Chinese sign 干货计价处 干货 乾貨 幹 fuck goods dry goods Chinglish translation",
     "number": 111
+  },
+  {
+    "id": "shanzuohun",
+    "type": "poster",
+    "language": "chinese",
+    "kind": "conversion",
+    "title": "善作⿰雲鬼",
+    "titleLang": "zh-Hant",
+    "image": {
+      "src": "assets/shanzuohun.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E5%91%8A%E6%B5%B7%E5%A0%B1%E6%9B%B8%E6%B3%95%E9%8C%AF%E5%AD%97.JPG"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "STOMATAPOLL VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E5%91%8A%E6%B5%B7%E5%A0%B1%E6%9B%B8%E6%B3%95%E9%8C%AF%E5%AD%97.JPG"
+    },
+    "reading": null,
+    "keywords": "Chinese poster 善作魂 善作⿰雲鬼 魂 云 雲 锁麟囊 calligraphy conversion",
+    "number": 112
   }
 ]

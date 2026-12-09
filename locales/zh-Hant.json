@@ -775,6 +775,12 @@
       "alt": "綠色超市吊牌上寫著「干货计价处」，下方英文為「FUCK THE CERTAIN PRICE OF GOODS」，右側有紅色向下箭頭",
       "intended": "乾貨",
       "misread": "Fuck … goods"
+    },
+    "shanzuohun": {
+      "description": "中國大陸的一張公益宣傳海報用書法寫「善作魂」，誤以為「魂」字左邊的「云」是「雲」的簡化，結果寫成了不存在的「⿰雲鬼」。",
+      "alt": "街頭公益海報上的大幅毛筆字在「善作」下方把「魂」寫成了「⿰雲鬼」",
+      "intended": "善作魂",
+      "misread": "善作⿰雲鬼"
     }
   },
   "sponsor": {

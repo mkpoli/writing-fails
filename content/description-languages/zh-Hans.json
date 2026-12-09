@@ -987,5 +987,16 @@
       "text": "幹",
       "lang": "zh-Hant"
     }
+  ],
+  "shanzuohun": [
+    {
+      "text": "雲",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "⿰雲鬼",
+      "lang": "zh-Hant"
+    }
   ]
 }
