@@ -2038,5 +2038,25 @@
     },
     "reading": null,
     "keywords": "Chinese menu 水饺 葱菜菇蛋面 猪肉大葱 猪肉芹菜 猪肉香菇 韭菜鸡蛋 炒方便面 vertical horizontal group chat direction"
+  },
+  {
+    "id": "tray-return",
+    "number": 103,
+    "type": "sign",
+    "language": "chinese",
+    "kind": "unfamiliar",
+    "title": "返逐雷口",
+    "titleLang": "zh-Hans",
+    "image": {
+      "src": "assets/tray-return.jpg",
+      "href": "https://imgur.com/a/BlciPgu"
+    },
+    "credit": {
+      "role": "photo-by",
+      "label": "MKPOLI",
+      "href": "https://imgur.com/a/BlciPgu"
+    },
+    "reading": null,
+    "keywords": "Chinese sign 返逐雷口 返还窗口 返還窓口 食器返却口 Hokkaido unfamiliar"
   }
 ]

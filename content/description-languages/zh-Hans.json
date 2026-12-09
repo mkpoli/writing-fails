@@ -298,5 +298,10 @@
     {"text": "ELECTIRC VEHICLES", "lang": "en"}
   ],
   "vehicls": [{"text": "ELECTRIC VEHICLS ONLY", "lang": "en"}],
-  "soul-of-coffee": [{"text": "SOUL OF COFFEE", "lang": "en"}]
+  "soul-of-coffee": [{"text": "SOUL OF COFFEE", "lang": "en"}],
+  "tray-return": [
+    {"text": "食器返却口", "lang": "ja"},
+    {"text": "返還窓口", "lang": "zh-Hant"},
+    {"text": "반환구", "lang": "ko"}
+  ]
 }

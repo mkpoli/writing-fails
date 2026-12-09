@@ -227,5 +227,15 @@
     {"text": "via Donizzetti", "lang": "it"}
   ],
   "observatoly": [{"text": "Observatory Road", "lang": "en"}, {"text": "Observatoly Road", "lang": "en"}],
-  "califorina": [{"text": "California Street", "lang": "en"}, {"text": "Califorina Street", "lang": "en"}]
+  "califorina": [{"text": "California Street", "lang": "en"}, {"text": "Califorina Street", "lang": "en"}],
+  "tray-return": [
+    {"text": "返還窓口", "lang": "zh-Hant"},
+    {"text": "반환구", "lang": "ko"},
+    {"text": "返逐雷口", "lang": "zh-Hans"},
+    {"text": "还", "lang": "zh-Hans", "occurrence": 0},
+    {"text": "逐", "lang": "zh-Hans", "occurrence": 1},
+    {"text": "窗", "lang": "zh-Hans", "occurrence": 0},
+    {"text": "雷", "lang": "zh-Hans", "occurrence": 1},
+    {"text": "返还窗口", "lang": "zh-Hans"}
+  ]
 }
