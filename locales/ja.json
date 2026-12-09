@@ -721,6 +721,36 @@
       "alt": "木目調の板に「食器返却口」「RETURN TRAYS HERE」とあり、下の白帯に「返逐雷口/返還窓口/반환구」と印字された案内板",
       "intended": "返还窗口",
       "misread": "返逐雷口"
+    },
+    "buglar-alarms": {
+      "description": "英国カンタベリーの防犯会社の横断幕に「Buglar Alarms」とある。防犯警報を意味するBurglarの最初のrが抜けている。",
+      "alt": "紺と赤の横断幕に「Locksmiths, Key Cutting」「Buglar Alarms, CCTV, Fire」と書かれている",
+      "intended": "Burglar Alarms",
+      "misread": "Buglar Alarms"
+    },
+    "princess-st": {
+      "description": "エディンバラのフレデリック通りに立つ交通標識が、名高いPrinces Streetにsを一つ足して「Princess St.」と表記している。",
+      "alt": "エディンバラ城を背景に「Entry to Princess St. restricted 80 yards ahead」と書かれた青い道路標識",
+      "intended": "Princes St.",
+      "misread": "Princess St."
+    },
+    "hauptweg": {
+      "description": "オーストリア・シュヴェヒャートの注意書きが「Das Lärmen im Innenhof sowie des gesamten Hauptweges」と記している。後半が属格になったため、通路そのものが騒ぐのを禁じる文面になっている。",
+      "alt": "赤枠の白い看板に「DAS LÄRMEN IM INNENHOF SOWIE DES GESAMTEN HAUPTWEGES IST VERBOTEN!」と書かれている",
+      "intended": "am Hauptweg",
+      "misread": "des Hauptweges"
+    },
+    "dune-de-sud": {
+      "description": "ケベック州マドレーヌ諸島の道路標識が、Chemin de la Dune-du-Sudを「CH. DE LA DUNE-DE-SUD」と記している。縮約形のduがdeになっている。",
+      "alt": "青空を背景に「CH. DE LA DUNE-DE-SUD」と書かれた青い通り名標識",
+      "intended": "Dune-du-Sud",
+      "misread": "Dune-de-Sud"
+    },
+    "feed-monarch": {
+      "description": "HP LaserJet 4の表示窓が、手差し封筒（Manual Envelope）のモナーク判（Monarch）を求める案内を「ME FEED MONARCH」と略した結果、君主に餌をやるような文面になっている。",
+      "alt": "プリンターの青いドットマトリクス表示に「ME FEED MONARCH」と点灯している",
+      "intended": "Load Monarch",
+      "misread": "ME FEED MONARCH"
     }
   },
   "sponsor": {

@@ -721,6 +721,36 @@
       "alt": "나뭇결 판에 '食器返却口'와 'RETURN TRAYS HERE'가 적혀 있고 아래 흰 띠에 '返逐雷口/返還窓口/반환구'가 인쇄된 안내판",
       "intended": "返还窗口",
       "misread": "返逐雷口"
+    },
+    "buglar-alarms": {
+      "description": "영국 캔터베리의 한 보안 업체 현수막에 'Buglar Alarms'라고 적혀 있다. 도난 경보기를 뜻하는 Burglar에서 첫 번째 r이 빠졌다.",
+      "alt": "남색과 빨간색 현수막에 Locksmiths, Key Cutting 아래 Buglar Alarms, CCTV, Fire라고 적혀 있는 모습",
+      "intended": "Burglar Alarms",
+      "misread": "Buglar Alarms"
+    },
+    "princess-st": {
+      "description": "에든버러 프레더릭 스트리트의 도로 표지판이 유명한 Princes Street에 s를 하나 더 붙여 'Princess St.'라고 표기했다.",
+      "alt": "에든버러 성을 배경으로 Entry to Princess St. restricted 80 yards ahead라고 적힌 파란 도로 표지판",
+      "intended": "Princes St.",
+      "misread": "Princess St."
+    },
+    "hauptweg": {
+      "description": "오스트리아 슈베하트의 안내판이 'Das Lärmen im Innenhof sowie des gesamten Hauptweges'라고 적었다. 뒤쪽이 소유격 des로 바뀌어 길 자체가 소음을 내는 것을 금지하는 문장이 되었다.",
+      "alt": "빨간 테두리의 흰 표지판에 DAS LÄRMEN IM INNENHOF SOWIE DES GESAMTEN HAUPTWEGES IST VERBOTEN!이라고 적혀 있는 모습",
+      "intended": "am Hauptweg",
+      "misread": "des Hauptweges"
+    },
+    "dune-de-sud": {
+      "description": "캐나다 퀘벡 마들렌 제도의 도로 표지판이 Chemin de la Dune-du-Sud를 'CH. DE LA DUNE-DE-SUD'로 적었다. 축약 관사 du가 de로 바뀌었다.",
+      "alt": "파란 하늘을 배경으로 CH. DE LA DUNE-DE-SUD라고 적힌 파란 도로명 표지판",
+      "intended": "Dune-du-Sud",
+      "misread": "Dune-de-Sud"
+    },
+    "feed-monarch": {
+      "description": "HP LaserJet 4 프린터 화면이 수동 봉투 급지대(Manual Envelope)에 모나크(Monarch) 규격 봉투를 넣으라는 안내를 'ME FEED MONARCH'로 줄여, 군주에게 밥을 준다는 문구처럼 보인다.",
+      "alt": "프린터의 파란 도트 매트릭스 화면에 ME FEED MONARCH가 표시된 모습",
+      "intended": "Load Monarch",
+      "misread": "ME FEED MONARCH"
     }
   },
   "sponsor": {
