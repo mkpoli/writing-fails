@@ -157,6 +157,50 @@ function langLinks(locale, prefix) {
   }).join('')
 }
 
+export function structuredData(locale) {
+  const pageUrl = `${site}/${locale.path}`
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${site}/`,
+        url: `${site}/`,
+        name: brand,
+        description: t(locale.code, 'meta.description'),
+        inLanguage: locale.code,
+        license: 'https://creativecommons.org/publicdomain/zero/1.0/',
+        publisher: {
+          '@type': 'Organization',
+          name: 'Glyph Atlas',
+          url: 'https://glyphatlas.org/',
+        },
+      },
+      {
+        '@type': 'CollectionPage',
+        '@id': pageUrl,
+        url: pageUrl,
+        name: t(locale.code, 'meta.title'),
+        description: t(locale.code, 'meta.description'),
+        inLanguage: locale.code,
+        isPartOf: { '@id': `${site}/` },
+        mainEntity: {
+          '@type': 'ItemList',
+          numberOfItems: entries.length,
+          itemListElement: entries.map(entry => ({
+            '@type': 'ListItem',
+            position: entry.number,
+            url: `${pageUrl}#${entry.id}`,
+            name: entry.title,
+            description: t(locale.code, `entries.${entry.id}.description`),
+            image: `${site}/${entry.image.src}`,
+          })),
+        },
+      },
+    ],
+  }
+}
+
 function head(locale, prefix) {
   const alternates = locales.map(target =>
     `<link rel="alternate" hreflang="${target.code}" href="${site}/${target.path}">`).join('\n')
@@ -164,6 +208,7 @@ function head(locale, prefix) {
     .filter(target => target.code !== locale.code)
     .map(target => `<meta property="og:locale:alternate" content="${target.ogLocale}">`)
     .join('\n')
+  const jsonLd = JSON.stringify(structuredData(locale)).replaceAll('<', '\\u003c')
 
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -178,11 +223,21 @@ ${alternates}
 <link rel="manifest" href="./site.webmanifest">
 <meta name="theme-color" content="#f7f6f4">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="${brand}">
 <meta property="og:title" content="${esc(t(locale.code, 'meta.title'))}">
 <meta property="og:description" content="${esc(t(locale.code, 'meta.description'))}">
 <meta property="og:url" content="${site}/${locale.path}">
+<meta property="og:image" content="${site}/assets/icon-512.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="${esc(t(locale.code, 'meta.title'))}">
 <meta property="og:locale" content="${locale.ogLocale}">
 ${ogAlternates}
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="${esc(t(locale.code, 'meta.title'))}">
+<meta name="twitter:description" content="${esc(t(locale.code, 'meta.description'))}">
+<meta name="twitter:image" content="${site}/assets/icon-512.png">
+<script type="application/ld+json">${jsonLd}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -215,7 +270,7 @@ function card(entry, locale, descriptions) {
   const intended = t(code, `entries.${entry.id}.intended`)
   const misread = t(code, `entries.${entry.id}.misread`)
 
-  return `<article class="card" data-lang="${entry.language}" data-kind="${entry.kind}" data-keywords="${esc(entry.keywords)}">
+  return `<article id="${esc(entry.id)}" class="card" data-lang="${entry.language}" data-kind="${entry.kind}" data-keywords="${esc(entry.keywords)}">
 ${image}
 <div class="card-content">
 <div class="tags">${tagsHtml}</div>
