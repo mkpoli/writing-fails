@@ -769,6 +769,12 @@
       "alt": "A Rakshasa Street manhua poster whose calligraphic title writes 魂 as ⿰雲鬼, adding a ⻗ radical above 云",
       "intended": "鎮魂街",
       "misread": "鎮⿰雲鬼街"
+    },
+    "fuck-goods": {
+      "description": "A supermarket counter sign for 干货计价处 (“dry goods pricing counter”) merges 乾 (“dry”) and 幹 (“do,” slang “fuck”) under Simplified 干; machine translation picked the profanity.",
+      "alt": "A green supermarket sign reading 干货计价处 above FUCK THE CERTAIN PRICE OF GOODS beside a red down arrow",
+      "intended": "Dry goods",
+      "misread": "Fuck … goods"
     }
   },
   "sponsor": {

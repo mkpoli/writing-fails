@@ -769,6 +769,12 @@
       "alt": "《鎮魂街》漫畫海報，頂部書法標題把「魂」寫成了「⿰雲鬼」",
       "intended": "鎮魂街",
       "misread": "鎮⿰雲鬼街"
+    },
+    "fuck-goods": {
+      "description": "超市的「干货计价处」招牌把簡體「干」對應到的「乾」（乾燥）和「幹」（粗口動詞）混在一起，機器翻譯選成了粗口。",
+      "alt": "綠色超市吊牌上寫著「干货计价处」，下方英文為「FUCK THE CERTAIN PRICE OF GOODS」，右側有紅色向下箭頭",
+      "intended": "乾貨",
+      "misread": "Fuck … goods"
     }
   },
   "sponsor": {
