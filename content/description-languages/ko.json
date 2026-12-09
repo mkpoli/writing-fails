@@ -914,5 +914,29 @@
       "text": "記憶體",
       "lang": "zh-Hant"
     }
+  ],
+  "zhenhun": [
+    {
+      "text": "鎮魂街",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "魂",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    },
+    {
+      "text": "云",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "雲",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "⿰雲鬼",
+      "lang": "zh-Hant"
+    }
   ]
 }

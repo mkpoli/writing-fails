@@ -966,5 +966,16 @@
       "text": "記憶體",
       "lang": "zh-Hant"
     }
+  ],
+  "zhenhun": [
+    {
+      "text": "雲",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "⿰雲鬼",
+      "lang": "zh-Hant"
+    }
   ]
 }
