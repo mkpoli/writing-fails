@@ -101,7 +101,10 @@
     "license": "サイト本文とコード：{cc0}、画像は各出典を参照",
     "backToTop": "ページ上部へ ↑",
     "related": "関連プロジェクト",
-    "gallery": "文字特集"
+    "atlas": "字形大図譜",
+    "compendium": "珍字集覧",
+    "gallery": "文字特集",
+    "chat": "Matrixチャット"
   },
   "entries": {
     "land": {
