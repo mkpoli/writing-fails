@@ -763,6 +763,12 @@
       "alt": "Máy tính bảng chiếu phim cổ trang trên iQIYI với phụ đề 海記憶體知己,天涯若比鄰",
       "intended": "海內存知己",
       "misread": "海記憶體知己"
+    },
+    "zhenhun": {
+      "description": "Áp phích nhan đề phồn thể của truyện tranh 鎮魂街 (Trấn Hồn Nhai) đã chuyển đổi quá đà bộ phận 云 trong chữ 魂 thành 雲, tạo ra chữ ⿰雲鬼 không tồn tại.",
+      "alt": "Áp phích truyện tranh 鎮魂街 có tiêu đề thư pháp viết chữ 魂 thành ⿰雲鬼",
+      "intended": "鎮魂街",
+      "misread": "鎮⿰雲鬼街"
     }
   },
   "sponsor": {

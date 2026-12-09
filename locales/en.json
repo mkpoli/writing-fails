@@ -763,6 +763,12 @@
       "alt": "A tablet playing a historical Chinese drama on iQIYI with the subtitle 海記憶體知己,天涯若比鄰",
       "intended": "海內存知己",
       "misread": "海記憶體知己"
+    },
+    "zhenhun": {
+      "description": "A Traditional Chinese title poster for the manhua 鎮魂街 (Rakshasa Street) over-converts the phonetic component 云 inside 魂 into 雲, producing the nonexistent character ⿰雲鬼.",
+      "alt": "A Rakshasa Street manhua poster whose calligraphic title writes 魂 as ⿰雲鬼, adding a ⻗ radical above 云",
+      "intended": "鎮魂街",
+      "misread": "鎮⿰雲鬼街"
     }
   },
   "sponsor": {
