@@ -998,5 +998,16 @@
       "text": "⿰雲鬼",
       "lang": "zh-Hant"
     }
+  ],
+  "subei-grass": [
+    {
+      "text": "蘇北",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "蘇",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    }
   ]
 }

@@ -781,6 +781,156 @@
       "alt": "A street public service poster in China with large brush calligraphy writing 魂 as ⿰雲鬼 below 善作",
       "intended": "善作魂",
       "misread": "善作⿰雲鬼"
+    },
+    "xinghui-apartment": {
+      "description": "On the apartment sign 兴辉公寓, the strokes of 公 are rearranged and lifted high so the character clears the directional arrow mounted underneath.",
+      "alt": "A yellow-on-red apartment sign reading 兴辉公寓 whose character 公 has its strokes scrambled above a yellow arrow",
+      "intended": "公",
+      "misread": "Rearranged strokes"
+    },
+    "changchun-police": {
+      "description": "On a backlit police desk at Changchun Railway Station, the bottom 厶 of 公 is rotated upside down, leaving an inverted angle with a detached dot on the lower left.",
+      "alt": "A circular blue police desk inside Changchun Railway Station reading 公安 POLICE with the bottom of 公 rotated upside down",
+      "intended": "公安",
+      "misread": "Inverted 厶"
+    },
+    "xinshi-tech": {
+      "description": "On the vertical facade sign 信实科技公司, the two upper strokes of 公 meet at a peak like 人, tucking the tilted 厶 underneath.",
+      "alt": "Gold vertical lettering 信实科技公司 on a dark red building where the top of 公 joins like 人 over a tilted 厶",
+      "intended": "公",
+      "misread": "八 joined as 人"
+    },
+    "renmin-gongan": {
+      "description": "On a public security building facade set in cursive calligraphy, the cursive character 公 in 人民公安 is mounted upside down, rotated 180 degrees.",
+      "alt": "Gold cursive facade lettering 人民公安 on a dark building with a close-up of the upside-down cursive 公",
+      "intended": "人民公安",
+      "misread": "Upside-down cursive 公"
+    },
+    "gongzheng-fazhi": {
+      "description": "On the Songti slogan wall 公正 法治, the two upper strokes of 公 (丿 and ㇏) were swapped and rotated ninety degrees, reversing their taper and tilt.",
+      "alt": "A dark green slogan wall reading 公正 法治 in red-outlined Songti where the upper two strokes of 公 are swapped and rotated",
+      "intended": "公",
+      "misread": "Swapped 八 strokes"
+    },
+    "chenji-lamb": {
+      "description": "On the restaurant fascia 陈记全羊, the lower stroke (㇊) of the speech radical 讠 in 记 is mounted upside down, reversing its angle and hook.",
+      "alt": "A red restaurant sign reading 陈记全羊 in yellow 3D letters with the lower stroke of 讠 in 记 mounted upside down",
+      "intended": "记",
+      "misread": "Inverted 讠 stroke"
+    },
+    "heji-roast": {
+      "description": "On the roast-meat shop sign 何记烧卤, the lower stroke (㇊) of 讠 in 记 is rotated 180 degrees, placing its hook at the top left.",
+      "alt": "A weathered shop signboard reading 何记烧卤 in white 3D letters with the lower stroke of 讠 in 记 rotated upside down",
+      "intended": "记",
+      "misread": "Rotated 讠 stroke"
+    },
+    "malatang-swap": {
+      "description": "Two characters on this 麻辣烫 sign are misassembled: 辣 swaps its left 辛 and right 束 into ⿰束辛, and the bottom 火 of 烫 is mounted upside down.",
+      "alt": "A green storefront sign meant to read 麻辣烫 where 辣 has its left and right halves swapped and the 火 under 烫 is upside down",
+      "intended": "麻辣烫",
+      "misread": "麻⿰束辛烫"
+    },
+    "tire-repair-entry": {
+      "description": "In the illuminated notice 说补胎：大门岗亭可以进 above a tire shop, the left stroke (𠄌) of 以 is mounted upside down, turning its rising tick into a downward stroke like 亻.",
+      "alt": "White glowing letters 说补胎：大门岗亭可以进 above a blue tire shop sign where the left stroke of 以 is upside down",
+      "intended": "可以",
+      "misread": "Inverted 𠄌 in 以"
+    },
+    "destroy-snacks": {
+      "description": "On the claw-machine arcade corner sign 夹娃娃夹零食 (“grab plushies, grab snacks”), the second 夹 is mounted upside down, making it read 灭 (“destroy snacks”).",
+      "alt": "A building corner arcade sign under a Lucky Land logo where the second 夹 in 夹娃娃夹零食 is mounted upside down so it reads 灭",
+      "intended": "夹娃娃夹零食",
+      "misread": "夹娃娃灭零食"
+    },
+    "shenzhen-water": {
+      "description": "On the artificial-turf wall sign 约深圳, the bottom rising stroke of 氵 in 深 is mounted backward and upside down with its screw hole facing out, turning 氵 into three parallel slants.",
+      "alt": "White rounded lettering 约深圳 on green faux grass where the bottom stroke of 氵 in 深 is reversed and slanted downward",
+      "intended": "深",
+      "misread": "Reversed 氵 stroke"
+    },
+    "subei-grass": {
+      "description": "In the red illuminated window sign 蘇北, the Songti grass radical 艹 atop 蘇 is rotated 180 degrees, flipping its tapered bar and vertical stems upside down.",
+      "alt": "Large glowing red Songti characters 蘇北 behind a wooden window frame with the grass radical 艹 of 蘇 mounted upside down",
+      "intended": "蘇",
+      "misread": "Upside-down 艹"
+    },
+    "xingtai-crane": {
+      "description": "On the crane company gate sign 兴泰起重, the lower strokes of 兴 and 泰 were swapped during assembly, leaving 兴 with mismatched legs and turning the base of 泰 into a running figure.",
+      "alt": "Large maroon steel-framed rooftop letters 兴泰起重 where the bottom strokes of 兴 and 泰 are swapped",
+      "intended": "兴泰",
+      "misread": "Swapped bases of 兴 and 泰"
+    },
+    "nonggongshang": {
+      "description": "On the supermarket fascia 农工商超市, the character 工 is mounted upside down, putting its longer base bar on top and its shorter bar at the bottom.",
+      "alt": "A cream-and-blue supermarket storefront reading 农工商超市 with the character 工 mounted upside down",
+      "intended": "工",
+      "misread": "Upside-down 工"
+    },
+    "dongwangjiazhai": {
+      "description": "On the lane gate sign 东王家宅, the character 王 is mounted upside down so its longest horizontal stroke sits at the top instead of the base.",
+      "alt": "An iron residential lane gate bearing orange-on-black lettering 东王家宅 with the character 王 mounted upside down",
+      "intended": "王",
+      "misread": "Upside-down 王"
+    },
+    "jingtian-field": {
+      "description": "In a park sculpture set in a typeface with compact upper halves and tall lower halves, the character 田 is installed upside down so its top cells are taller than its bottom ones.",
+      "alt": "Large yellow-and-silver lawn sculpture characters 力景田美 where the horizontal bar of 田 sits low because the character is upside down",
+      "intended": "田",
+      "misread": "Upside-down 田"
+    },
+    "henan-mutton-soup": {
+      "description": "On the mutton soup shop sign 河南老羊汤, the entire character 南 is mounted upside down, rotated 180 degrees.",
+      "alt": "A storefront sign with green 3D lettering 河南老羊汤 where the second character 南 is mounted completely upside down",
+      "intended": "河南老羊汤",
+      "misread": "Upside-down 南"
+    },
+    "pedicure-foot": {
+      "description": "On a pedicure and ear-cleaning shop sign meant to read 修脚采耳, the left 月 and right 卩 of 脚 were swapped during installation, turning the character into ⿰卩⿰去月.",
+      "alt": "A teal slatted shop sign with white 3D letters meant to read 修脚采耳 where the 月 and 卩 components of 脚 are swapped",
+      "intended": "修脚采耳",
+      "misread": "修⿰卩⿰去月采耳"
+    },
+    "roujiamo-membrane": {
+      "description": "A diner fascia writes 肉夹馍 (braised-pork flatbread) with the homophone 膜 (“membrane”) instead of 馍 (“steamed bun”).",
+      "alt": "An orange restaurant signboard reading 肉夹膜 in large white characters instead of 肉夹馍",
+      "intended": "肉夹馍",
+      "misread": "肉夹膜"
+    },
+    "upright-heart": {
+      "description": "In this black acrylic 心 mounted on a marble wall, the curved base stroke is tilted upright instead of lying flat, turning the horizontal sweep into a tall vertical stem.",
+      "alt": "A glossy black character 心 glued onto grey veined marble with its bottom curved hook rotated upright",
+      "intended": "心",
+      "misread": "Upright base hook"
+    },
+    "coffee-bean-decal": {
+      "description": "On a van rear-window decal advertising 果木炭烘咖啡豆 (“fruitwood-roasted coffee beans”), the character 啡 is rotated 180 degrees, placing its 口 radical on the right of 非.",
+      "alt": "A black van rear window decal reading 果木炭烘咖啡豆 where 啡 is rotated 180 degrees with 口 on the right",
+      "intended": "果木炭烘咖啡豆",
+      "misread": "果木炭烘咖⿰非口豆"
+    },
+    "open-for-business": {
+      "description": "On a wooden café plaque reading 营业中 (“open”), the left dot of 业 is mounted upside down, placing its rounded bulb at the top left and its point at the bottom right.",
+      "alt": "A vertical wooden plaque reading 营业中 in black Songti letters where the left dot of 业 is inverted",
+      "intended": "业",
+      "misread": "Inverted left dot"
+    },
+    "tianjin-auto": {
+      "description": "On the wall sign 天津宝驰汽车, the three strokes of 氵 in 汽 are oversized and set at mismatched angles compared with the normal 氵 in 津 three characters earlier.",
+      "alt": "Red lettering 天津宝驰汽车 on a white wall sign where the water radical 氵 of 汽 is oversized and misaligned next to 气",
+      "intended": "汽",
+      "misread": "Misaligned 氵 in 汽"
+    },
+    "happy-valley-sign": {
+      "description": "On a tiled wayfinding sign for 欢乐谷 (Happy Valley), the right-side dots of both 乐 and the top of 谷 slant down-left instead of down-right, mirroring the left strokes.",
+      "alt": "A mint-tiled sign reading 欢乐谷 Happy Valley where the right-hand dots of 乐 and 谷 slant down-left like the left strokes",
+      "intended": "欢乐谷",
+      "misread": "Reversed right dots"
+    },
+    "mo-jia-cai": {
+      "description": "On the street-food fascia 馍夹菜, the installer swapped the grass radicals 艹 of 馍 and 菜, leaving a wide 艹 overhanging 莫 and a tiny narrow 艹 atop 菜.",
+      "alt": "A green slatted storefront sign reading 馍夹菜 in white 3D letters with a wide 艹 on 馍 and a tiny narrow 艹 on 菜",
+      "intended": "馍夹菜",
+      "misread": "Swapped 艹 radicals"
     }
   },
   "sponsor": {

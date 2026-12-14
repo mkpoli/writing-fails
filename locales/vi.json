@@ -781,6 +781,156 @@
       "alt": "Áp phích công ích ngoài đường với chữ thư pháp lớn dưới dòng 善作 viết chữ 魂 thành ⿰雲鬼",
       "intended": "善作魂",
       "misread": "善作⿰雲鬼"
+    },
+    "xinghui-apartment": {
+      "description": "Trên biển khu căn hộ 兴辉公寓, các nét của chữ 公 bị sắp xếp lại và đẩy cao lên để tránh mũi tên chỉ đường gắn bên dưới.",
+      "alt": "Biển chữ nổi màu vàng trên nền đỏ ghi 兴辉公寓 với các nét chữ 公 bị xáo trộn phía trên mũi tên",
+      "intended": "公",
+      "misread": "Xáo trộn nét chữ"
+    },
+    "changchun-police": {
+      "description": "Trên quầy công an phát sáng ở ga Trường Xuân, phần 厶 bên dưới chữ 公 bị gắn lộn ngược, tạo thành góc ngược với dấu chấm rời ở góc dưới bên trái.",
+      "alt": "Quầy công an màu xanh ghi 公安 POLICE trong ga Trường Xuân với phần dưới của chữ 公 bị gắn ngược",
+      "intended": "公安",
+      "misread": "Lộn ngược bộ 厶"
+    },
+    "xinshi-tech": {
+      "description": "Trên biển dọc 信实科技公司 gắn mặt tiền tòa nhà, hai nét trên của chữ 公 chụm đỉnh thành chữ 人, ôm lấy phần 厶 bị nghiêng bên dưới.",
+      "alt": "Chữ vàng xếp dọc 信实科技公司 trên tường đỏ sẫm với phần trên chữ 公 chụm lại như chữ 人",
+      "intended": "公",
+      "misread": "Bộ 八 chụm thành 人"
+    },
+    "renmin-gongan": {
+      "description": "Trên mặt tiền trụ sở công an dùng chữ thảo 人民公安, chữ 公 kiểu thảo thư bị gắn lộn ngược 180 độ.",
+      "alt": "Chữ thảo màu vàng 人民公安 trên mặt tiền tòa nhà cùng ảnh cận cảnh chữ 公 bị gắn ngược",
+      "intended": "人民公安",
+      "misread": "Chữ thảo 公 lộn ngược"
+    },
+    "gongzheng-fazhi": {
+      "description": "Trên bức tường khẩu hiệu chữ Tống 公正 法治, hai nét trên của chữ 公 (nét phẩy và nét mác) bị tráo chỗ và xoay 90 độ, làm đảo ngược độ dày và hướng nghiêng.",
+      "alt": "Tường khẩu hiệu xanh đậm ghi 公正 法治 với hai nét trên của chữ 公 bị tráo và xoay sai hướng",
+      "intended": "公",
+      "misread": "Tráo nét bộ 八"
+    },
+    "chenji-lamb": {
+      "description": "Trên biển quán ăn 陈记全羊, nét dưới của bộ ngôn 讠 trong chữ 记 bị gắn lộn ngược, làm đảo chiều phần móc lên.",
+      "alt": "Biển đỏ chữ vàng 陈记全羊 với nét dưới của bộ 讠 trong chữ 记 bị lắp ngược",
+      "intended": "记",
+      "misread": "Bộ 讠 lắp ngược"
+    },
+    "heji-roast": {
+      "description": "Trên biển tiệm đồ quay 何记烧卤, nét dưới của bộ 讠 trong chữ 记 bị xoay 180 độ, đưa đầu móc lên góc trên bên trái.",
+      "alt": "Biển chữ nổi màu trắng 何记烧卤 đã cũ với nét dưới của bộ 讠 trong chữ 记 bị xoay ngược 180 độ",
+      "intended": "记",
+      "misread": "Bộ 讠 xoay 180 độ"
+    },
+    "malatang-swap": {
+      "description": "Hai chữ trên biển 麻辣烫 đều bị lắp sai: chữ 辣 tráo nửa trái 辛 và nửa phải 束 thành ⿰束辛, còn bộ 火 dưới chữ 烫 bị gắn lộn ngược.",
+      "alt": "Biển xanh chữ trắng định ghi 麻辣烫 nhưng chữ 辣 bị đổi hai nửa trái phải và bộ 火 dưới chữ 烫 bị lộn ngược",
+      "intended": "麻辣烫",
+      "misread": "麻⿰束辛烫"
+    },
+    "tire-repair-entry": {
+      "description": "Trên dòng chữ đèn 说补胎：大门岗亭可以进 phía trên tiệm vá lốp, nét trái (𠄌) của chữ 以 bị gắn lộn ngược, biến nét hất lên thành nét phẩy xuống giống bộ 亻.",
+      "alt": "Dòng chữ phát sáng trắng 说补胎：大门岗亭可以进 phía trên biển xanh với nét trái chữ 以 bị gắn ngược",
+      "intended": "可以",
+      "misread": "Nét trái chữ 以 ngược"
+    },
+    "destroy-snacks": {
+      "description": "Trên biển góc tiệm gắp thú 夹娃娃夹零食 (“gắp thú bông, gắp đồ ăn vặt”), chữ 夹 thứ hai bị gắn lộn ngược trông như chữ 灭 (“diệt đồ ăn vặt”).",
+      "alt": "Biển góc tòa nhà tiệm gắp thú dưới biểu trưng Lucky Land với chữ 夹 thứ hai trong 夹娃娃夹零食 bị lộn ngược thành 灭",
+      "intended": "夹娃娃夹零食",
+      "misread": "夹娃娃灭零食"
+    },
+    "shenzhen-water": {
+      "description": "Trên bức tường cỏ nhân tạo gắn chữ 约深圳, nét hất dưới cùng của bộ 氵 trong chữ 深 bị lắp ngược mặt lẫn lộn đầu để lộ lỗ vít, biến bộ 氵 thành ba vạch nghiêng song song.",
+      "alt": "Chữ nổi trắng 约深圳 trên nền cỏ nhân tạo xanh với nét dưới của bộ 氵 trong chữ 深 bị lắp ngược mặt",
+      "intended": "深",
+      "misread": "Nét bộ 氵 lắp ngược"
+    },
+    "subei-grass": {
+      "description": "Trên biển đèn đỏ chữ Tống 蘇北 sau khung cửa sổ, bộ thảo đầu 艹 trên chữ 蘇 bị xoay 180 độ, làm ngược phần nét ngang và hai chân dọc.",
+      "alt": "Chữ đèn đỏ lớn 蘇北 sau khung cửa sổ gỗ với bộ 艹 trên đầu chữ 蘇 bị gắn lộn ngược",
+      "intended": "蘇",
+      "misread": "Bộ 艹 lộn ngược"
+    },
+    "xingtai-crane": {
+      "description": "Trên biển cổng công ty cần cẩu 兴泰起重, các nét dưới của hai chữ 兴 và 泰 bị lắp tráo cho nhau, khiến phần chân chữ 泰 trông như đang chạy.",
+      "alt": "Chữ lớn khung thép màu đỏ sẫm 兴泰起重 với các nét phía dưới của 兴 và 泰 bị tráo lẫn nhau",
+      "intended": "兴泰",
+      "misread": "Tráo nét chân chữ"
+    },
+    "nonggongshang": {
+      "description": "Trên biển siêu thị 农工商超市, chữ 工 bị gắn lộn ngược, đưa nét ngang dài lên trên và nét ngang ngắn xuống dưới.",
+      "alt": "Mặt tiền siêu thị nền kem chữ xanh 农工商超市 với chữ 工 bị lắp lộn ngược",
+      "intended": "工",
+      "misread": "Chữ 工 lộn ngược"
+    },
+    "dongwangjiazhai": {
+      "description": "Trên cổng sắt khu dân cư 东王家宅, chữ 王 bị gắn lộn ngược khiến nét ngang dài nhất nằm ở trên cùng thay vì dưới đáy.",
+      "alt": "Cổng sắt đen gắn chữ cam 东王家宅 với chữ 王 bị lắp lộn ngược",
+      "intended": "王",
+      "misread": "Chữ 王 lộn ngược"
+    },
+    "jingtian-field": {
+      "description": "Trong cụm chữ điêu khắc công viên dùng kiểu chữ phần trên gọn và phần dưới cao, riêng chữ 田 bị dựng lộn ngược khiến hai ô trên cao hơn hai ô dưới.",
+      "alt": "Cụm chữ điêu khắc màu vàng bạc trên bãi cỏ 力景田美 với chữ 田 bị dựng ngược làm thanh ngang tụt xuống thấp",
+      "intended": "田",
+      "misread": "Chữ 田 dựng ngược"
+    },
+    "henan-mutton-soup": {
+      "description": "Trên biển quán súp thịt cừu 河南老羊汤, nguyên chữ 南 bị gắn lộn ngược 180 độ.",
+      "alt": "Biển quán ăn chữ nổi màu xanh lá 河南老羊汤 với chữ 南 thứ hai bị lắp lộn ngược hoàn toàn",
+      "intended": "河南老羊汤",
+      "misread": "Chữ 南 lộn ngược"
+    },
+    "pedicure-foot": {
+      "description": "Trên biển tiệm chăm sóc chân và ráy tai dự định ghi 修脚采耳, bộ 月 bên trái và bộ 卩 bên phải của chữ 脚 bị lắp tráo chỗ, biến thành chữ ⿰卩⿰去月.",
+      "alt": "Biển thanh ngang màu xanh ngọc chữ nổi trắng định ghi 修脚采耳 nhưng chữ 脚 bị đổi chỗ bộ 月 và 卩",
+      "intended": "修脚采耳",
+      "misread": "修⿰卩⿰去月采耳"
+    },
+    "roujiamo-membrane": {
+      "description": "Biển quán ăn viết tên món bánh kẹp thịt 肉夹馍 bằng chữ đồng âm 膜 (“màng”) thay vì 馍 (“bánh bột”), thành 肉夹膜.",
+      "alt": "Biển quán màu cam chữ trắng lớn ghi 肉夹膜 thay vì 肉夹馍",
+      "intended": "肉夹馍",
+      "misread": "肉夹膜"
+    },
+    "upright-heart": {
+      "description": "Ở chữ 心 màu đen dán trên tường đá cẩm thạch, nét móc nằm bên dưới bị xoay dựng đứng thay vì nằm ngang, biến thành một nét sổ thẳng cao.",
+      "alt": "Chữ 心 màu đen bóng dán trên tường đá vân xám với nét móc cong bên dưới bị xoay dựng đứng",
+      "intended": "心",
+      "misread": "Nét móc dựng đứng"
+    },
+    "coffee-bean-decal": {
+      "description": "Trên đề-can dán kính sau xe tải ghi 果木炭烘咖啡豆 (“hạt cà phê rang than gỗ ăn quả”), chữ 啡 bị xoay 180 độ khiến bộ 口 nằm sang bên phải chữ 非.",
+      "alt": "Đề-can dán kính sau xe màu đen ghi 果木炭烘咖啡豆 với chữ 啡 xoay ngược 180 độ đưa bộ 口 sang phải",
+      "intended": "果木炭烘咖啡豆",
+      "misread": "果木炭烘咖⿰非口豆"
+    },
+    "open-for-business": {
+      "description": "Trên tấm biển gỗ quán cà phê ghi 营业中 (“đang mở cửa”), dấu chấm trái của chữ 业 bị dán lộn ngược, đặt đầu tròn lên trên trái và đầu nhọn xuống dưới phải.",
+      "alt": "Tấm biển gỗ dọc chữ Tống đen ghi 营业中 với dấu chấm bên trái của chữ 业 bị dán ngược",
+      "intended": "业",
+      "misread": "Dấu chấm trái lộn ngược"
+    },
+    "tianjin-auto": {
+      "description": "Trên biển tường 天津宝驰汽车, ba nét của bộ 氵 trong chữ 汽 bị làm quá khổ và đặt sai góc so với bộ 氵 bình thường ở chữ 津 ngay phía trước.",
+      "alt": "Biển nền trắng chữ đỏ 天津宝驰汽车 với bộ 氵 trong chữ 汽 quá khổ và lệch góc",
+      "intended": "汽",
+      "misread": "Bộ 氵 lệch góc"
+    },
+    "happy-valley-sign": {
+      "description": "Trên biển chỉ dẫn ốp gạch ghi 欢乐谷 (Happy Valley), dấu chấm bên phải của chữ 乐 lẫn nét trên bên phải của chữ 谷 đều nghiêng xuống trái giống hệt nét bên trái.",
+      "alt": "Biển gạch xanh ngọc ghi 欢乐谷 Happy Valley với dấu chấm phải của chữ 乐 và chữ 谷 đều nghiêng xuống trái",
+      "intended": "欢乐谷",
+      "misread": "Chấm phải nghiêng ngược"
+    },
+    "mo-jia-cai": {
+      "description": "Trên biển quán ăn 馍夹菜, thợ lắp đã tráo bộ thảo đầu 艹 giữa chữ 馍 và chữ 菜, khiến phần 莫 đội bộ 艹 rộng quá cỡ còn chữ 菜 đội bộ 艹 bé xíu.",
+      "alt": "Biển thanh ngang màu xanh lá chữ trắng 馍夹菜 với bộ 艹 rộng trên chữ 馍 và bộ 艹 nhỏ hẹp trên chữ 菜",
+      "intended": "馍夹菜",
+      "misread": "Tráo bộ 艹"
     }
   },
   "sponsor": {
