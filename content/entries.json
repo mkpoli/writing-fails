@@ -2243,7 +2243,7 @@
     "id": "xinghui-apartment",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "兴辉公寓",
     "titleLang": "zh-Hans",
     "image": {
@@ -2256,14 +2256,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 兴辉公寓 公 八 厶 arrow installation flipped",
+    "keywords": "Chinese sign 兴辉公寓 公 八 厶 arrow installation flipped assembly",
     "number": 113
   },
   {
     "id": "changchun-police",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "公安",
     "titleLang": "zh-Hans",
     "image": {
@@ -2276,14 +2276,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 公安 POLICE 长春站 公 厶 flipped rotated",
+    "keywords": "Chinese sign 公安 POLICE 长春站 公 厶 flipped rotated assembly",
     "number": 114
   },
   {
     "id": "xinshi-tech",
     "type": "sign",
     "language": "chinese",
-    "kind": "layout",
+    "kind": "assembly",
     "title": "信实科技公司",
     "titleLang": "zh-Hans",
     "image": {
@@ -2296,7 +2296,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 信实科技公司 公 八 人 厶 vertical layout",
+    "keywords": "Chinese sign 信实科技公司 公 八 人 厶 vertical layout assembly",
     "number": 115
   },
   {
@@ -2323,7 +2323,7 @@
     "id": "gongzheng-fazhi",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "公正 法治",
     "titleLang": "zh-Hans",
     "image": {
@@ -2336,14 +2336,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 公正 法治 公 八 撇 捺 Songti swapped rotated flipped",
+    "keywords": "Chinese sign 公正 法治 公 八 撇 捺 Songti swapped rotated flipped assembly",
     "number": 117
   },
   {
     "id": "chenji-lamb",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "陈记全羊",
     "titleLang": "zh-Hans",
     "image": {
@@ -2356,14 +2356,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 陈记全羊 记 讠 speech radical flipped upside down",
+    "keywords": "Chinese sign 陈记全羊 记 讠 speech radical flipped upside down assembly",
     "number": 118
   },
   {
     "id": "heji-roast",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "何记烧卤",
     "titleLang": "zh-Hans",
     "image": {
@@ -2376,14 +2376,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 何记烧卤 记 讠 speech radical rotated 180 flipped",
+    "keywords": "Chinese sign 何记烧卤 记 讠 speech radical rotated 180 flipped assembly",
     "number": 119
   },
   {
     "id": "malatang-swap",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "麻⿰束辛烫",
     "titleLang": "zh-Hans",
     "image": {
@@ -2396,14 +2396,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 麻辣烫 麻⿰束辛烫 辣 辛 束 烫 火 swapped upside down flipped",
+    "keywords": "Chinese sign 麻辣烫 麻⿰束辛烫 辣 辛 束 烫 火 swapped upside down flipped assembly",
     "number": 120
   },
   {
     "id": "tire-repair-entry",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "大门岗亭可以进",
     "titleLang": "zh-Hans",
     "image": {
@@ -2416,7 +2416,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 说补胎 大门岗亭可以进 小毛补胎 以 亻 flipped upside down",
+    "keywords": "Chinese sign 说补胎 大门岗亭可以进 小毛补胎 以 亻 flipped upside down assembly",
     "number": 121
   },
   {
@@ -2443,7 +2443,7 @@
     "id": "shenzhen-water",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "约深圳",
     "titleLang": "zh-Hans",
     "image": {
@@ -2456,14 +2456,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 约深圳 深 氵 water radical ミ flipped reversed",
+    "keywords": "Chinese sign 约深圳 深 氵 water radical ミ flipped reversed assembly",
     "number": 123
   },
   {
     "id": "subei-grass",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "蘇北",
     "titleLang": "zh-Hant",
     "image": {
@@ -2476,14 +2476,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 蘇北 蘇 艹 grass radical Songti upside down rotated 180 flipped",
+    "keywords": "Chinese sign 蘇北 蘇 艹 grass radical Songti upside down rotated 180 flipped assembly",
     "number": 124
   },
   {
     "id": "xingtai-crane",
     "type": "sign",
     "language": "chinese",
-    "kind": "layout",
+    "kind": "assembly",
     "title": "兴泰起重",
     "titleLang": "zh-Hans",
     "image": {
@@ -2496,7 +2496,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 兴泰起重 兴 泰 氺 八 swapped strokes layout",
+    "keywords": "Chinese sign 兴泰起重 兴 泰 氺 八 swapped strokes layout assembly",
     "number": 125
   },
   {
@@ -2583,7 +2583,7 @@
     "id": "pedicure-foot",
     "type": "sign",
     "language": "chinese",
-    "kind": "layout",
+    "kind": "assembly",
     "title": "修⿰卩⿰去月采耳",
     "titleLang": "zh-Hans",
     "image": {
@@ -2596,7 +2596,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 修脚采耳 脚 月 去 卩 swapped components layout",
+    "keywords": "Chinese sign 修脚采耳 脚 月 去 卩 swapped components layout assembly",
     "number": 130
   },
   {
@@ -2623,7 +2623,7 @@
     "id": "upright-heart",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "心",
     "titleLang": "zh-Hans",
     "image": {
@@ -2636,7 +2636,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 心 卧钩 rotated tilted upright flipped",
+    "keywords": "Chinese sign 心 卧钩 rotated tilted upright flipped assembly",
     "number": 132
   },
   {
@@ -2663,7 +2663,7 @@
     "id": "open-for-business",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "营业中",
     "titleLang": "zh-Hans",
     "image": {
@@ -2676,14 +2676,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 营业中 业 Songti dot upside down rotated 180 flipped",
+    "keywords": "Chinese sign 营业中 业 Songti dot upside down rotated 180 flipped assembly",
     "number": 134
   },
   {
     "id": "tianjin-auto",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "天津宝驰汽车",
     "titleLang": "zh-Hans",
     "image": {
@@ -2696,14 +2696,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 天津宝驰汽车 汽 津 氵 water radical flipped",
+    "keywords": "Chinese sign 天津宝驰汽车 汽 津 氵 water radical flipped assembly",
     "number": 135
   },
   {
     "id": "happy-valley-sign",
     "type": "sign",
     "language": "chinese",
-    "kind": "flipped",
+    "kind": "assembly",
     "title": "欢乐谷",
     "titleLang": "zh-Hans",
     "image": {
@@ -2716,14 +2716,14 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 欢乐谷 Happy Valley 乐 谷 八 dots flipped",
+    "keywords": "Chinese sign 欢乐谷 Happy Valley 乐 谷 八 dots flipped assembly",
     "number": 136
   },
   {
     "id": "mo-jia-cai",
     "type": "sign",
     "language": "chinese",
-    "kind": "layout",
+    "kind": "assembly",
     "title": "馍夹菜",
     "titleLang": "zh-Hans",
     "image": {
@@ -2736,7 +2736,7 @@
       "href": "https://www.rednote.com/discovery/item/6b053b810000000018029dbe"
     },
     "reading": null,
-    "keywords": "Chinese sign 馍夹菜 馍 菜 艹 grass radical swapped layout",
+    "keywords": "Chinese sign 馍夹菜 馍 菜 艹 grass radical swapped layout assembly",
     "number": 137
   }
 ]
