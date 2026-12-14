@@ -90,6 +90,7 @@ test('structuredData emits WebSite, CollectionPage and ItemList with Glyph Atlas
   assert.equal(data['@graph'].length, 2)
   const [website, page] = data['@graph']
   assert.equal(website['@type'], 'WebSite')
+  assert.equal(website.name, '文字翻車錄')
   assert.equal(website.publisher.url, 'https://glyphatlas.org/')
   assert.equal(page['@type'], 'CollectionPage')
   assert.equal(page.url, 'https://writing-fails.mkpo.li/zh-Hant/')

@@ -66,6 +66,7 @@ html:lang(ja) .card h3,html:lang(zh-Hans) .card h3,html:lang(ko) .card h3{letter
 html:lang(ja) .direction .dir>span,html:lang(zh-Hans) .direction .dir>span,html:lang(ko) .direction .dir>span{font-family:var(--sans);font-size:9px;letter-spacing:0}
 html:lang(ja) .tags span,html:lang(zh-Hans) .tags span,html:lang(ko) .tags span{font-family:var(--sans);letter-spacing:0}
 html:lang(ja) .image-index,html:lang(zh-Hans) .image-index,html:lang(ko) .image-index{font-family:var(--sans)}
+html:lang(zh) .section-heading h1,html:lang(zh) .brand,html:lang(zh) .footer-brand{letter-spacing:0}
 
 /* Keep the submit action visible when the header narrows. */
 @media(max-width:800px){
