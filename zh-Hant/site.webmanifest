@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "誤寫｜誤讀與排版失誤",
-  "short_name": "Writing fails",
+  "name": "文字翻車錄｜誤讀與排版失誤",
+  "short_name": "文字翻車錄",
   "description": "收錄因閱讀方向、排版、字形、錯字、用詞、生疏文字與翻譯失誤而產生的誤讀。",
   "lang": "zh-Hant",
   "start_url": "/zh-Hant/",
