@@ -125,33 +125,41 @@ test('pages avoid third-party render-blocking fonts and eager scripts, and self-
   }
 })
 
-test('sponsor dialog lazy-loads supporters roll on open and retries after failure', async () => {
+test('sponsor dialog lazy-loads supporters roll on open and retries with a fresh URL after failure', async () => {
   const js = readFileSync(join(root, 'script.js'), 'utf8')
   const start = js.indexOf('let supportersRollLoad')
   const end = js.indexOf("sponsorDialog.querySelector('.sponsor-close')")
   assert.ok(start !== -1 && end > start, 'expected lazy supporters loader in script.js')
-  const snippet = js.slice(start, end).replace("import('https://supporters.mkpo.li/roll.js')", '__load()')
+  const snippet = js.slice(start, end).replace('import(url)', '__load(url)')
   const listeners = []
-  let imports = 0
+  const loadedUrls = []
   let opens = 0
-  let rejectLoad
+  let settleLoad
   const run = new Function('document', 'sponsorDialog', '__load', snippet)
   run(
     { querySelectorAll: () => [{ addEventListener: (_, cb) => listeners.push(cb) }] },
     { showModal: () => { opens += 1 } },
-    () => {
-      imports += 1
-      return new Promise((_, reject) => { rejectLoad = reject })
+    url => {
+      loadedUrls.push(url)
+      return new Promise((resolve, reject) => { settleLoad = { resolve, reject } })
     },
   )
-  assert.equal(imports, 0)
+  assert.deepEqual(loadedUrls, [])
   listeners[0]()
   listeners[0]()
-  assert.equal(imports, 1)
+  assert.deepEqual(loadedUrls, ['https://supporters.mkpo.li/roll.js'])
   assert.equal(opens, 2)
-  rejectLoad(new Error('offline'))
+  settleLoad.reject(new Error('offline'))
   await new Promise(resolve => setTimeout(resolve, 0))
   listeners[0]()
-  assert.equal(imports, 2)
+  assert.deepEqual(loadedUrls, [
+    'https://supporters.mkpo.li/roll.js',
+    'https://supporters.mkpo.li/roll.js?retry=1',
+  ])
   assert.equal(opens, 3)
+  settleLoad.resolve()
+  await new Promise(resolve => setTimeout(resolve, 0))
+  listeners[0]()
+  assert.equal(loadedUrls.length, 2)
+  assert.equal(opens, 4)
 })

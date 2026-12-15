@@ -130,9 +130,14 @@ const outsideSponsorBox = event => {
 };
 let sponsorPressedOutside = false;
 let supportersRollLoad = null;
+let supportersRollAttempt = 0;
 const loadSupportersRoll = () => {
   if (supportersRollLoad) return;
-  supportersRollLoad = import('https://supporters.mkpo.li/roll.js').catch(() => {
+  const url = supportersRollAttempt === 0
+    ? 'https://supporters.mkpo.li/roll.js'
+    : `https://supporters.mkpo.li/roll.js?retry=${supportersRollAttempt}`;
+  supportersRollLoad = import(url).catch(() => {
+    supportersRollAttempt += 1;
     supportersRollLoad = null;
   });
 };
