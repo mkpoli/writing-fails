@@ -934,6 +934,12 @@
       "alt": "Biển thanh ngang màu xanh lá chữ trắng 馍夹菜 với bộ 艹 rộng trên chữ 馍 và bộ 艹 nhỏ hẹp trên chữ 菜",
       "intended": "馍夹菜",
       "misread": "Tráo bộ 艹"
+    },
+    "chang-gan-xing": {
+      "description": "Bảng trưng bày thơ trích bài 長干行之一 (Trường Can hành kỳ nhất) của thi nhân đời Đường Thôi Hiệu; chuyển từ giản thể sang phồn thể mà không rà lại khiến chữ 干 (trong địa danh Trường Can) bị đổi thành 幹 (“thân cây; làm”, cũng là tiếng lóng thô tục).",
+      "alt": "Bảng thơ viết dọc khoanh tròn đỏ chữ 幹 trong 長幹行之一, bên cạnh là hai câu 君家何處住 và 停船暫借問",
+      "intended": "長干行之一",
+      "misread": "長幹行之一"
     }
   },
   "sponsor": {

@@ -1532,5 +1532,20 @@
       "text": "莫",
       "lang": "zh-Hans"
     }
+  ],
+  "chang-gan-xing": [
+    {
+      "text": "長干行之一",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "干",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    },
+    {
+      "text": "幹",
+      "lang": "zh-Hant"
+    }
   ]
 }

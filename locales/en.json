@@ -934,6 +934,12 @@
       "alt": "A green slatted storefront sign reading 馍夹菜 in white 3D letters with a wide 艹 on 馍 and a tiny narrow 艹 on 菜",
       "intended": "馍夹菜",
       "misread": "Swapped 艹 radicals"
+    },
+    "chang-gan-xing": {
+      "description": "A poem display board quotes Tang poet Cui Hao’s 長干行之一 (Ballad of Changgan, No. 1); unproofread simplified-to-traditional conversion turned 干 (part of the place name Changgan) into 幹 (“trunk; do,” and colloquial slang for “fuck”).",
+      "alt": "A vertical poem display board with a red circle around 幹 in 長幹行之一, beside the lines 君家何處住 and 停船暫借問",
+      "intended": "長干行之一",
+      "misread": "長幹行之一"
     }
   },
   "sponsor": {

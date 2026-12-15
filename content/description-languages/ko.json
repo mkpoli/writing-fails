@@ -1479,5 +1479,25 @@
       "text": "北京",
       "lang": "zh-Hans"
     }
+  ],
+  "chang-gan-xing": [
+    {
+      "text": "長干行",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "長干",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    },
+    {
+      "text": "干",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    },
+    {
+      "text": "幹",
+      "lang": "zh-Hant"
+    }
   ]
 }
