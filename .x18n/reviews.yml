@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://x18n.dev/schema/reviews.json
+x18n: 1
+sources:
+  entries.guzhang.description:
+    zh-Hans: 1826e32f8f7606
+    zh-Hant: 1826e32f8f7606

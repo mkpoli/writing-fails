@@ -426,8 +426,8 @@
       "misread": "No Fried Fish"
     },
     "menu-rhythm": {
-      "description": "Một quán trà đá (cha chaan teng) ở Du Ma Địa ghi thực đơn theo âm đọc: món 黑椒雞扒飯 (“cơm gà tiêu đen”) biến thành 克召雞扒反, chỉ hiểu được khi đọc to bằng tiếng Quảng Đông.",
-      "alt": "Thực đơn viết tay của quán trà đá ghi tên món theo cách đọc âm",
+      "description": "Một quán ăn kiểu Hồng Kông (cha chaan teng) ở Du Ma Địa ghi thực đơn theo âm đọc: món 黑椒雞扒飯 (“cơm gà tiêu đen”) biến thành 克召雞扒反, chỉ hiểu được khi đọc to bằng tiếng Quảng Đông.",
+      "alt": "Thực đơn viết tay của quán ăn kiểu Hồng Kông ghi tên món theo cách đọc âm",
       "intended": "黑椒雞扒飯",
       "misread": "克召雞扒反"
     },
@@ -624,7 +624,7 @@
       "misread": "咖喱肉片反"
     },
     "guzhang": {
-      "description": "Bị góp ý rằng từ tiếng Quảng Đông 壞咗 (“hư rồi”) trên giấy nhắn nhân viên quá khẩu ngữ, quản lý liền sửa lại thành 固障—từ đúng cho sự cố phải là 故障.",
+      "description": "Thấy từ tiếng Quảng Đông 壞咗 (“hư rồi”) trên giấy nhắn của nhân viên quá khẩu ngữ, quản lý liền sửa lại thành 固障—từ đúng cho sự cố phải là 故障.",
       "alt": "Mẩu giấy ghi 固障 dán trên quầy cửa hàng",
       "intended": "故障",
       "misread": "固障"
