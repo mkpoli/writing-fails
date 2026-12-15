@@ -23,11 +23,13 @@ body:
         - Direction
         - Layout
         - Flipped
+        - Assembly
         - Look-alike
         - Typo
         - Wording
         - Unfamiliar
         - Translation
+        - Conversion
         - Damage
     validations:
       required: true

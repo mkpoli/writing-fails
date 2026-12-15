@@ -1086,5 +1086,208 @@
       "text": "ME FEED MONARCH",
       "lang": "en"
     }
+  ],
+  "sea-memory": [
+    {
+      "text": "海内存知己",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "内存",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "zhenhun": [
+    {
+      "text": "云",
+      "lang": "zh-Hans"
+    }
+  ],
+  "fuck-goods": [
+    {
+      "text": "干货计价处",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "干",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "shanzuohun": [
+    {
+      "text": "云",
+      "lang": "zh-Hans"
+    }
+  ],
+  "xinghui-apartment": [
+    {
+      "text": "兴辉公寓",
+      "lang": "zh-Hans"
+    }
+  ],
+  "xinshi-tech": [
+    {
+      "text": "信实科技公司",
+      "lang": "zh-Hans"
+    }
+  ],
+  "chenji-lamb": [
+    {
+      "text": "陈记全羊",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "记",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "讠",
+      "lang": "zh-Hans"
+    }
+  ],
+  "heji-roast": [
+    {
+      "text": "何记烧卤",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "记",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "讠",
+      "lang": "zh-Hans"
+    }
+  ],
+  "malatang-swap": [
+    {
+      "text": "麻辣烫",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "烫",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "tire-repair-entry": [
+    {
+      "text": "说补胎：大门岗亭可以进",
+      "lang": "zh-Hans"
+    }
+  ],
+  "destroy-snacks": [
+    {
+      "text": "夹娃娃夹零食",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "灭零食",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "夹",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
+  ],
+  "shenzhen-water": [
+    {
+      "text": "约深圳",
+      "lang": "zh-Hans"
+    }
+  ],
+  "xingtai-crane": [
+    {
+      "text": "兴泰起重",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "兴",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "nonggongshang": [
+    {
+      "text": "农工商超市",
+      "lang": "zh-Hans"
+    }
+  ],
+  "dongwangjiazhai": [
+    {
+      "text": "东王家宅",
+      "lang": "zh-Hans"
+    }
+  ],
+  "henan-mutton-soup": [
+    {
+      "text": "河南老羊汤",
+      "lang": "zh-Hans"
+    }
+  ],
+  "pedicure-foot": [
+    {
+      "text": "修脚采耳",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "脚",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "roujiamo-membrane": [
+    {
+      "text": "肉夹馍",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "肉夹膜",
+      "lang": "zh-Hans"
+    }
+  ],
+  "open-for-business": [
+    {
+      "text": "营业中",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "业",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "tianjin-auto": [
+    {
+      "text": "天津宝驰汽车",
+      "lang": "zh-Hans"
+    }
+  ],
+  "happy-valley-sign": [
+    {
+      "text": "欢乐谷",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "乐",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "mo-jia-cai": [
+    {
+      "text": "馍夹菜",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "馍",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ]
 }

@@ -18,7 +18,7 @@ const locales = [
 
 const galleryLocales = new Set(['ja', 'zh-Hans', 'zh-Hant', 'ko'])
 
-const kindKeys = ['direction', 'layout', 'flipped', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'damage']
+const kindKeys = ['direction', 'layout', 'flipped', 'assembly', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'conversion', 'damage']
 const langOrder = ['korean', 'chinese', 'japanese', 'english', 'french', 'spanish', 'german', 'italian', 'portuguese', 'other']
 
 const entries = JSON.parse(readFileSync(join(root, 'content/entries.json'), 'utf8'))
@@ -157,6 +157,8 @@ function langLinks(locale, prefix) {
   }).join('')
 }
 
+const siteBrand = code => t(code, 'meta.brand')
+
 export function structuredData(locale) {
   const pageUrl = `${site}/${locale.path}`
   return {
@@ -166,7 +168,7 @@ export function structuredData(locale) {
         '@type': 'WebSite',
         '@id': `${site}/`,
         url: `${site}/`,
-        name: brand,
+        name: siteBrand(locale.code),
         description: t(locale.code, 'meta.description'),
         inLanguage: locale.code,
         license: 'https://creativecommons.org/publicdomain/zero/1.0/',
@@ -223,7 +225,7 @@ ${alternates}
 <link rel="manifest" href="./site.webmanifest">
 <meta name="theme-color" content="#f7f6f4">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="${brand}">
+<meta property="og:site_name" content="${esc(siteBrand(locale.code))}">
 <meta property="og:title" content="${esc(t(locale.code, 'meta.title'))}">
 <meta property="og:description" content="${esc(t(locale.code, 'meta.description'))}">
 <meta property="og:url" content="${site}/${locale.path}">
@@ -238,9 +240,6 @@ ${ogAlternates}
 <meta name="twitter:description" content="${esc(t(locale.code, 'meta.description'))}">
 <meta name="twitter:image" content="${site}/assets/icon-512.png">
 <script type="application/ld+json">${jsonLd}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${prefix}style.css">`
 }
 
@@ -304,7 +303,6 @@ function sponsorDialog(code, prefix) {
 <section class="sponsor-how"><h3>${esc(t(code, 'sponsor.howTo'))}</h3><ol role="list">${steps}</ol></section>
 <div class="sponsor-tips">${tips}</div>
 <a class="sponsor-company" href="mailto:mkpoli@mkpo.li?subject=Sponsorship%20on%20writing-fails.mkpo.li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><span class="sponsor-copy"><strong>${esc(t(code, 'sponsor.company'))}</strong><small>${esc(t(code, 'sponsor.companyHint'))}</small></span></a>
-<script type="module" src="https://supporters.mkpo.li/roll.js"></script>
 <supporters-roll class="sponsor-roll" label="${esc(t(code, 'sponsor.supporters'))}" anonymous="${esc(t(code, 'sponsor.anonymous'))}"></supporters-roll>
 <p class="sponsor-thanks">${esc(t(code, 'sponsor.thanks'))}</p>
 </div>
@@ -318,6 +316,9 @@ function localePrefix(code) {
 function page(locale, descriptions) {
   const prefix = localePrefix(locale.code)
   const code = locale.code
+  const localBrand = siteBrand(code)
+  const topbarBrand = localBrand === brand ? '<span>writing<br><b>fails.</b></span>' : `<span><b>${esc(localBrand)}</b></span>`
+  const footerBrand = localBrand === brand ? 'writing <b>fails.</b>' : `<b>${esc(localBrand)}</b>`
   const kindCounts = Object.fromEntries(kindKeys.map(key => [
     key,
     entries.filter(entry => entry.kind === key).length,
@@ -338,7 +339,7 @@ ${head(locale, prefix)}
 </head>
 <body>
 <header class="topbar">
-<a class="brand" href="#top"><span class="brandmark">文<span>↘</span></span><span>writing<br><b>fails.</b></span></a>
+<a class="brand" href="#top"><span class="brandmark">文<span>↘</span></span>${topbarBrand}</a>
 <div class="topbar-right">
 ${sponsorButton(code, prefix, 'topbar')}
 <nav class="langs" aria-label="${esc(t(code, 'langs.label'))}">${langLinks(locale, prefix)}</nav>
@@ -347,7 +348,7 @@ ${sponsorButton(code, prefix, 'topbar')}
 </header>
 <main id="top">
 <section id="collection" class="collection">
-<div class="section-heading"><div><h1>${brand}</h1><p>${esc(t(code, 'hero.tagline'))}</p>${sponsorButton(code, prefix, 'heading')}</div></div>
+<div class="section-heading"><div><h1>${esc(localBrand)}</h1><p>${esc(t(code, 'hero.tagline'))}</p>${sponsorButton(code, prefix, 'heading')}</div></div>
 <div class="toolbar">
 <div class="filters" role="group" aria-label="${esc(t(code, 'filters.label'))}">${kindFilters}</div>
 <div class="toolbar-end">
@@ -364,7 +365,7 @@ ${entries.map(entry => card(entry, locale, descriptions)).join('\n')}
 </section>
 </main>
 <nav class="related" aria-label="${esc(t(code, 'footer.related'))}"><h2>${esc(t(code, 'footer.related'))}</h2><a href="https://glyphatlas.org/${code}">${esc(t(code, 'footer.atlas'))} ↗</a><a href="https://rare.glyphatlas.org/${code}">${esc(t(code, 'footer.compendium'))} ↗</a><a href="https://moji.mkpo.li/${galleryLocales.has(code) ? `${code}/` : ''}">${esc(t(code, 'footer.gallery'))} ↗</a><a href="https://chat.glyphatlas.org/#/room/#writing-fails:glyphatlas.org">${esc(t(code, 'footer.chat'))} ↗</a></nav>
-<footer><span>${format(esc(t(code, 'footer.license')), { cc0: '<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>' })}</span><a class="footer-brand" href="#top">writing <b>fails.</b></a><span></span><a href="#top">${esc(t(code, 'footer.backToTop'))}</a></footer>
+<footer><span>${format(esc(t(code, 'footer.license')), { cc0: '<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>' })}</span><a class="footer-brand" href="#top">${footerBrand}</a><span></span><a href="#top">${esc(t(code, 'footer.backToTop'))}</a></footer>
 ${sponsorDialog(code, prefix)}
 <script src="${prefix}script.js"></script>
 </body>
@@ -376,7 +377,7 @@ function webManifest(locale) {
   return `${JSON.stringify({
     id: '/',
     name: t(locale.code, 'meta.title'),
-    short_name: brand,
+    short_name: siteBrand(locale.code),
     description: t(locale.code, 'meta.description'),
     lang: locale.code,
     start_url: `/${locale.path}`,

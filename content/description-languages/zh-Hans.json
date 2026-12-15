@@ -975,5 +975,54 @@
       "text": "ME FEED MONARCH",
       "lang": "en"
     }
+  ],
+  "sea-memory": [
+    {
+      "text": "記憶體",
+      "lang": "zh-Hant"
+    }
+  ],
+  "zhenhun": [
+    {
+      "text": "雲",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "⿰雲鬼",
+      "lang": "zh-Hant"
+    }
+  ],
+  "fuck-goods": [
+    {
+      "text": "乾",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "幹",
+      "lang": "zh-Hant"
+    }
+  ],
+  "shanzuohun": [
+    {
+      "text": "雲",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "⿰雲鬼",
+      "lang": "zh-Hant"
+    }
+  ],
+  "subei-grass": [
+    {
+      "text": "蘇北",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "蘇",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    }
   ]
 }

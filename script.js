@@ -129,7 +129,22 @@ const outsideSponsorBox = event => {
   return event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom;
 };
 let sponsorPressedOutside = false;
-document.querySelectorAll('.sponsor').forEach(button => button.addEventListener('click', () => sponsorDialog.showModal()));
+let supportersRollLoad = null;
+let supportersRollAttempt = 0;
+const loadSupportersRoll = () => {
+  if (supportersRollLoad) return;
+  const url = supportersRollAttempt === 0
+    ? 'https://supporters.mkpo.li/roll.js'
+    : `https://supporters.mkpo.li/roll.js?retry=${supportersRollAttempt}`;
+  supportersRollLoad = import(url).catch(() => {
+    supportersRollAttempt += 1;
+    supportersRollLoad = null;
+  });
+};
+document.querySelectorAll('.sponsor').forEach(button => button.addEventListener('click', () => {
+  loadSupportersRoll();
+  sponsorDialog.showModal();
+}));
 sponsorDialog.querySelector('.sponsor-close').addEventListener('click', () => sponsorDialog.close());
 sponsorDialog.addEventListener('pointerdown', event => {
   sponsorPressedOutside = event.target === sponsorDialog && outsideSponsorBox(event);
