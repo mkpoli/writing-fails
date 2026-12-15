@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { cpSync, mkdtempSync, mkdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs'
+import { cpSync, existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
 import { spawnSync } from 'node:child_process'
@@ -100,4 +100,66 @@ test('structuredData emits WebSite, CollectionPage and ItemList with Glyph Atlas
   assert.equal(page.mainEntity['@type'], 'ItemList')
   assert.ok(page.mainEntity.numberOfItems > 0)
   assert.match(page.mainEntity.itemListElement[0].url, /^https:\/\/writing-fails\.mkpo\.li\/zh-Hant\/#/)
+})
+
+test('pages avoid third-party render-blocking fonts and eager scripts, and self-hosted fonts are valid woff2', () => {
+  const htmlFiles = ['index.html', 'ja/index.html', 'zh-Hans/index.html', 'zh-Hant/index.html', 'ko/index.html', 'vi/index.html']
+  const css = readFileSync(join(root, 'style.css'), 'utf8')
+  const fontUrls = [...css.matchAll(/url\(['"]?(assets\/fonts\/[^'")]+)['"]?\)/g)].map(match => match[1])
+  assert.ok(fontUrls.length >= 8, 'expected self-hosted DM Sans and Space Mono woff2 declarations')
+
+  for (const relPath of htmlFiles) {
+    const html = readFileSync(join(root, relPath), 'utf8')
+    assert.doesNotMatch(html, /fonts\.googleapis\.com|fonts\.gstatic\.com/, `${relPath} must not load Google Fonts`)
+    assert.doesNotMatch(html, /<script[^>]+src=["']https?:\/\//i, `${relPath} must not eagerly load third-party scripts`)
+    const sheetMatch = html.match(/<link rel="stylesheet" href="([^"]+)">/)
+    assert.ok(sheetMatch, `${relPath} must link style.css`)
+    const cssUrl = new URL(sheetMatch[1], new URL(relPath, 'https://writing-fails.mkpo.li/'))
+    assert.equal(cssUrl.pathname, '/style.css')
+    for (const fontUrl of fontUrls) {
+      const resolved = new URL(fontUrl, cssUrl).pathname.slice(1)
+      const fullPath = join(root, resolved)
+      assert.ok(existsSync(fullPath), `missing self-hosted font ${resolved}`)
+      assert.equal(readFileSync(fullPath).subarray(0, 4).toString('ascii'), 'wOF2', `${resolved} must be a valid woff2 file`)
+    }
+  }
+})
+
+test('sponsor dialog lazy-loads supporters roll on open and retries with a fresh URL after failure', async () => {
+  const js = readFileSync(join(root, 'script.js'), 'utf8')
+  const start = js.indexOf('let supportersRollLoad')
+  const end = js.indexOf("sponsorDialog.querySelector('.sponsor-close')")
+  assert.ok(start !== -1 && end > start, 'expected lazy supporters loader in script.js')
+  const snippet = js.slice(start, end).replace('import(url)', '__load(url)')
+  const listeners = []
+  const loadedUrls = []
+  let opens = 0
+  let settleLoad
+  const run = new Function('document', 'sponsorDialog', '__load', snippet)
+  run(
+    { querySelectorAll: () => [{ addEventListener: (_, cb) => listeners.push(cb) }] },
+    { showModal: () => { opens += 1 } },
+    url => {
+      loadedUrls.push(url)
+      return new Promise((resolve, reject) => { settleLoad = { resolve, reject } })
+    },
+  )
+  assert.deepEqual(loadedUrls, [])
+  listeners[0]()
+  listeners[0]()
+  assert.deepEqual(loadedUrls, ['https://supporters.mkpo.li/roll.js'])
+  assert.equal(opens, 2)
+  settleLoad.reject(new Error('offline'))
+  await new Promise(resolve => setTimeout(resolve, 0))
+  listeners[0]()
+  assert.deepEqual(loadedUrls, [
+    'https://supporters.mkpo.li/roll.js',
+    'https://supporters.mkpo.li/roll.js?retry=1',
+  ])
+  assert.equal(opens, 3)
+  settleLoad.resolve()
+  await new Promise(resolve => setTimeout(resolve, 0))
+  listeners[0]()
+  assert.equal(loadedUrls.length, 2)
+  assert.equal(opens, 4)
 })
