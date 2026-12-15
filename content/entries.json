@@ -2738,5 +2738,25 @@
     "reading": null,
     "keywords": "Chinese sign 馍夹菜 馍 菜 艹 grass radical swapped layout assembly",
     "number": 137
+  },
+  {
+    "id": "chang-gan-xing",
+    "type": "board",
+    "language": "chinese",
+    "kind": "conversion",
+    "title": "長幹行之一",
+    "titleLang": "zh-Hant",
+    "image": {
+      "src": "assets/chang-gan-xing.jpg",
+      "href": null
+    },
+    "credit": {
+      "role": "source-unknown",
+      "label": "GROUP CHAT",
+      "href": null
+    },
+    "reading": null,
+    "keywords": "Chinese board 長干行之一 長幹行之一 长干行 崔顥 Cui Hao 干 幹 conversion",
+    "number": 138
   }
 ]
