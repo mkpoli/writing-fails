@@ -240,9 +240,6 @@ ${ogAlternates}
 <meta name="twitter:description" content="${esc(t(locale.code, 'meta.description'))}">
 <meta name="twitter:image" content="${site}/assets/icon-512.png">
 <script type="application/ld+json">${jsonLd}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${prefix}style.css">`
 }
 
@@ -306,7 +303,6 @@ function sponsorDialog(code, prefix) {
 <section class="sponsor-how"><h3>${esc(t(code, 'sponsor.howTo'))}</h3><ol role="list">${steps}</ol></section>
 <div class="sponsor-tips">${tips}</div>
 <a class="sponsor-company" href="mailto:mkpoli@mkpo.li?subject=Sponsorship%20on%20writing-fails.mkpo.li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg><span class="sponsor-copy"><strong>${esc(t(code, 'sponsor.company'))}</strong><small>${esc(t(code, 'sponsor.companyHint'))}</small></span></a>
-<script type="module" src="https://supporters.mkpo.li/roll.js"></script>
 <supporters-roll class="sponsor-roll" label="${esc(t(code, 'sponsor.supporters'))}" anonymous="${esc(t(code, 'sponsor.anonymous'))}"></supporters-roll>
 <p class="sponsor-thanks">${esc(t(code, 'sponsor.thanks'))}</p>
 </div>
