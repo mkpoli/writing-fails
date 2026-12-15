@@ -1135,5 +1135,397 @@
       "text": "⿰雲鬼",
       "lang": "zh-Hant"
     }
+  ],
+  "xinghui-apartment": [
+    {
+      "text": "兴辉公寓",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "公",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "changchun-police": [
+    {
+      "text": "厶",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "公",
+      "lang": "zh-Hans"
+    }
+  ],
+  "xinshi-tech": [
+    {
+      "text": "信实科技公司",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "公",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "人",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "厶",
+      "lang": "zh-Hans"
+    }
+  ],
+  "renmin-gongan": [
+    {
+      "text": "人民公安",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "公",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    }
+  ],
+  "gongzheng-fazhi": [
+    {
+      "text": "公正 法治",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "公",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "chenji-lamb": [
+    {
+      "text": "陈记全羊",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "讠",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "记",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "heji-roast": [
+    {
+      "text": "何记烧卤",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "讠",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "记",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "malatang-swap": [
+    {
+      "text": "麻辣烫",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "⿰束辛",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "辣",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "辛",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "束",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "火",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "烫",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "tire-repair-entry": [
+    {
+      "text": "说补胎：大门岗亭可以进",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "以",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "亻",
+      "lang": "zh-Hans"
+    }
+  ],
+  "destroy-snacks": [
+    {
+      "text": "夹娃娃夹零食",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "夹",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    },
+    {
+      "text": "灭",
+      "lang": "zh-Hans"
+    }
+  ],
+  "shenzhen-water": [
+    {
+      "text": "约深圳",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "氵",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "深",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "subei-grass": [
+    {
+      "text": "蘇北",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "艹",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "蘇",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    }
+  ],
+  "xingtai-crane": [
+    {
+      "text": "兴泰起重",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "兴",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "兴",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    },
+    {
+      "text": "泰",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "泰",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
+  ],
+  "nonggongshang": [
+    {
+      "text": "农工商超市",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "工",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "dongwangjiazhai": [
+    {
+      "text": "东王家宅",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "王",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "jingtian-field": [
+    {
+      "text": "田",
+      "lang": "zh-Hans"
+    }
+  ],
+  "henan-mutton-soup": [
+    {
+      "text": "河南老羊汤",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "南",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "pedicure-foot": [
+    {
+      "text": "⿰卩⿰去月",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "修脚采耳",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "月",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "卩",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "脚",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "roujiamo-membrane": [
+    {
+      "text": "肉夹馍",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "膜",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "馍",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "upright-heart": [
+    {
+      "text": "心",
+      "lang": "zh-Hans"
+    }
+  ],
+  "coffee-bean-decal": [
+    {
+      "text": "果木炭烘咖啡豆",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "啡",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "口",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "非",
+      "lang": "zh-Hans"
+    }
+  ],
+  "open-for-business": [
+    {
+      "text": "营业中",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "业",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "tianjin-auto": [
+    {
+      "text": "天津宝驰汽车",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "氵",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "汽",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "津",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "happy-valley-sign": [
+    {
+      "text": "欢乐谷",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "乐",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "谷",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "mo-jia-cai": [
+    {
+      "text": "馍夹菜",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "艹",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "馍",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "菜",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "菜",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    },
+    {
+      "text": "莫",
+      "lang": "zh-Hans"
+    }
   ]
 }

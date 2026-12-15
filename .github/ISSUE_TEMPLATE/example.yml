@@ -23,6 +23,7 @@ body:
         - Direction
         - Layout
         - Flipped
+        - Assembly
         - Look-alike
         - Typo
         - Wording
