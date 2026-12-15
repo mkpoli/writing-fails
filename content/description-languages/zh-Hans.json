@@ -640,8 +640,13 @@
       "lang": "zh-Hant"
     },
     {
-      "text": "ラ",
+      "text": "ランチ",
       "lang": "ja"
+    },
+    {
+      "text": "ラ",
+      "lang": "ja",
+      "occurrence": 1
     },
     {
       "text": "う",
@@ -649,15 +654,19 @@
       "occurrence": 0
     },
     {
-      "text": "极上うンチ",
+      "text": "うンチ",
       "lang": "ja"
     },
     {
-      "text": "絶品中華うンチ",
+      "text": "極上",
       "lang": "ja"
     },
     {
-      "text": "和風うンチ",
+      "text": "絶品中華",
+      "lang": "ja"
+    },
+    {
+      "text": "和風",
       "lang": "ja"
     }
   ],
@@ -741,8 +750,14 @@
       "lang": "zh-Hant"
     },
     {
-      "text": "是與無",
-      "lang": "zh-Hant"
+      "text": "是",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    },
+    {
+      "text": "無",
+      "lang": "zh-Hant",
+      "occurrence": 2
     }
   ],
   "gimpo": [

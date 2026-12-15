@@ -44,6 +44,14 @@
   ],
   "florist": [
     {
+      "text": "ハナ",
+      "lang": "ja"
+    },
+    {
+      "text": "ナハ",
+      "lang": "ja"
+    },
+    {
       "text": "FLORIST",
       "lang": "en"
     }
@@ -90,11 +98,20 @@
   ],
   "kitasenju": [
     {
-      "text": "千",
+      "text": "北千住",
       "lang": "ja"
     },
     {
+      "text": "千",
+      "lang": "ja",
+      "occurrence": 1
+    },
+    {
       "text": "干",
+      "lang": "ja"
+    },
+    {
+      "text": "きたせんじゅ",
       "lang": "ja"
     }
   ],
@@ -118,7 +135,16 @@
   ],
   "mataichi": [
     {
+      "text": "うなぎの又一",
+      "lang": "ja"
+    },
+    {
       "text": "又一",
+      "lang": "ja",
+      "occurrence": 1
+    },
+    {
+      "text": "ヌー",
       "lang": "ja"
     }
   ],
@@ -156,11 +182,20 @@
   ],
   "lunch": [
     {
+      "text": "ランチ 1000円～",
+      "lang": "ja"
+    },
+    {
       "text": "ら",
       "lang": "ja"
     },
     {
       "text": "う",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "うんち",
       "lang": "ja"
     }
   ],
@@ -480,8 +515,13 @@
       "lang": "zh-Hant"
     },
     {
-      "text": "ラ",
+      "text": "ランチ",
       "lang": "ja"
+    },
+    {
+      "text": "ラ",
+      "lang": "ja",
+      "occurrence": 1
     },
     {
       "text": "う",
@@ -489,15 +529,19 @@
       "occurrence": 0
     },
     {
-      "text": "極上うンチ",
+      "text": "うンチ",
       "lang": "ja"
     },
     {
-      "text": "絶品中華うンチ",
+      "text": "極上",
       "lang": "ja"
     },
     {
-      "text": "和風うンチ",
+      "text": "絶品中華",
+      "lang": "ja"
+    },
+    {
+      "text": "和風",
       "lang": "ja"
     }
   ],
@@ -548,10 +592,6 @@
     {
       "text": "壞咗",
       "lang": "yue-Hant"
-    },
-    {
-      "text": "经理",
-      "lang": "zh-Hans"
     },
     {
       "text": "固障",
@@ -1371,6 +1411,72 @@
     },
     {
       "text": "艹",
+      "lang": "zh-Hans"
+    }
+  ],
+  "yoyaku": [
+    {
+      "text": "ご予約",
+      "lang": "ja"
+    },
+    {
+      "text": "受付中",
+      "lang": "ja"
+    },
+    {
+      "text": "ご受予付約中",
+      "lang": "ja"
+    }
+  ],
+  "noren": [
+    {
+      "text": "小川菊",
+      "lang": "ja"
+    },
+    {
+      "text": "うなぎ",
+      "lang": "ja"
+    },
+    {
+      "text": "ぎなう",
+      "lang": "ja"
+    }
+  ],
+  "tenpura": [
+    {
+      "text": "天婦羅",
+      "lang": "ja"
+    },
+    {
+      "text": "羅婦天",
+      "lang": "ja"
+    }
+  ],
+  "kaoliang": [
+    {
+      "text": "特級高粱酒",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "酒粱高級特",
+      "lang": "zh-Hant"
+    }
+  ],
+  "henan-beijing": [
+    {
+      "text": "河北",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "南京",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "河南",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "北京",
       "lang": "zh-Hans"
     }
   ]

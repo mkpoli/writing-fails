@@ -911,6 +911,14 @@
   ],
   "unchi": [
     {
+      "text": "豬排屋",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "ランチ",
+      "lang": "ja"
+    },
+    {
       "text": "極上",
       "lang": "ja"
     },
@@ -924,20 +932,17 @@
     },
     {
       "text": "ラ",
-      "lang": "ja"
-    },
-    {
-      "text": "うンチ",
-      "lang": "ja"
-    },
-    {
-      "text": "豬排屋",
-      "lang": "zh-Hant"
+      "lang": "ja",
+      "occurrence": 1
     },
     {
       "text": "う",
       "lang": "ja",
       "occurrence": 0
+    },
+    {
+      "text": "うンチ",
+      "lang": "ja"
     }
   ],
   "imagry": [

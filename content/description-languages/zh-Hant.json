@@ -748,8 +748,13 @@
   ],
   "unchi": [
     {
-      "text": "ラ",
+      "text": "ランチ",
       "lang": "ja"
+    },
+    {
+      "text": "ラ",
+      "lang": "ja",
+      "occurrence": 1
     },
     {
       "text": "う",
@@ -757,15 +762,19 @@
       "occurrence": 0
     },
     {
-      "text": "極上うンチ",
+      "text": "うンチ",
       "lang": "ja"
     },
     {
-      "text": "絶品中華うンチ",
+      "text": "極上",
       "lang": "ja"
     },
     {
-      "text": "和風うンチ",
+      "text": "絶品中華",
+      "lang": "ja"
+    },
+    {
+      "text": "和風",
       "lang": "ja"
     }
   ],
