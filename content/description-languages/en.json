@@ -1951,5 +1951,44 @@
       "lang": "zh-Hans",
       "occurrence": 2
     }
+  ],
+  "no-escape": [
+    {
+      "text": "ВЫХОДА НЕТ",
+      "lang": "ru"
+    }
+  ],
+  "reincarnation-machine": [
+    {
+      "text": "再来機",
+      "lang": "ja"
+    },
+    {
+      "text": "再来",
+      "lang": "ja",
+      "occurrence": 1
+    }
+  ],
+  "multiply-the-voice": [
+    {
+      "text": "レジにお声を掛けて下さい",
+      "lang": "ja"
+    },
+    {
+      "text": "掛ける",
+      "lang": "ja"
+    }
+  ],
+  "relationship-of-a-bathtub": [
+    {
+      "text": "縁",
+      "lang": "ja"
+    }
+  ],
+  "forbidden-to-dog": [
+    {
+      "text": "严禁遛狗",
+      "lang": "zh-Hans"
+    }
   ]
 }

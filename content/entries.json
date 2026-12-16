@@ -3858,5 +3858,145 @@
     "reading": null,
     "keywords": "Chinese English sign 书吧 Books I guess book bar cafe translation",
     "number": 193
+  },
+  {
+    "id": "spanish-spanish",
+    "type": "packaging",
+    "language": "english",
+    "kind": "wording",
+    "title": "SPANISH SPANISH SPANISH",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/spanish-spanish.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "English Spanish packaging Ozark Trail steel griddle SPANISH placeholder wording",
+    "number": 194
+  },
+  {
+    "id": "no-escape",
+    "type": "sign",
+    "language": "russian",
+    "kind": "translation",
+    "title": "THERE IS NO ESCAPE",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/no-escape.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "Russian English sign ВЫХОДА НЕТ THERE IS NO ESCAPE no exit translation",
+    "number": 195
+  },
+  {
+    "id": "i-am-disorder",
+    "type": "note",
+    "language": "english",
+    "kind": "wording",
+    "title": "I AM DISORDER",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/i-am-disorder.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "English note cappuccino machine I AM DISORDER out of order wording",
+    "number": 196
+  },
+  {
+    "id": "reincarnation-machine",
+    "type": "sign",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Machine Accepts Reincarnation",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/reincarnation-machine.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61928"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61928"
+    },
+    "reading": null,
+    "keywords": "Japanese English sign Hiroshima hospital 再来機 Machine Accepts Reincarnation check-in translation",
+    "number": 197
+  },
+  {
+    "id": "multiply-the-voice",
+    "type": "notice",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Please multiply the voice by the cash register",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/multiply-the-voice.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=59811"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=59811"
+    },
+    "reading": null,
+    "keywords": "Japanese English notice お客様各位 レジにお声を掛けて下さい Please multiply the voice by the cash register translation",
+    "number": 198
+  },
+  {
+    "id": "relationship-of-a-bathtub",
+    "type": "notice",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "I gather for a relationship of a bathtub",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/relationship-of-a-bathtub.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=56495"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=56495"
+    },
+    "reading": null,
+    "keywords": "Japanese English Chinese Korean onsen sign relationship of a bathtub 浴槽 縁 translation",
+    "number": 199
+  },
+  {
+    "id": "forbidden-to-dog",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "It is forbidden to dog",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/forbidden-to-dog.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69245"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69245"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 严禁遛狗 It is forbidden to dog no dog walking translation",
+    "number": 200
   }
 ]

@@ -47,7 +47,8 @@
     "indonesian": "Indonesian",
     "hindi": "Hindi",
     "other": "Other",
-    "welsh": "Welsh"
+    "welsh": "Welsh",
+    "russian": "Russian"
   },
   "search": {
     "placeholder": "Search the collection",
@@ -109,7 +110,8 @@
     "indonesian": "Indonesian",
     "hindi": "Hindi",
     "other": "Other",
-    "welsh": "Welsh"
+    "welsh": "Welsh",
+    "russian": "Russian"
   },
   "credits": {
     "photo-by": "PHOTO BY {name}",
@@ -1290,6 +1292,48 @@
       "alt": "A blue indoor sign above a doorway reading 书吧 and Books I guess",
       "intended": "Book bar",
       "misread": "Books I guess"
+    },
+    "spanish-spanish": {
+      "description": "A camping griddle box went to print with the placeholder word “SPANISH” repeated verbatim wherever the Spanish instructions belonged.",
+      "alt": "Black and orange Ozark Trail steel griddle packaging repeating the word SPANISH where Spanish text should appear",
+      "intended": "Spanish instructions",
+      "misread": "SPANISH SPANISH SPANISH"
+    },
+    "no-escape": {
+      "description": "A red Russian sign reading ВЫХОДА НЕТ (“no exit”) translates the phrase dramatically into English as “THERE IS NO ESCAPE.”",
+      "alt": "A red outdoor sign reading ВЫХОДА НЕТ above THERE IS NO ESCAPE",
+      "intended": "NO EXIT",
+      "misread": "THERE IS NO ESCAPE"
+    },
+    "i-am-disorder": {
+      "description": "A handwritten note taped to a broken cappuccino dispenser declares “I AM DISORDER” instead of “Out of order.”",
+      "alt": "A white paper note taped to a cappuccino dispenser reading I AM DISORDER",
+      "intended": "Out of order",
+      "misread": "I AM DISORDER"
+    },
+    "reincarnation-machine": {
+      "description": "A hospital check-in kiosk in Hiroshima translates 再来機 (“returning-patient check-in machine”) via 再来 (“second coming / rebirth”) as “Machine Accepts Reincarnation.”",
+      "alt": "A dark hospital kiosk sign reading 再来機 above Machine Accepts Reincarnation",
+      "intended": "Returning-patient check-in",
+      "misread": "Machine Accepts Reincarnation"
+    },
+    "multiply-the-voice": {
+      "description": "A Japanese manga café sign translates レジにお声を掛けて下さい (“please speak to the cashier”) using the arithmetic sense of 掛ける (“multiply”), instructing guests to “multiply the voice by the cash register.”",
+      "alt": "A white restroom notice reading レジにお声を掛けて下さい and Please multiply the voice by the cash register",
+      "intended": "Please notify the cashier",
+      "misread": "Please multiply the voice by the cash register"
+    },
+    "relationship-of-a-bathtub": {
+      "description": "A hot-spring bath etiquette notice translates 縁 (“edge” of a bathtub) in its other sense (“fate / relationship”), producing “I gather for a relationship of a bathtub.”",
+      "alt": "A multilingual onsen notice reading I gather for a relationship of a bathtub above Chinese and Korean lines",
+      "intended": "Do not gather on the tub edge",
+      "misread": "I gather for a relationship of a bathtub"
+    },
+    "forbidden-to-dog": {
+      "description": "A brushed-metal sign translates 严禁遛狗 (“dog walking strictly prohibited”) into “It is forbidden to dog.”",
+      "alt": "A metal sign with a crossed-out dog-walker icon reading 严禁遛狗 and It is forbidden to dog",
+      "intended": "No dog walking",
+      "misread": "It is forbidden to dog"
     }
   },
   "sponsor": {

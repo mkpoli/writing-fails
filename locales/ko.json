@@ -47,7 +47,8 @@
     "indonesian": "인도네시아어",
     "hindi": "힌디어",
     "other": "기타",
-    "welsh": "웨일스어"
+    "welsh": "웨일스어",
+    "russian": "러시아어"
   },
   "search": {
     "placeholder": "컬렉션 검색",
@@ -109,7 +110,8 @@
     "indonesian": "인도네시아어",
     "hindi": "힌디어",
     "other": "기타",
-    "welsh": "웨일스어"
+    "welsh": "웨일스어",
+    "russian": "러시아어"
   },
   "credits": {
     "photo-by": "사진: {name}",
@@ -1290,6 +1292,48 @@
       "alt": "파란 실내 간판에 '书吧'와 'Books I guess'가 적힌 모습",
       "intended": "북바",
       "misread": "Books I guess"
+    },
+    "spanish-spanish": {
+      "description": "캠핑용 철판 포장 상자에 스페인어 번역을 넣지 않은 채 자리표시자 'SPANISH'가 그대로 반복 인쇄되었다.",
+      "alt": "스페인어 설명 자리에 SPANISH가 반복 인쇄된 오자크 트레일 철판 포장",
+      "intended": "스페인어 안내문",
+      "misread": "SPANISH SPANISH SPANISH"
+    },
+    "no-escape": {
+      "description": "러시아어 'ВЫХОДА НЕТ'(출구 없음)을 영어로 'THERE IS NO ESCAPE'(탈출구는 없다)라고 비장하게 번역했다.",
+      "alt": "빨간 야외 표지판에 'ВЫХОДА НЕТ' 아래 'THERE IS NO ESCAPE'라고 적힌 모습",
+      "intended": "NO EXIT",
+      "misread": "THERE IS NO ESCAPE"
+    },
+    "i-am-disorder": {
+      "description": "고장 난 카푸치노 기계에 붙은 손글씨 쪽지가 'Out of order'(고장) 대신 'I AM DISORDER'(나는 무질서다)라고 적어 놓았다.",
+      "alt": "카푸치노 기계에 붙은 흰 종이에 손글씨로 'I AM DISORDER'라고 적힌 모습",
+      "intended": "Out of order",
+      "misread": "I AM DISORDER"
+    },
+    "reincarnation-machine": {
+      "description": "히로시마 병원의 '再来機'(재진 접수기)가 '再来'를 환생으로 번역해 'Machine Accepts Reincarnation'(환생 접수기)이 되었다.",
+      "alt": "병원 검은 안내판에 '再来機'와 'Machine Accepts Reincarnation'이 적힌 모습",
+      "intended": "재진 접수기",
+      "misread": "Machine Accepts Reincarnation"
+    },
+    "multiply-the-voice": {
+      "description": "일본 만화카페 화장실 안내가 'レジにお声を掛けて下さい'(계산대에 말씀해 주세요)의 '掛ける'를 곱셈으로 오역해 '목소리에 계산대를 곱하세요'가 되었다.",
+      "alt": "흰 안내판에 'レジにお声を掛けて下さい'와 'Please multiply the voice by the cash register'가 적힌 모습",
+      "intended": "계산대에 말씀해 주세요",
+      "misread": "Please multiply the voice by the cash register"
+    },
+    "relationship-of-a-bathtub": {
+      "description": "온천 예절 안내문이 욕조의 '縁'(가장자리)을 '인연·관계'로 오역해 '욕조와의 관계를 위해 모인다(I gather for a relationship of a bathtub)'가 되었다.",
+      "alt": "다국어 온천 안내문에 'I gather for a relationship of a bathtub'과 중국어·한국어가 함께 적힌 모습",
+      "intended": "욕조 가장자리에 모이지 마세요",
+      "misread": "I gather for a relationship of a bathtub"
+    },
+    "forbidden-to-dog": {
+      "description": "금속 표지판이 '严禁遛狗'(반려견 산책 엄금)를 'It is forbidden to dog'(개짓 금지)으로 번역했다.",
+      "alt": "반려견 산책 금지 픽토그램 아래 '严禁遛狗'와 'It is forbidden to dog'이 적힌 금속판",
+      "intended": "반려견 산책 금지",
+      "misread": "It is forbidden to dog"
     }
   },
   "sponsor": {

@@ -47,7 +47,8 @@
     "indonesian": "印尼语",
     "hindi": "印地语",
     "other": "其他",
-    "welsh": "威尔士语"
+    "welsh": "威尔士语",
+    "russian": "俄语"
   },
   "search": {
     "placeholder": "搜索合集",
@@ -109,7 +110,8 @@
     "indonesian": "印尼语",
     "hindi": "印地语",
     "other": "其他",
-    "welsh": "威尔士语"
+    "welsh": "威尔士语",
+    "russian": "俄语"
   },
   "credits": {
     "photo-by": "图片：{name}",
@@ -1290,6 +1292,48 @@
       "alt": "蓝色门头牌写着「书吧」与Books I guess",
       "intended": "书吧",
       "misread": "Books I guess"
+    },
+    "spanish-spanish": {
+      "description": "露营铁板的外包装忘记替换西班牙语占位词，整段说明都原封不动印着「SPANISH SPANISH…」。",
+      "alt": "黑橙配色的铁板包装盒，西班牙语说明处重复印满SPANISH",
+      "intended": "西班牙语说明",
+      "misread": "SPANISH SPANISH SPANISH"
+    },
+    "no-escape": {
+      "description": "俄语路牌「ВЫХОДА НЕТ」（此处无出口）被译成了充满末日感的「THERE IS NO ESCAPE」（无处可逃）。",
+      "alt": "红色户外牌上写着俄语ВЫХОДА НЕТ与英语THERE IS NO ESCAPE",
+      "intended": "NO EXIT",
+      "misread": "THERE IS NO ESCAPE"
+    },
+    "i-am-disorder": {
+      "description": "故障的卡布奇诺咖啡机上贴着手写字条，把Out of order（故障）写成了「I AM DISORDER」（我就是混乱）。",
+      "alt": "卡布奇诺咖啡机上贴着白纸，手写着I AM DISORDER",
+      "intended": "Out of order",
+      "misread": "I AM DISORDER"
+    },
+    "reincarnation-machine": {
+      "description": "广岛医院的「再来機」（复诊挂号机）把「再来」译成了转世投胎，成了「Machine Accepts Reincarnation」（本机受理转世）。",
+      "alt": "医院黑色自助机顶牌写着「再来機」与Machine Accepts Reincarnation",
+      "intended": "复诊挂号机",
+      "misread": "Machine Accepts Reincarnation"
+    },
+    "multiply-the-voice": {
+      "description": "日本漫画咖啡厅的厕所提示把「レジにお声を掛けて下さい」（请告知收银台）里的「掛ける」按乘法机译成了「Please multiply the voice by the cash register」（请把声音乘以收银机）。",
+      "alt": "白色提示牌写着「レジにお声を掛けて下さい」与Please multiply the voice by the cash register",
+      "intended": "请告知收银台",
+      "misread": "Please multiply the voice by the cash register"
+    },
+    "relationship-of-a-bathtub": {
+      "description": "日本温泉礼仪牌把浴池的「縁」（边缘）译成了「缘分、关系」，成了「I gather for a relationship of a bathtub」（我为浴缸的缘分而聚集）。",
+      "alt": "多语温泉提示牌上写着I gather for a relationship of a bathtub，下方附有中韩文",
+      "intended": "请勿聚集在浴池边缘",
+      "misread": "I gather for a relationship of a bathtub"
+    },
+    "forbidden-to-dog": {
+      "description": "金属告示牌把「严禁遛狗」直译成了「It is forbidden to dog」。",
+      "alt": "拉丝金属牌上画着禁止遛狗图标，下方写着「严禁遛狗」与It is forbidden to dog",
+      "intended": "严禁遛狗",
+      "misread": "It is forbidden to dog"
     }
   },
   "sponsor": {
