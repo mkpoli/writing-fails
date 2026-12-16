@@ -1394,6 +1394,54 @@
       "alt": "Tấm biển màu vàng trên tường ghi 珍爱生命远离毒品 và LIVE LIFE TO DRUGS",
       "intended": "Trân quý sinh mạng, tránh xa ma túy",
       "misread": "LIVE LIFE TO DRUGS"
+    },
+    "afraid-of-wet": {
+      "description": "Thùng máy in 3D dịch sát chữ 怕湿 (“tránh ẩm”) dưới biểu tượng chiếc ô thành “Afraid of wet” (“sợ ướt”).",
+      "alt": "Thùng các-tông máy in 3D có biểu tượng chiếc ô cùng dòng Afraid of wet",
+      "intended": "Keep dry (Tránh ẩm)",
+      "misread": "Afraid of wet"
+    },
+    "mutant-coconut": {
+      "description": "Lọ dừa sáp ngâm siro mô tả đặc tính đột biến sinh học quá thẳng thừng thành “Gelatinous Mutant Coconut in Syrup”.",
+      "alt": "Lọ thủy tinh dán nhãn vàng ghi Gelatinous Mutant Coconut in Syrup",
+      "intended": "Coconut sport strings in syrup",
+      "misread": "Gelatinous Mutant Coconut in Syrup"
+    },
+    "for-satanizing": {
+      "description": "Thông báo đóng cửa phòng giặt đảo nhầm chữ cái trong “Sanitizing” thành “For Satanizing”.",
+      "alt": "Tờ thông báo ghi Laundry Room Closed Friday September 18th 1:00pm-3:00pm For Satanizing",
+      "intended": "For Sanitizing",
+      "misread": "For Satanizing"
+    },
+    "infinitely-damn": {
+      "description": "Hộp chuột không dây in khẩu hiệu dịch lỗi thành “Wireless era, infinitely damn”.",
+      "alt": "Hộp chuột không dây màu trắng ghi Wireless era, infinitely damn",
+      "intended": "Kỷ nguyên không dây, khả năng vô hạn",
+      "misread": "Wireless era, infinitely damn"
+    },
+    "all-french-fries": {
+      "description": "Thực đơn nhà hàng Trung Hoa quên thay chữ giữ chỗ “French fries”, khiến mọi món cơm và mì trên trang đều ghi “French fries”.",
+      "alt": "Thực đơn tiếng Hoa liệt kê hàng loạt món cơm và mì đều có dòng French fries bên dưới",
+      "intended": "Tên tiếng Anh từng món",
+      "misread": "French fries (mọi món)"
+    },
+    "elevator-so-broken": {
+      "description": "Biển báo thang máy hỏng bằng tiếng Phần Lan (valitettavasti hiss on rikki) dịch sang tiếng Anh kiểu cổ đầy kịch tính thành “due to happenstance beyonde our controll this elevator is so broken”.",
+      "alt": "Biển báo ghi valitettavasti hiss on rikki ở trên và due to happenstance beyonde our controll this elevator is so broken ở dưới",
+      "intended": "Thang máy đang hỏng",
+      "misread": "due to happenstance beyonde our controll this elevator is so broken"
+    },
+    "fragrant-hot-marxism": {
+      "description": "Biển hiệu nhà hàng 香辣主义 dịch hậu tố 主义 (“chủ nghĩa”) thành “FRAGRANT AND HOT MARXISM”.",
+      "alt": "Biển hiệu đỏ ghi 香辣主义 cùng dòng FRAGRANT AND HOT MARXISM",
+      "intended": "Chủ nghĩa thơm cay",
+      "misread": "FRAGRANT AND HOT MARXISM"
+    },
+    "green-loosen-stone": {
+      "description": "Biển nhà hàng 绿松石铁板烧 (“Teppanyaki Ngọc Lam”) dịch từng chữ 绿松石, biến 松 thành “loosen”, thành “Green Loosen Stone”.",
+      "alt": "Biển hiệu xanh lá ghi 绿松石, Green Loosen Stone, Teppan Yaki và 铁板烧",
+      "intended": "Turquoise Teppanyaki",
+      "misread": "Green Loosen Stone"
     }
   },
   "sponsor": {

@@ -2289,5 +2289,44 @@
       "text": "珍爱生命远离毒品",
       "lang": "zh-Hans"
     }
+  ],
+  "afraid-of-wet": [
+    {
+      "text": "怕湿",
+      "lang": "zh-Hans"
+    }
+  ],
+  "elevator-so-broken": [
+    {
+      "text": "valitettavasti hiss on rikki",
+      "lang": "fi"
+    }
+  ],
+  "fragrant-hot-marxism": [
+    {
+      "text": "香辣主义",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "主义",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "green-loosen-stone": [
+    {
+      "text": "绿松石铁板烧",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "绿松石",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "松",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
   ]
 }

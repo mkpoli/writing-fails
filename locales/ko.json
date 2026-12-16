@@ -1394,6 +1394,54 @@
       "alt": "벽면 금색 명판에 珍爱生命远离毒品과 LIVE LIFE TO DRUGS가 적힌 사진",
       "intended": "생명을 아끼고 마약을 멀리하자",
       "misread": "LIVE LIFE TO DRUGS"
+    },
+    "afraid-of-wet": {
+      "description": "3D 프린터 배송 상자가 우산 그림 아래의 怕湿(습기 주의)을 ‘Afraid of wet(젖는 것이 무서움)’으로 직역했다.",
+      "alt": "우산 아이콘 아래 Afraid of wet이 인쇄된 3D 프린터 종이 상자",
+      "intended": "Keep dry (습기 주의)",
+      "misread": "Afraid of wet"
+    },
+    "mutant-coconut": {
+      "description": "마카푸노 코코넛 병조림 라벨이 돌연변이 품종 특성을 그대로 적어 ‘Gelatinous Mutant Coconut in Syrup(젤라틴 돌연변이 코코넛)’이 되었다.",
+      "alt": "Gelatinous Mutant Coconut in Syrup이라고 적힌 노란 라벨 병",
+      "intended": "Coconut sport strings in syrup",
+      "misread": "Gelatinous Mutant Coconut in Syrup"
+    },
+    "for-satanizing": {
+      "description": "세탁실 휴무 안내문에서 ‘Sanitizing(소독)’의 철자가 뒤바뀌어 ‘For Satanizing(사탄화를 위해)’으로 인쇄되었다.",
+      "alt": "Laundry Room Closed ... For Satanizing이라고 적힌 안내문",
+      "intended": "For Sanitizing",
+      "misread": "For Satanizing"
+    },
+    "infinitely-damn": {
+      "description": "무선 마우스 포장 상자에 ‘Wireless era, infinitely damn’이라는 엉뚱한 번역 문구가 인쇄되었다.",
+      "alt": "Wireless era, infinitely damn이 적힌 흰색 무선 마우스 상자",
+      "intended": "무선 시대, 무한한 가능성",
+      "misread": "Wireless era, infinitely damn"
+    },
+    "all-french-fries": {
+      "description": "중식당 메뉴판에서 자리표시자 ‘French fries’를 바꾸지 않고 인쇄해 모든 덮밥과 면 요리의 영문명이 ‘French fries’로 통일되었다.",
+      "alt": "모든 중국 요리 이름 아래에 French fries가 반복 인쇄된 메뉴판",
+      "intended": "각 요리별 영문명",
+      "misread": "전부 French fries"
+    },
+    "elevator-so-broken": {
+      "description": "핀란드어 고장 안내문(valitettavasti hiss on rikki)이 과장된 옛 철자풍 영어로 ‘due to happenstance beyonde our controll this elevator is so broken’이라 번역되었다.",
+      "alt": "valitettavasti hiss on rikki 아래에 due to happenstance beyonde our controll this elevator is so broken이 적힌 안내문",
+      "intended": "엘리베이터가 고장났습니다",
+      "misread": "due to happenstance beyonde our controll this elevator is so broken"
+    },
+    "fragrant-hot-marxism": {
+      "description": "식당 간판 香辣主义(향라주의)에서 主义(-주의)를 마르크스주의로 옮겨 ‘FRAGRANT AND HOT MARXISM’이 되었다.",
+      "alt": "香辣主义 아래에 FRAGRANT AND HOT MARXISM이 적힌 식당 간판",
+      "intended": "향라주의",
+      "misread": "FRAGRANT AND HOT MARXISM"
+    },
+    "green-loosen-stone": {
+      "description": "철판구이집 绿松石铁板烧(터키석 철판구이) 간판이 绿松石을 글자별로 직역해 松을 loosen으로 옮겨 ‘Green Loosen Stone’이 되었다.",
+      "alt": "绿松石, Green Loosen Stone, Teppan Yaki, 铁板烧가 적힌 초록색 간판",
+      "intended": "Turquoise Teppanyaki",
+      "misread": "Green Loosen Stone"
     }
   },
   "sponsor": {
