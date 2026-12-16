@@ -46,7 +46,8 @@
     "arabic": "Arabic",
     "indonesian": "Indonesian",
     "hindi": "Hindi",
-    "other": "Other"
+    "other": "Other",
+    "welsh": "Welsh"
   },
   "search": {
     "placeholder": "Search the collection",
@@ -107,7 +108,8 @@
     "arabic": "Arabic",
     "indonesian": "Indonesian",
     "hindi": "Hindi",
-    "other": "Other"
+    "other": "Other",
+    "welsh": "Welsh"
   },
   "credits": {
     "photo-by": "PHOTO BY {name}",
@@ -1174,6 +1176,60 @@
       "alt": "Reverse of a 1949 Reserve Bank of India 5-rupee banknote showing the multilingual denomination panel",
       "intended": "पाँच रुपये",
       "misread": "Misspelled Hindi panel"
+    },
+    "swansea-welsh": {
+      "description": "Swansea council emailed its translator for the Welsh version of “No entry for heavy goods vehicles” and printed the automated out-of-office reply instead: “I am not in the office at the moment. Send any work to be translated.”",
+      "alt": "A bilingual road sign in Swansea with English No entry for heavy goods vehicles above Welsh text reading Nid wyf yn y swyddfa ar hyn o bryd. Anfonwch unrhyw waith i'w gyfieithu.",
+      "intended": "No entry for heavy goods vehicles",
+      "misread": "I am not in the office at the moment"
+    },
+    "save-world-from-kyoto": {
+      "description": "A Takashimaya Kyoto poster omits the comma from “Save the world, from Kyoto, Japan,” turning a hopeful slogan into a warning to save the world from Kyoto.",
+      "alt": "A Takashimaya Kyoto poster with koi fish and a masked figure reading Rising Again. Save The World from Kyoto JAPAN.",
+      "intended": "Save the world, from Kyoto",
+      "misread": "Save The World from Kyoto"
+    },
+    "brand-jungle-mismatch": {
+      "description": "Every label on a Japanese resale shop’s four-panel billboard is shifted off its icon: GOLD tops a handbag, JEWELRY tops a watch, WATCH sits under gold bars, and BAG sits under a diamond ring.",
+      "alt": "A pink and yellow billboard for a Japanese resale shop with four mismatched icon-label pairs: GOLD over bag, JEWELRY over watch, WATCH under gold bars, BAG under ring",
+      "intended": "Matched icons and labels",
+      "misread": "Every label shifted"
+    },
+    "optimistic-about-children": {
+      "description": "An elevator safety plate translates 看好儿童 (“keep an eye on children”) via the other sense of 看好 (“be optimistic about”) into “Optimistic about children.”",
+      "alt": "A brushed metal elevator safety plate showing an adult holding a child's hand above 看好儿童 and Optimistic about children",
+      "intended": "Watch your children",
+      "misread": "Optimistic about children"
+    },
+    "reward-may": {
+      "description": "A Shanghai park sign renders 文明赏梅 (“admire the plum blossoms politely”) word for word—with 赏 (“reward”) and 梅 (“plum,” homophonous with May)—as “Civilizaton Of The Reward May.”",
+      "alt": "A clear park sign reading 文明赏梅 Civilizaton Of The Reward May above 请勿入内 Please Do Not Enter",
+      "intended": "Admire the plum blossoms politely",
+      "misread": "Civilizaton Of The Reward May"
+    },
+    "thousand-layers-belly": {
+      "description": "A Dunhuang hotel buffet card translates 捞汁千层肚 (marinated beef omasum tripe) literally via 捞 (“fish out”) and 千层肚 (“thousand-layer belly”) as “Fishing for a thousand layers of belly.”",
+      "alt": "A buffet dish card reading 捞汁千层肚 and Fishing for a thousand layers of belly next to a platter of tripe",
+      "intended": "Marinated beef tripe",
+      "misread": "Fishing for a thousand layers of belly"
+    },
+    "take-as-much-as-you-can": {
+      "description": "An anti-food-waste sign at Shangyu Hotel translates 吃多少 拿多少 (“take only what you can eat”) into its exact opposite: “Take as much AS YOU CAN.”",
+      "alt": "A red hotel dining sign reading 文明餐桌 从你我做起 and Take as much AS YOU CAN above 吃多少 拿多少",
+      "intended": "Take only what you can eat",
+      "misread": "Take as much AS YOU CAN"
+    },
+    "fist-in-computer": {
+      "description": "A Korean computer shop’s storefront sign drops the r from First, greeting passersby with “Fist in computer.”",
+      "alt": "A blue storefront sign for KTN reading Fist in computer in white letters",
+      "intended": "First in computer",
+      "misread": "Fist in computer"
+    },
+    "come-in-is-forbiden": {
+      "description": "A fence sign translates 请勿入内 / 违者罚款 (“please do not enter; violators fined”) into “COME IN IS FORBIDEN / IN CASE OF PENALTY.”",
+      "alt": "A white sign tied to an iron fence reading 请勿入内 COME IN IS FORBIDEN and 违者罚款 IN CASE OF PENALTY",
+      "intended": "Do not enter; violators fined",
+      "misread": "COME IN IS FORBIDEN"
     }
   },
   "sponsor": {

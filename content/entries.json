@@ -3478,5 +3478,185 @@
     "reading": null,
     "keywords": "Hindi Indian 5 rupee banknote 1949 Reserve Bank of India spelling error typo",
     "number": 174
+  },
+  {
+    "id": "swansea-welsh",
+    "type": "sign",
+    "language": "welsh",
+    "kind": "translation",
+    "title": "Nid wyf yn y swyddfa ar hyn o bryd",
+    "titleLang": "cy",
+    "image": {
+      "src": "assets/swansea-welsh.jpg",
+      "href": "http://news.bbc.co.uk/2/hi/uk_news/wales/7702913.stm"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "BBC NEWS",
+      "href": "http://news.bbc.co.uk/2/hi/uk_news/wales/7702913.stm"
+    },
+    "reading": null,
+    "keywords": "Welsh English road sign Swansea Nid wyf yn y swyddfa out of office email autoreply translation",
+    "number": 175
+  },
+  {
+    "id": "save-world-from-kyoto",
+    "type": "poster",
+    "language": "japanese",
+    "kind": "wording",
+    "title": "Save The World from Kyoto JAPAN.",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/save-world-from-kyoto.jpg",
+      "href": "https://soranews24.com/2020/11/11/english-mistake-makes-kyoto-the-enemy-of-the-world/"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "SORANEWS24",
+      "href": "https://soranews24.com/2020/11/11/english-mistake-makes-kyoto-the-enemy-of-the-world/"
+    },
+    "reading": null,
+    "keywords": "Japanese English poster Takashimaya Rising Again Save The World from Kyoto JAPAN comma wording",
+    "number": 176
+  },
+  {
+    "id": "brand-jungle-mismatch",
+    "type": "billboard",
+    "language": "japanese",
+    "kind": "layout",
+    "title": "GOLD / JEWELRY / WATCH / BAG",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/brand-jungle-mismatch.jpg",
+      "href": "https://nlab.itmedia.co.jp/cont/articles/3374239/"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "ねとらぼ",
+      "href": "https://nlab.itmedia.co.jp/cont/articles/3374239/"
+    },
+    "reading": null,
+    "keywords": "Japanese English billboard 買取サロン ブランドジャングル GOLD JEWELRY WATCH BAG mismatched icons layout",
+    "number": 177
+  },
+  {
+    "id": "optimistic-about-children",
+    "type": "notice",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Optimistic about children",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/optimistic-about-children.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61194"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61194"
+    },
+    "reading": null,
+    "keywords": "Chinese English notice 看好儿童 Optimistic about children watch your children translation",
+    "number": 178
+  },
+  {
+    "id": "reward-may",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Civilizaton Of The Reward May",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/reward-may.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61194"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=61194"
+    },
+    "reading": null,
+    "keywords": "Chinese English park sign 文明赏梅 请勿入内 Civilizaton Of The Reward May plum blossoms translation",
+    "number": 179
+  },
+  {
+    "id": "thousand-layers-belly",
+    "type": "label",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Fishing for a thousand layers of belly",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/thousand-layers-belly.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=59622"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=59622"
+    },
+    "reading": null,
+    "keywords": "Chinese English buffet label 捞汁千层肚 Fishing for a thousand layers of belly tripe Dunhuang translation",
+    "number": 180
+  },
+  {
+    "id": "take-as-much-as-you-can",
+    "type": "board",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Take as much AS YOU CAN",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/take-as-much-as-you-can.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=49835"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=49835"
+    },
+    "reading": null,
+    "keywords": "Chinese English hotel sign 文明餐桌 吃多少 拿多少 Take as much AS YOU CAN Shangyu Hotel translation",
+    "number": 181
+  },
+  {
+    "id": "fist-in-computer",
+    "type": "sign",
+    "language": "korean",
+    "kind": "typo",
+    "title": "Fist in computer",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/fist-in-computer.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "reading": null,
+    "keywords": "Korean English sign KTN Fist in computer First typo",
+    "number": 182
+  },
+  {
+    "id": "come-in-is-forbiden",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "COME IN IS FORBIDEN",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/come-in-is-forbiden.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 请勿入内 违者罚款 COME IN IS FORBIDEN IN CASE OF PENALTY translation",
+    "number": 183
   }
 ]

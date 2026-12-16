@@ -1434,5 +1434,38 @@
       "text": "DILARANG MASUK",
       "lang": "id"
     }
+  ],
+  "optimistic-about-children": [
+    {
+      "text": "看好儿童",
+      "lang": "zh-Hans"
+    }
+  ],
+  "reward-may": [
+    {
+      "text": "文明赏梅",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "赏",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "thousand-layers-belly": [
+    {
+      "text": "捞汁千层肚",
+      "lang": "zh-Hans"
+    }
+  ],
+  "come-in-is-forbiden": [
+    {
+      "text": "请勿入内",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "违者罚款",
+      "lang": "zh-Hans"
+    }
   ]
 }

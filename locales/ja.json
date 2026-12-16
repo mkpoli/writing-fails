@@ -46,7 +46,8 @@
     "arabic": "アラビア語",
     "indonesian": "インドネシア語",
     "hindi": "ヒンディー語",
-    "other": "その他"
+    "other": "その他",
+    "welsh": "ウェールズ語"
   },
   "search": {
     "placeholder": "コレクションを検索",
@@ -107,7 +108,8 @@
     "arabic": "アラビア語",
     "indonesian": "インドネシア語",
     "hindi": "ヒンディー語",
-    "other": "その他"
+    "other": "その他",
+    "welsh": "ウェールズ語"
   },
   "credits": {
     "photo-by": "写真：{name}",
@@ -1174,6 +1176,60 @@
       "alt": "裏面に多言語の額面欄が並ぶ1949年インド5ルピー紙幣",
       "intended": "पाँच रुपये",
       "misread": "ヒンディー語欄の誤植"
+    },
+    "swansea-welsh": {
+      "description": "英スウォンジー市が大型車進入禁止標識のウェールズ語訳をメール依頼したところ、不在自動返信（「ただいま不在です。翻訳依頼をお送りください」）をそのまま標識に印刷してしまった。",
+      "alt": "英語の進入禁止表示の下にウェールズ語の不在自動返信が書かれたスウォンジーの道路標識",
+      "intended": "大型車進入禁止",
+      "misread": "ただいま不在です"
+    },
+    "save-world-from-kyoto": {
+      "description": "京都高島屋のポスターで「Save the world, from Kyoto」のコンマが抜け、「京都から世界を救え（京都の脅威から世界を守れ）」という意味になってしまった。",
+      "alt": "鯉とマスク姿の人物が描かれた高島屋ポスターに「Save The World from Kyoto JAPAN.」とある",
+      "intended": "京都発、世界を救おう",
+      "misread": "京都から世界を守れ"
+    },
+    "brand-jungle-mismatch": {
+      "description": "買取店の4分割看板で英語とイラストがすべて1つずつズレており、GOLDの下にバッグ、JEWELRYの下に時計、金塊の下にWATCH、指輪の下にBAGが並んでいる。",
+      "alt": "買取サロン3Fの看板。GOLD・JEWELRY・WATCH・BAGの文字とバッグ・時計・金塊・指輪の絵が全部ズレている",
+      "intended": "文字と絵の一致",
+      "misread": "4枠すべてズレ"
+    },
+    "optimistic-about-children": {
+      "description": "エレベーターの注意表示が「看好儿童（子どもから目を離さないで）」の「看好」を「楽観視する」の意味で訳し、「Optimistic about children（子どもに楽観的）」になっている。",
+      "alt": "親子が手をつなぐマークの下に「看好儿童」「Optimistic about children」とある金属プレート",
+      "intended": "お子様から目を離さないで",
+      "misread": "Optimistic about children"
+    },
+    "reward-may": {
+      "description": "上海の公園看板が「文明赏梅（マナーを守って梅を鑑賞）」を「赏＝報奨」「梅＝May」と訳し、「Civilizaton Of The Reward May」になっている。",
+      "alt": "透明な公園看板に「文明赏梅」「Civilizaton Of The Reward May」と書かれている",
+      "intended": "マナーを守って梅見",
+      "misread": "Civilizaton Of The Reward May"
+    },
+    "thousand-layers-belly": {
+      "description": "敦煌のホテルビュッフェ札が「捞汁千层肚（センマイの特製ダレ和え）」を「捞＝すくい上げる・釣る」「千层肚＝千層の腹」と直訳し、「Fishing for a thousand layers of belly」になっている。",
+      "alt": "料理の横に「捞汁千层肚」「Fishing for a thousand layers of belly」と書かれた料理札",
+      "intended": "センマイの特製ダレ和え",
+      "misread": "Fishing for a thousand layers of belly"
+    },
+    "take-as-much-as-you-can": {
+      "description": "ホテルの食品ロス防止ポスターが「吃多少 拿多少（食べられる分だけ取る）」を正反対の「Take as much AS YOU CAN（取れるだけ取れ）」と誤訳している。",
+      "alt": "赤いポスターに「吃多少 拿多少」と「Take as much AS YOU CAN」と書かれている",
+      "intended": "食べられる分だけ取る",
+      "misread": "Take as much AS YOU CAN"
+    },
+    "fist-in-computer": {
+      "description": "韓国のパソコン店の看板でFirstのrが抜け、「Fist in computer（パソコンに拳）」になっている。",
+      "alt": "青い店舗看板のKTNロゴの上に「Fist in computer」と書かれている",
+      "intended": "First in computer",
+      "misread": "Fist in computer"
+    },
+    "come-in-is-forbiden": {
+      "description": "柵に括り付けられた看板が「请勿入内／违者罚款」を「COME IN IS FORBIDEN / IN CASE OF PENALTY」と直訳している。",
+      "alt": "鉄柵に付いた白い看板に「请勿入内 COME IN IS FORBIDEN」「违者罚款 IN CASE OF PENALTY」とある",
+      "intended": "立入禁止・違反者は罰金",
+      "misread": "COME IN IS FORBIDEN"
     }
   },
   "sponsor": {
