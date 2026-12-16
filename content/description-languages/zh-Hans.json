@@ -1178,5 +1178,53 @@
       "text": "縁",
       "lang": "ja"
     }
+  ],
+  "security-will-shoot": [
+    {
+      "text": "発報",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "発砲",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "警備が発砲します。",
+      "lang": "ja"
+    }
+  ],
+  "mythical-beast-alert": [
+    {
+      "text": "厳重警戒措置",
+      "lang": "ja"
+    },
+    {
+      "text": "幻獣警戒措置",
+      "lang": "ja"
+    }
+  ],
+  "animal-colon": [
+    {
+      "text": "アニマルコロン",
+      "lang": "ja"
+    }
+  ],
+  "labatory": [
+    {
+      "text": "お手洗",
+      "lang": "ja"
+    }
+  ],
+  "please-do-not-anything": [
+    {
+      "text": "物を置かないでください",
+      "lang": "ja"
+    },
+    {
+      "text": "請不要奉任何東西",
+      "lang": "zh-Hant"
+    }
   ]
 }

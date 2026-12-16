@@ -1334,6 +1334,66 @@
       "alt": "拉絲金屬牌上畫著禁止遛狗圖示，下方寫著「严禁遛狗」與It is forbidden to dog",
       "intended": "嚴禁遛狗",
       "misread": "It is forbidden to dog"
+    },
+    "security-will-shoot": {
+      "description": "京都一處員工出入口的警示牌把「発報」（觸發警報）誤輸成同音詞「発砲」，變成了「警備が発砲します。」（保全將會開槍）。",
+      "alt": "黃色警示牌上印著黑色日文「警備が発砲します。」",
+      "intended": "警備が発報します（觸發警報）",
+      "misread": "警備が発砲します（保全開槍）"
+    },
+    "mythical-beast-alert": {
+      "description": "名古屋一家店鋪的營業時間變更告示把「厳重警戒措置」（嚴格警戒措施）誤轉成了同音的「幻獣警戒措置」（幻獸警戒措施）。",
+      "alt": "紅白配色的日文營業時間告示，正文中寫著「愛知県による幻獣警戒措置」",
+      "intended": "厳重警戒措置",
+      "misread": "幻獣警戒措置"
+    },
+    "black-hair-and-cattle": {
+      "description": "餐廳招牌把「日本A5黑毛和牛」逐字機翻，還將「和牛」拆成「和」（and）與「牛」（cattle），成了「Japanese A5 black hair and cattle」（日本A5黑髮與牛）。",
+      "alt": "餐廳黑底招牌展示牛肉照片，標題寫著「日本A5黑毛和牛」與Japanese A5 black hair and cattle",
+      "intended": "日本A5黑毛和牛",
+      "misread": "Japanese A5 black hair and cattle"
+    },
+    "animal-colon": {
+      "description": "日本車載芳香劑「アニマルコロン」（Animal Cologne）的包裝把Cologne拼成了Colon，印成了「Animal Colon」（動物結腸）。",
+      "alt": "掛在貨架上的車載芳香劑盒，印著「アニマルコロン」與Animal Colon",
+      "intended": "Animal Cologne",
+      "misread": "Animal Colon"
+    },
+    "labatory": {
+      "description": "戶外洗手間指示牌「お手洗」把Lavatory與Laboratory混為一談，拼成了「LABATORY」。",
+      "alt": "白色金屬牌中央有紅色左箭頭，上方寫「お手洗」，下方寫LABATORY",
+      "intended": "LAVATORY",
+      "misread": "LABATORY"
+    },
+    "no-entry-on-peacetime": {
+      "description": "應急玻璃門上的「非紧急情况请止步」被譯成了充滿戰時氣息的「No Entry On Peacetime」（和平時期禁止進入）。",
+      "alt": "玻璃雙開門上的黃色警示帶印著「非紧急情况请止步」與No Entry On Peacetime",
+      "intended": "非緊急情況請止步",
+      "misread": "No Entry On Peacetime"
+    },
+    "please-do-not-anything": {
+      "description": "「物を置かないでください」（請勿放置物品）的多語標牌不僅英文漏掉動詞成了「Please do not anything」，中文也把「放」錯打成了「奉」（請不要奉任何東西）。",
+      "alt": "白綠相間的禁止標誌牌，寫著「物を置かないでください」「請不要奉任何東西」與Please do not anything",
+      "intended": "請勿放置物品",
+      "misread": "Please do not anything"
+    },
+    "wait-outside-a-noodle": {
+      "description": "地面等候線把「请在一米线外等候」裡的「一米线」錯斷成「一＋米线」，譯成了「PLEASE WAIT OUTSIDE A NOODLE」（請在一根米線外等候）。",
+      "alt": "地面黃色貼紙印著「请在一米线外等候」與PLEASE WAIT OUTSIDE A NOODLE",
+      "intended": "請在一公尺線外等候",
+      "misread": "PLEASE WAIT OUTSIDE A NOODLE"
+    },
+    "sixi-roasted-husband": {
+      "description": "中餐館菜單把本菜名「四喜烤麩」寫作「四喜烤夫」，隨後把「烤夫」直譯成了「Sixi roasted husband」（四喜烤丈夫）。",
+      "alt": "帶菜品照片的菜單頁，下方寫著「四喜烤夫」與Sixi roasted husband",
+      "intended": "四喜烤麩",
+      "misread": "Sixi roasted husband"
+    },
+    "live-life-to-drugs": {
+      "description": "禁毒宣傳牌把「珍爱生命远离毒品」譯成了完全相反的「LIVE LIFE TO DRUGS」。",
+      "alt": "牆上的金色標牌寫著「珍爱生命远离毒品」與LIVE LIFE TO DRUGS",
+      "intended": "珍愛生命遠離毒品",
+      "misread": "LIVE LIFE TO DRUGS"
     }
   },
   "sponsor": {

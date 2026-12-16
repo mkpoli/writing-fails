@@ -2173,5 +2173,121 @@
       "text": "严禁遛狗",
       "lang": "zh-Hans"
     }
+  ],
+  "security-will-shoot": [
+    {
+      "text": "発報",
+      "lang": "ja"
+    },
+    {
+      "text": "発砲",
+      "lang": "ja"
+    }
+  ],
+  "mythical-beast-alert": [
+    {
+      "text": "厳重警戒措置",
+      "lang": "ja"
+    },
+    {
+      "text": "幻獣警戒措置",
+      "lang": "ja"
+    }
+  ],
+  "black-hair-and-cattle": [
+    {
+      "text": "日本A5黑毛和牛",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "和牛",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    },
+    {
+      "text": "和",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    },
+    {
+      "text": "牛",
+      "lang": "zh-Hant",
+      "occurrence": 2
+    }
+  ],
+  "animal-colon": [
+    {
+      "text": "アニマルコロン",
+      "lang": "ja"
+    }
+  ],
+  "labatory": [
+    {
+      "text": "お手洗",
+      "lang": "ja"
+    }
+  ],
+  "no-entry-on-peacetime": [
+    {
+      "text": "非紧急情况请止步",
+      "lang": "zh-Hans"
+    }
+  ],
+  "please-do-not-anything": [
+    {
+      "text": "物を置かないでください",
+      "lang": "ja"
+    },
+    {
+      "text": "放",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "奉",
+      "lang": "zh-Hant",
+      "occurrence": 0
+    },
+    {
+      "text": "請不要奉任何東西",
+      "lang": "zh-Hant"
+    }
+  ],
+  "wait-outside-a-noodle": [
+    {
+      "text": "一米线",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "请在一米线外等候",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "一",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    },
+    {
+      "text": "米线",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
+  ],
+  "sixi-roasted-husband": [
+    {
+      "text": "四喜烤麸",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "四喜烤夫",
+      "lang": "zh-Hans"
+    }
+  ],
+  "live-life-to-drugs": [
+    {
+      "text": "珍爱生命远离毒品",
+      "lang": "zh-Hans"
+    }
   ]
 }
