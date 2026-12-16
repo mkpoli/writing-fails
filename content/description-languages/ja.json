@@ -1362,5 +1362,51 @@
       "text": "幹",
       "lang": "zh-Hant"
     }
+  ],
+  "tangut-four": [
+    {
+      "text": "十四",
+      "lang": "zh-Hant"
+    },
+    {
+      "text": "四",
+      "lang": "zh-Hant",
+      "occurrence": 1
+    }
+  ],
+  "foot-and-ass": [
+    {
+      "text": "淵元美容",
+      "lang": "zh-Hant"
+    }
+  ],
+  "feed-fishes-private": [
+    {
+      "text": "严禁用自带食物喂鱼",
+      "lang": "zh-Hans"
+    }
+  ],
+  "grilled-german": [
+    {
+      "text": "ไส้กรอกลูกวัวย่าง+ซาวเคร้า",
+      "lang": "th"
+    }
+  ],
+  "tbilisi-devid-end": [
+    {
+      "text": "თბილისის VI ჩიხი",
+      "lang": "ka"
+    }
+  ],
+  "clothes-sandwich": [
+    {
+      "text": "小心衣物夹入",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "夹",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ]
 }

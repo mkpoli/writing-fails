@@ -37,7 +37,9 @@
     "spanish": "Spanish",
     "french": "French",
     "german": "German",
-    "italian": "Italian"
+    "italian": "Italian",
+    "thai": "Thai",
+    "georgian": "Georgian"
   },
   "search": {
     "placeholder": "Search the collection",
@@ -89,7 +91,9 @@
     "spanish": "Spanish",
     "french": "French",
     "german": "German",
-    "italian": "Italian"
+    "italian": "Italian",
+    "thai": "Thai",
+    "georgian": "Georgian"
   },
   "credits": {
     "photo-by": "PHOTO BY {name}",
@@ -940,6 +944,66 @@
       "alt": "A vertical poem display board with a red circle around 幹 in 長幹行之一, beside the lines 君家何處住 and 停船暫借問",
       "intended": "長干行之一",
       "misread": "長幹行之一"
+    },
+    "tangut-four": {
+      "description": "In this 12th-century Tangut movable-type edition of the Auspicious Tantra of All-Reaching Union, the Chinese numeral 四 (“four”) in page number 十四 (“14”) along the center fold was set upside down.",
+      "alt": "A page of 12th-century Tangut movable-type printing with the Chinese numeral 四 set upside down in the center-fold page number 十四",
+      "intended": "Upright 四",
+      "misread": "Inverted 四"
+    },
+    "hadano-mei": {
+      "description": "In a 1992 letterpress volume of the History of Hadano City, the movable-type character 明 in 明治四十年 (Meiji 40, 1907) was set rotated 90 degrees counterclockwise.",
+      "alt": "Close-up of vertical Japanese letterpress text where the character 明 in 明治四十年 is rotated 90 degrees counterclockwise",
+      "intended": "Upright 明",
+      "misread": "Sideways 明"
+    },
+    "foot-and-ass": {
+      "description": "Missing letters on the English line of a Beijing beauty salon sign (淵元美容) turned FOOT & MASSAGE into FOOT & ASS Y M.",
+      "alt": "A black Beijing salon sign reading 淵元美容 above missing-letter English text FOOT & ASS Y M",
+      "intended": "FOOT & MASSAGE",
+      "misread": "FOOT & ASS Y M"
+    },
+    "accept-guide-dogs": {
+      "description": "A park gate sign in Rhymney forbids dogs with “Accept Guide Dogs.” instead of “Except Guide Dogs.”—a homophone swap that still lands on the intended rule.",
+      "alt": "A white sign on a black iron gate reading STRICTLY NO DOGS ALLOWED above Accept Guide Dogs.",
+      "intended": "Except Guide Dogs.",
+      "misread": "Accept Guide Dogs."
+    },
+    "take-car": {
+      "description": "A notice tied to a pillar at Norwich Cathedral drops the e from care, urging visitors to “Please take car when Crossing the Cloister Garth.”",
+      "alt": "A laminated notice on a stone pillar at Norwich Cathedral reading Please take car when Crossing the Cloister Garth",
+      "intended": "Please take care",
+      "misread": "Please take car"
+    },
+    "feed-fishes-private": {
+      "description": "A pond sign at Wanhuaxi Park translates 严禁用自带食物喂鱼 (“do not feed the fish with food brought from outside”) as “PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE.”",
+      "alt": "A weathered sign mounted over a koi pond reading 严禁用自带食物喂鱼 and PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE",
+      "intended": "Do not feed the fish with your own food",
+      "misread": "WITH YOUR PRIVATE"
+    },
+    "grilled-german": {
+      "description": "A Thai buffet label for ไส้กรอกลูกวัวย่าง+ซาวเคร้า (“grilled veal sausage + sauerkraut”) drops the word sausage in English, serving “Grilled German with sauerkraut.”",
+      "alt": "A buffet label reading ไส้กรอกลูกวัวย่าง+ซาวเคร้า above Grilled German with sauerkraut",
+      "intended": "Grilled German sausage with sauerkraut",
+      "misread": "Grilled German with sauerkraut"
+    },
+    "tbilisi-devid-end": {
+      "description": "A bilingual Georgian-English house plaque for თბილისის VI ჩიხი (Tbilisi 6th Dead End) in Okrokana spells Dead End as “Devid-end.”",
+      "alt": "A blue street plaque on a wooden fence reading თბილისის VI ჩიხი above Tbilisi Devid-end 6",
+      "intended": "Tbilisi Dead End",
+      "misread": "Tbilisi Devid-end"
+    },
+    "dont-unko": {
+      "description": "A hand-painted Japanese gate sign mixes English grammar with the Japanese word うんこ (unko, “poop”), warning dog walkers: “Don't Unko.”",
+      "alt": "A hand-painted wooden sign on a metal gate with a dog and poop drawing reading Don't Unko.",
+      "intended": "No dog poop",
+      "misread": "Don't Unko."
+    },
+    "clothes-sandwich": {
+      "description": "An escalator safety plate in Hangzhou translates 小心衣物夹入 (“watch out for clothing getting caught”) literally via 夹 (“pinch/sandwich”) into “Be careful chothes sandwich.”",
+      "alt": "A worn escalator warning plate in Hangzhou with 小心衣物夹入 translated as Be careful chothes sandwich",
+      "intended": "Watch out for caught clothing",
+      "misread": "Be careful chothes sandwich"
     }
   },
   "sponsor": {

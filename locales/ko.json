@@ -37,7 +37,9 @@
     "spanish": "스페인어",
     "french": "프랑스어",
     "german": "독일어",
-    "italian": "이탈리아어"
+    "italian": "이탈리아어",
+    "thai": "태국어",
+    "georgian": "조지아어"
   },
   "search": {
     "placeholder": "컬렉션 검색",
@@ -89,7 +91,9 @@
     "spanish": "스페인어",
     "french": "프랑스어",
     "german": "독일어",
-    "italian": "이탈리아어"
+    "italian": "이탈리아어",
+    "thai": "태국어",
+    "georgian": "조지아어"
   },
   "credits": {
     "photo-by": "사진: {name}",
@@ -940,6 +944,66 @@
       "alt": "세로쓰기 시 게시판에서 '長幹行之一'의 '幹'에 빨간 동그라미가 쳐져 있고, 왼쪽에 '君家何處住，'와 '停船暫借問，'이 적힌 모습",
       "intended": "長干行之一",
       "misread": "長幹行之一"
+    },
+    "tangut-four": {
+      "description": "12세기 서하문 활자본 《길상변지구화본속》에서 판심의 쪽수 '十四'(14쪽) 가운데 한자 '四'가 거꾸로 조판되어 있다.",
+      "alt": "12세기 서하문 활자본 지면 중앙 판심의 '十四'에서 '四'가 거꾸로 찍힌 모습",
+      "intended": "바로 선 '四'",
+      "misread": "거꾸로 된 '四'"
+    },
+    "hadano-mei": {
+      "description": "1992년 활판 인쇄된 《하다노시사 통사 3 근대》에서 '明治四十年'(메이지 40년)의 '明' 활자가 반시계 방향으로 90도 돌아가 찍혀 있다.",
+      "alt": "세로쓰기 일본어 활판 인쇄 본문에서 '明治四十年'의 '明'이 옆으로 90도 돌아간 모습",
+      "intended": "바로 선 '明'",
+      "misread": "옆으로 누운 '明'"
+    },
+    "foot-and-ass": {
+      "description": "베이징 미용실 '淵元美容' 간판의 영문 글자가 떨어져 나가면서 FOOT & MASSAGE가 'FOOT & ASS Y M'(발과 엉덩이)이 되어 버렸다.",
+      "alt": "'淵元美容' 아래 글자가 빠져 'FOOT & ASS Y M'으로 읽히는 검은 간판",
+      "intended": "FOOT & MASSAGE",
+      "misread": "FOOT & ASS Y M"
+    },
+    "accept-guide-dogs": {
+      "description": "영국 림니 공원 출입구 표지판이 반려견 출입 금지에 'Except Guide Dogs.(안내견 제외)' 대신 동음이의어 'Accept Guide Dogs.(안내견을 받아들이라)'라고 적어 놓았다.",
+      "alt": "검은 철제 문에 붙은 흰 표지판에 'STRICTLY NO DOGS ALLOWED' 아래 'Accept Guide Dogs.'라고 적힌 모습",
+      "intended": "Except Guide Dogs.",
+      "misread": "Accept Guide Dogs."
+    },
+    "take-car": {
+      "description": "노리치 대성당 기둥의 안내문에서 care의 e가 빠져 '회랑 안뜰을 건널 때 차를 가져가세요(Please take car)'가 되었다.",
+      "alt": "노리치 대성당 돌기둥에 묶인 안내문에 'Please take car when Crossing the Cloister Garth'라고 적힌 모습",
+      "intended": "Please take care",
+      "misread": "Please take car"
+    },
+    "feed-fishes-private": {
+      "description": "청두 완화시 공원 연못 표지판이 '严禁用自带食物喂鱼'(가져온 먹이 금지)를 영어로 옮기다 '당신의 은밀한 부위(private)로 물고기에게 먹이를 주지 마세요'로 번역해 버렸다.",
+      "alt": "연못 위에 설치된 표지판에 '严禁用自带食物喂鱼'와 'PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE'가 적힌 모습",
+      "intended": "가져온 먹이를 주지 마세요",
+      "misread": "WITH YOUR PRIVATE"
+    },
+    "grilled-german": {
+      "description": "태국 뷔페 음식 이름표가 태국어 'ไส้กรอกลูกวัวย่าง+ซาวเคร้า'(구운 송아지 소시지+사워크라우트)를 영어로 옮기며 sausage를 빼먹어 '사워크라우트를 곁들인 독일인 구이'가 되었다.",
+      "alt": "태국어 'ไส้กรอกลูกวัวย่าง+ซาวเคร้า' 아래 'Grilled German with sauerkraut'가 적힌 뷔페 이름표",
+      "intended": "Grilled German sausage with sauerkraut",
+      "misread": "Grilled German with sauerkraut"
+    },
+    "tbilisi-devid-end": {
+      "description": "조지아 오크로카나의 주소 명판이 조지아어 'თბილისის VI ჩიხი'(트빌리시 제6 막다른 길)의 영어 표기 Dead End를 'Devid-end'로 잘못 적었다.",
+      "alt": "나무 울타리에 붙은 파란 주소 명판에 'თბილისის VI ჩიხი' 아래 'Tbilisi Devid-end 6'이라고 적힌 모습",
+      "intended": "Tbilisi Dead End",
+      "misread": "Tbilisi Devid-end"
+    },
+    "dont-unko": {
+      "description": "개와 똥 그림을 곁들인 일본 대문 손글씨 팻말이 영어 문장에 일본어 'うんこ(응가)'를 그대로 넣어 'Don't Unko.'라고 적었다.",
+      "alt": "철문에 걸린 손글씨 나무 팻말에 개와 똥 그림과 함께 'Don't Unko.'가 적힌 모습",
+      "intended": "반려견 배변 금지",
+      "misread": "Don't Unko."
+    },
+    "clothes-sandwich": {
+      "description": "항저우 쇼핑몰 에스컬레이터 주의판이 '小心衣物夹入'(옷 끼임 주의)의 '夹'(끼다)을 샌드위치로 직역해 'Be careful chothes sandwich'가 되었다.",
+      "alt": "항저우 에스컬레이터 주의판에서 '小心衣物夹入' 아래 'Be careful chothes sandwich'가 적힌 모습",
+      "intended": "옷 끼임 주의",
+      "misread": "Be careful chothes sandwich"
     }
   },
   "sponsor": {
