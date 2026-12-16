@@ -37,7 +37,9 @@
     "spanish": "西班牙語",
     "french": "法語",
     "german": "德語",
-    "italian": "義大利語"
+    "italian": "義大利語",
+    "thai": "泰語",
+    "georgian": "喬治亞語"
   },
   "search": {
     "placeholder": "搜尋合集",
@@ -89,7 +91,9 @@
     "spanish": "西班牙語",
     "french": "法語",
     "german": "德語",
-    "italian": "義大利語"
+    "italian": "義大利語",
+    "thai": "泰語",
+    "georgian": "喬治亞語"
   },
   "credits": {
     "photo-by": "圖片：{name}",
@@ -940,6 +944,66 @@
       "alt": "豎排詩詞展示牌，紅圈標出「長幹行之一」裡的「幹」字，左側為「君家何處住，」「停船暫借問，」",
       "intended": "長干行之一",
       "misread": "長幹行之一"
+    },
+    "tangut-four": {
+      "description": "12世紀西夏文活字印本《吉祥遍至口和本續》中，版心頁碼「十四」裡的漢字「四」被上下倒置排版。",
+      "alt": "12世紀西夏文活字印本局部，中縫版心頁碼「十四」裡的「四」字上下顛倒",
+      "intended": "正立「四」",
+      "misread": "倒置「四」"
+    },
+    "hadano-mei": {
+      "description": "1992年鉛字活版印刷的《秦野市史 通史3 近代》中，「明治四十年」的「明」字活字逆時針橫轉了90度。",
+      "alt": "豎排日文鉛字書頁特寫，「明治四十年」裡的「明」字逆時針旋轉了90度",
+      "intended": "正立「明」",
+      "misread": "橫轉「明」"
+    },
+    "foot-and-ass": {
+      "description": "北京「淵元美容」招牌的英文字母脫落，把原本的FOOT & MASSAGE（足部按摩）缺成了「FOOT & ASS Y M」（腳和屁股）。",
+      "alt": "黑色招牌上寫著「淵元美容」，下方缺字的英文成了「FOOT & ASS Y M」",
+      "intended": "FOOT & MASSAGE",
+      "misread": "FOOT & ASS Y M"
+    },
+    "accept-guide-dogs": {
+      "description": "英國里姆尼公園門口的告示牌禁止帶狗，卻把「Except Guide Dogs.（導盲犬除外）」寫成了同音詞「Accept Guide Dogs.（接受導盲犬）」。",
+      "alt": "黑色鐵門上的白底告示牌，寫著STRICTLY NO DOGS ALLOWED和Accept Guide Dogs.",
+      "intended": "Except Guide Dogs.",
+      "misread": "Accept Guide Dogs."
+    },
+    "take-car": {
+      "description": "諾里奇大教堂柱子上的告示把care漏掉了字母e，成了提醒遊客穿過歷史草坪時「請帶車（Please take car）」。",
+      "alt": "綁在諾里奇大教堂石柱上的告示牌，寫著Please take car when Crossing the Cloister Garth",
+      "intended": "Please take care",
+      "misread": "Please take car"
+    },
+    "feed-fishes-private": {
+      "description": "成都浣花溪公園的池邊告示牌把「严禁用自带食物喂鱼」譯成了「PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE」（請勿用你的私處餵魚）。",
+      "alt": "架在魚池水面上的告示牌，寫著「严禁用自带食物喂鱼」和「PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE」",
+      "intended": "請勿用自帶食物餵魚",
+      "misread": "WITH YOUR PRIVATE"
+    },
+    "grilled-german": {
+      "description": "泰國自助餐菜牌上的泰文「ไส้กรอกลูกวัวย่าง+ซาวเคร้า」（烤小牛肉香腸配酸菜）英譯時漏掉了sausage，成了「烤德國人配酸菜（Grilled German with sauerkraut）」。",
+      "alt": "自助餐菜牌，泰文「ไส้กรอกลูกวัวย่าง+ซาวเคร้า」下方寫著Grilled German with sauerkraut",
+      "intended": "Grilled German sausage with sauerkraut",
+      "misread": "Grilled German with sauerkraut"
+    },
+    "tbilisi-devid-end": {
+      "description": "喬治亞奧克羅卡納的雙語門牌把喬治亞語「თბილისის VI ჩიხი」（提比里斯第六死胡同）的英文Dead End拼成了「Devid-end」。",
+      "alt": "木柵欄上的藍色門牌，喬治亞語「თბილისის VI ჩიხი」下方寫著Tbilisi Devid-end 6",
+      "intended": "Tbilisi Dead End",
+      "misread": "Tbilisi Devid-end"
+    },
+    "dont-unko": {
+      "description": "日本民宅門前的手繪木牌把英語否定句和日語「うんこ（大便）」拼在一起，配著小狗和便便圖案寫著「Don't Unko.」。",
+      "alt": "掛在鐵門上的手繪木牌，畫著小狗和大便，寫著Don't Unko.",
+      "intended": "禁止遛狗便溺",
+      "misread": "Don't Unko."
+    },
+    "clothes-sandwich": {
+      "description": "杭州商場電扶梯的警示牌把「小心衣物夹入」裡的「夹」直譯成三明治，還拼錯了clothes，寫成了「Be careful chothes sandwich」。",
+      "alt": "杭州商場電扶梯警示牌，「小心衣物夹入」下方譯為Be careful chothes sandwich",
+      "intended": "小心衣物夾入",
+      "misread": "Be careful chothes sandwich"
     }
   },
   "sponsor": {

@@ -1030,5 +1030,40 @@
       "text": "幹",
       "lang": "zh-Hant"
     }
+  ],
+  "hadano-mei": [
+    {
+      "text": "明治四十年",
+      "lang": "ja"
+    },
+    {
+      "text": "明",
+      "lang": "ja",
+      "occurrence": 1
+    }
+  ],
+  "foot-and-ass": [
+    {
+      "text": "淵元美容",
+      "lang": "zh-Hant"
+    }
+  ],
+  "grilled-german": [
+    {
+      "text": "ไส้กรอกลูกวัวย่าง+ซาวเคร้า",
+      "lang": "th"
+    }
+  ],
+  "tbilisi-devid-end": [
+    {
+      "text": "თბილისის VI ჩიხი",
+      "lang": "ka"
+    }
+  ],
+  "dont-unko": [
+    {
+      "text": "うんこ",
+      "lang": "ja"
+    }
   ]
 }

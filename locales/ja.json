@@ -37,7 +37,9 @@
     "spanish": "スペイン語",
     "french": "フランス語",
     "german": "ドイツ語",
-    "italian": "イタリア語"
+    "italian": "イタリア語",
+    "thai": "タイ語",
+    "georgian": "ジョージア語"
   },
   "search": {
     "placeholder": "コレクションを検索",
@@ -89,7 +91,9 @@
     "spanish": "スペイン語",
     "french": "フランス語",
     "german": "ドイツ語",
-    "italian": "イタリア語"
+    "italian": "イタリア語",
+    "thai": "タイ語",
+    "georgian": "ジョージア語"
   },
   "credits": {
     "photo-by": "写真：{name}",
@@ -940,6 +944,66 @@
       "alt": "縦書きの詩の掲示板。「長幹行之一」の「幹」が赤丸で囲まれ、左に「君家何處住，」「停船暫借問，」と続く",
       "intended": "長干行之一",
       "misread": "長幹行之一"
+    },
+    "tangut-four": {
+      "description": "12世紀の西夏文活字本『吉祥遍至口和本続』で、版心の丁数「十四」の漢字「四」が上下逆さまに組まれている。",
+      "alt": "12世紀の西夏文活字本の紙面。中央の版心に記された丁数「十四」の「四」が逆さまになっている",
+      "intended": "正立の「四」",
+      "misread": "逆さの「四」"
+    },
+    "hadano-mei": {
+      "description": "1992年刊の活版印刷本『秦野市史 通史3 近代』で、「明治四十年」の「明」の活字が反時計回りに90度回転して組まれている。",
+      "alt": "縦書き活版印刷の書籍の拡大写真。「明治四十年」の「明」が横向きに回転している",
+      "intended": "正立の「明」",
+      "misread": "横向きの「明」"
+    },
+    "foot-and-ass": {
+      "description": "北京の美容サロン「淵元美容」の看板で英字の一部が脱落し、FOOT & MASSAGEが「FOOT & ASS Y M」（足とお尻）になってしまった。",
+      "alt": "「淵元美容」の下に文字が欠けて「FOOT & ASS Y M」と読める黒い看板",
+      "intended": "FOOT & MASSAGE",
+      "misread": "FOOT & ASS Y M"
+    },
+    "accept-guide-dogs": {
+      "description": "イギリス・リムニーの公園入口の看板で、犬の立ち入り禁止に添えた「Except Guide Dogs（盲導犬を除く）」が同音異義語の「Accept Guide Dogs（盲導犬を受け入れよ）」になっている。",
+      "alt": "黒い鉄柵に付いた白い看板。「STRICTLY NO DOGS ALLOWED」の下に「Accept Guide Dogs.」と書かれている",
+      "intended": "Except Guide Dogs.",
+      "misread": "Accept Guide Dogs."
+    },
+    "take-car": {
+      "description": "ノリッジ大聖堂の柱に貼られた注意書きで、careのeが抜けて「中庭を横切るときは車をお持ちください（Please take car）」になっている。",
+      "alt": "ノリッジ大聖堂の石柱に貼られた案内板。「Please take car when Crossing the Cloister Garth」と書かれている",
+      "intended": "Please take care",
+      "misread": "Please take car"
+    },
+    "feed-fishes-private": {
+      "description": "成都・浣花渓公園の池の看板が「严禁用自带食物喂鱼（持参した餌やり禁止）」を英訳し、「あなたの局部（private）で魚に餌をやらないでください」になってしまった。",
+      "alt": "池の水面上に設置された看板。「严禁用自带食物喂鱼」の下に「PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE」と書かれている",
+      "intended": "持参した餌をあげないで",
+      "misread": "WITH YOUR PRIVATE"
+    },
+    "grilled-german": {
+      "description": "タイのビュッフェ料理札で、タイ語の「ไส้กรอกลูกวัวย่าง+ซาวเคร้า（焼き子牛ソーセージ＋ザワークラウト）」を英訳した際、sausageが抜けて「ドイツ人の丸焼きザワークラウト添え」になっている。",
+      "alt": "タイ語「ไส้กรอกลูกวัวย่าง+ซาวเคร้า」の下に「Grilled German with sauerkraut」と書かれた料理札",
+      "intended": "Grilled German sausage with sauerkraut",
+      "misread": "Grilled German with sauerkraut"
+    },
+    "tbilisi-devid-end": {
+      "description": "ジョージア・オクロカナの住所表示板で、ジョージア語の「თბილისის VI ჩიხი（トビリシ第6袋小路）」の英語表記Dead Endが「Devid-end」と誤記されている。",
+      "alt": "木柵に取り付けられた青い住所板。「თბილისის VI ჩიხი」の下に「Tbilisi Devid-end 6」と書かれている",
+      "intended": "Tbilisi Dead End",
+      "misread": "Tbilisi Devid-end"
+    },
+    "dont-unko": {
+      "description": "犬とフンの絵を添えた手書きの門扉の看板で、英語の文法に日本語の「うんこ」をそのままはめ込んだ「Don't Unko.」になっている。",
+      "alt": "犬とフンの絵が描かれた手書きの木製看板に「Don't Unko.」と書かれている",
+      "intended": "犬のフン禁止",
+      "misread": "Don't Unko."
+    },
+    "clothes-sandwich": {
+      "description": "杭州の商業施設のエスカレーター注意表示で、「小心衣物夹入（衣類の巻き込み注意）」の「夹（挟む）」をサンドイッチと訳し、「Be careful chothes sandwich」になっている。",
+      "alt": "杭州のエスカレーター注意板。「小心衣物夹入」の下に「Be careful chothes sandwich」と書かれている",
+      "intended": "衣類の巻き込みに注意",
+      "misread": "Be careful chothes sandwich"
     }
   },
   "sponsor": {

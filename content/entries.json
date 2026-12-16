@@ -2758,5 +2758,205 @@
     "reading": null,
     "keywords": "Chinese board 長干行之一 長幹行之一 长干行之一 长干行 崔顥 崔颢 Cui Hao 干 幹 conversion",
     "number": 138
+  },
+  {
+    "id": "tangut-four",
+    "type": "text",
+    "language": "chinese",
+    "kind": "flipped",
+    "title": "十四",
+    "titleLang": "zh-Hant",
+    "image": {
+      "src": "assets/tangut-four.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Detail_of_Tangut_text_with_inverted_character.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "BABELSTONE VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Detail_of_Tangut_text_with_inverted_character.jpg"
+    },
+    "reading": null,
+    "keywords": "Tangut 西夏文 Chinese movable type 活字 十四 四 upside down inverted flipped Auspicious Tantra 吉祥遍至口和本續",
+    "number": 139
+  },
+  {
+    "id": "hadano-mei",
+    "type": "text",
+    "language": "japanese",
+    "kind": "flipped",
+    "title": "明治四十年",
+    "titleLang": "ja",
+    "image": {
+      "src": "assets/hadano-mei.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:%E8%AA%A4%E6%A4%8D%E3%80%8C%E6%98%8E%E3%80%8D-%E7%A7%A6%E9%87%8E%E5%B8%82%E5%8F%B2%E9%80%9A%E5%8F%B23%E8%BF%91%E4%BB%A3p484.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "テレストレラッソ VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:%E8%AA%A4%E6%A4%8D%E3%80%8C%E6%98%8E%E3%80%8D-%E7%A7%A6%E9%87%8E%E5%B8%82%E5%8F%B2%E9%80%9A%E5%8F%B23%E8%BF%91%E4%BB%A3p484.jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese letterpress 活版印刷 明治四十年 明 rotated sideways 誤植 秦野市史 flipped",
+    "number": 140
+  },
+  {
+    "id": "foot-and-ass",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "damage",
+    "title": "FOOT & ASS Y M",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/foot-and-ass.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Foot_%26_ass_(3185888100).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "ISTOLETHETV VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Foot_%26_ass_(3185888100).jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 淵元美容 渊元美容 FOOT MASSAGE FOOT & ASS Y M missing letters damage Beijing",
+    "number": 141
+  },
+  {
+    "id": "accept-guide-dogs",
+    "type": "sign",
+    "language": "english",
+    "kind": "wording",
+    "title": "Accept Guide Dogs.",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/accept-guide-dogs.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Accept_guide_dogs,_Rhymney_-_geograph.org.uk_-_3940336.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "JAGGERY VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Accept_guide_dogs,_Rhymney_-_geograph.org.uk_-_3940336.jpg"
+    },
+    "reading": null,
+    "keywords": "English sign Strictly No Dogs Allowed Accept Except Guide Dogs Rhymney homophone wording",
+    "number": 142
+  },
+  {
+    "id": "take-car",
+    "type": "notice",
+    "language": "english",
+    "kind": "typo",
+    "title": "Please take car",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/take-car.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:An_unfortunate_typo_-_geograph.org.uk_-_4170093.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "STEPHEN CRAVEN VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:An_unfortunate_typo_-_geograph.org.uk_-_4170093.jpg"
+    },
+    "reading": null,
+    "keywords": "English notice Norwich Cathedral Cloister Garth Please take car take care typo",
+    "number": 143
+  },
+  {
+    "id": "feed-fishes-private",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "WITH YOUR PRIVATE",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/feed-fishes-private.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_-_Please_do_not_feed_the_fishes_with_your_private_-_Wanhuaxi_Park_(1616294474).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "ALPHA VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_-_Please_do_not_feed_the_fishes_with_your_private_-_Wanhuaxi_Park_(1616294474).jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 严禁用自带食物喂鱼 Please do not feed the fishes with your private Wanhuaxi Park Chinglish translation",
+    "number": 144
+  },
+  {
+    "id": "grilled-german",
+    "type": "label",
+    "language": "thai",
+    "kind": "translation",
+    "title": "Grilled German with sauerkraut",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/grilled-german.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish_grilled_german.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SGROEY VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish_grilled_german.jpg"
+    },
+    "reading": null,
+    "keywords": "Thai English label ไส้กรอกลูกวัวย่าง ซาวเคร้า Grilled German sausage sauerkraut translation",
+    "number": 145
+  },
+  {
+    "id": "tbilisi-devid-end",
+    "type": "sign",
+    "language": "georgian",
+    "kind": "typo",
+    "title": "Tbilisi Devid-end",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/tbilisi-devid-end.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:2025-11-26_Mistranslated_house_number_sign_in_Okrokana.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "YURI SAMOYLOV VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:2025-11-26_Mistranslated_house_number_sign_in_Okrokana.jpg"
+    },
+    "reading": null,
+    "keywords": "Georgian English sign თბილისის VI ჩიხი Tbilisi Devid-end dead end Okrokana typo",
+    "number": 146
+  },
+  {
+    "id": "dont-unko",
+    "type": "sign",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Don't Unko.",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/dont-unko.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Don%27t_Unko_of_dogs.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "JUN1 VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Don%27t_Unko_of_dogs.jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese English sign Don't Unko うんこ dog poop gate Engrish translation",
+    "number": 147
+  },
+  {
+    "id": "clothes-sandwich",
+    "type": "notice",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Be careful chothes sandwich",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/clothes-sandwich.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Be_careful_clothes_sandwich.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "KEVLOL VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Be_careful_clothes_sandwich.jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English escalator notice 小心衣物夹入 Be careful chothes sandwich Hangzhou Chinglish translation",
+    "number": 148
   }
 ]

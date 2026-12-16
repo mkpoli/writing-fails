@@ -37,7 +37,9 @@
     "spanish": "Tiếng Tây Ban Nha",
     "french": "Tiếng Pháp",
     "german": "Tiếng Đức",
-    "italian": "Tiếng Ý"
+    "italian": "Tiếng Ý",
+    "thai": "Tiếng Thái",
+    "georgian": "Tiếng Gruzia"
   },
   "search": {
     "placeholder": "Tìm trong bộ sưu tập",
@@ -89,7 +91,9 @@
     "spanish": "Tiếng Tây Ban Nha",
     "french": "Tiếng Pháp",
     "german": "Tiếng Đức",
-    "italian": "Tiếng Ý"
+    "italian": "Tiếng Ý",
+    "thai": "TIẾNG THÁI",
+    "georgian": "TIẾNG GRUZIA"
   },
   "credits": {
     "photo-by": "ẢNH: {name}",
@@ -940,6 +944,66 @@
       "alt": "Bảng thơ viết dọc khoanh tròn đỏ chữ 幹 trong 長幹行之一, bên cạnh là hai câu 君家何處住 và 停船暫借問",
       "intended": "長干行之一",
       "misread": "長幹行之一"
+    },
+    "tangut-four": {
+      "description": "Trong bản in chữ rời Tây Hạ thế kỷ 12 của bộ Cát tường biến chí khẩu hòa bản tục, chữ Hán 四 (“bốn”) ở số trang 十四 (“14”) dọc nếp gấp giữa bị xếp ngược đầu.",
+      "alt": "Trang sách in chữ rời Tây Hạ thế kỷ 12 có chữ 四 bị xếp lộn ngược trong số trang 十四 ở giữa trang",
+      "intended": "Chữ 四 xuôi",
+      "misread": "Chữ 四 ngược"
+    },
+    "hadano-mei": {
+      "description": "Trong cuốn lịch sử thành phố Hadano in typo năm 1992, con chữ rời 明 trong 明治四十年 (Minh Trị năm 40) bị đặt xoay 90 độ ngược chiều kim đồng hồ.",
+      "alt": "Ảnh cận cảnh trang sách in dọc tiếng Nhật có chữ 明 trong 明治四十年 bị xoay ngang 90 độ",
+      "intended": "Chữ 明 đứng thẳng",
+      "misread": "Chữ 明 nằm ngang"
+    },
+    "foot-and-ass": {
+      "description": "Biển hiệu tiệm làm đẹp 淵元美容 ở Bắc Kinh bị rụng bớt chữ cái tiếng Anh, biến FOOT & MASSAGE thành FOOT & ASS Y M.",
+      "alt": "Biển hiệu đen ở Bắc Kinh ghi 淵元美容 phía trên dòng chữ bị rụng mất ký tự FOOT & ASS Y M",
+      "intended": "FOOT & MASSAGE",
+      "misread": "FOOT & ASS Y M"
+    },
+    "accept-guide-dogs": {
+      "description": "Biển cổng công viên ở Rhymney cấm chó kèm dòng “Accept Guide Dogs.” (“chấp nhận chó dẫn đường”) thay vì “Except Guide Dogs.” (“ngoại trừ chó dẫn đường”).",
+      "alt": "Biển trắng trên cổng sắt đen ghi STRICTLY NO DOGS ALLOWED phía trên Accept Guide Dogs.",
+      "intended": "Except Guide Dogs.",
+      "misread": "Accept Guide Dogs."
+    },
+    "take-car": {
+      "description": "Thông báo dán trên cột đá ở Nhà thờ chính tòa Norwich rơi mất chữ e trong care, thành “Please take car” (“xin hãy mang ô tô”) khi băng qua sân tu viện cổ.",
+      "alt": "Tờ thông báo buộc trên cột đá ở Nhà thờ chính tòa Norwich ghi Please take car when Crossing the Cloister Garth",
+      "intended": "Please take care",
+      "misread": "Please take car"
+    },
+    "feed-fishes-private": {
+      "description": "Biển bên hồ công viên Hoán Hoa Khê dịch câu 严禁用自带食物喂鱼 (“cấm cho cá ăn thức ăn mang theo”) thành “PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE” (“đừng cho cá ăn bằng chỗ kín của bạn”).",
+      "alt": "Tấm biển trên mặt hồ cá chép ghi 严禁用自带食物喂鱼 và PLEASE DO NOT FEED THE FISHES WITH YOUR PRIVATE",
+      "intended": "Cấm cho cá ăn thức ăn tự mang theo",
+      "misread": "WITH YOUR PRIVATE"
+    },
+    "grilled-german": {
+      "description": "Thẻ món buffet tiếng Thái ghi ไส้กรอกลูกวัวย่าง+ซาวเคร้า (“xúc xích bê nướng + dưa cải Đức”) dịch sang tiếng Anh bị sót chữ sausage, thành “Grilled German with sauerkraut” (“người Đức nướng ăn kèm dưa cải”).",
+      "alt": "Thẻ món ăn buffet ghi ไส้กรอกลูกวัวย่าง+ซาวเคร้า phía trên dòng Grilled German with sauerkraut",
+      "intended": "Grilled German sausage with sauerkraut",
+      "misread": "Grilled German with sauerkraut"
+    },
+    "tbilisi-devid-end": {
+      "description": "Biển số nhà song ngữ Gruzia–Anh cho ngõ თბილისის VI ჩიხი (ngõ cụt Tbilisi số 6) ở Okrokana viết sai Dead End thành “Devid-end”.",
+      "alt": "Biển tên đường màu xanh trên hàng rào gỗ ghi თბილისის VI ჩიხი phía trên Tbilisi Devid-end 6",
+      "intended": "Tbilisi Dead End",
+      "misread": "Tbilisi Devid-end"
+    },
+    "dont-unko": {
+      "description": "Biển gỗ vẽ tay ở Nhật ghép cấu trúc tiếng Anh với từ tiếng Nhật うんこ (unko, “ị”) kèm hình chó và phân, thành “Don't Unko.”",
+      "alt": "Biển gỗ viết tay treo trên cổng sắt có hình con chó, đống phân và dòng chữ Don't Unko.",
+      "intended": "Cấm chó phóng uế",
+      "misread": "Don't Unko."
+    },
+    "clothes-sandwich": {
+      "description": "Bảng cảnh báo thang cuốn ở Hàng Châu dịch chữ 夹 (“kẹp”) trong 小心衣物夹入 (“cẩn thận kẹt quần áo”) thành sandwich, ra câu “Be careful chothes sandwich”.",
+      "alt": "Bảng cảnh báo thang cuốn ở Hàng Châu dịch 小心衣物夹入 thành Be careful chothes sandwich",
+      "intended": "Cẩn thận kẹt quần áo",
+      "misread": "Be careful chothes sandwich"
     }
   },
   "sponsor": {
