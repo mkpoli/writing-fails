@@ -1150,5 +1150,33 @@
       "text": "沒有進入",
       "lang": "zh-Hant"
     }
+  ],
+  "no-escape": [
+    {
+      "text": "ВЫХОДА НЕТ",
+      "lang": "ru"
+    }
+  ],
+  "reincarnation-machine": [
+    {
+      "text": "再来機",
+      "lang": "ja"
+    }
+  ],
+  "multiply-the-voice": [
+    {
+      "text": "レジにお声を掛けて下さい",
+      "lang": "ja"
+    },
+    {
+      "text": "掛ける",
+      "lang": "ja"
+    }
+  ],
+  "relationship-of-a-bathtub": [
+    {
+      "text": "縁",
+      "lang": "ja"
+    }
   ]
 }

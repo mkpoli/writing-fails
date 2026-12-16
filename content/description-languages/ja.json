@@ -1661,5 +1661,17 @@
       "text": "书吧",
       "lang": "zh-Hans"
     }
+  ],
+  "no-escape": [
+    {
+      "text": "ВЫХОДА НЕТ",
+      "lang": "ru"
+    }
+  ],
+  "forbidden-to-dog": [
+    {
+      "text": "严禁遛狗",
+      "lang": "zh-Hans"
+    }
   ]
 }

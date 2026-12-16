@@ -47,7 +47,8 @@
     "indonesian": "インドネシア語",
     "hindi": "ヒンディー語",
     "other": "その他",
-    "welsh": "ウェールズ語"
+    "welsh": "ウェールズ語",
+    "russian": "ロシア語"
   },
   "search": {
     "placeholder": "コレクションを検索",
@@ -109,7 +110,8 @@
     "indonesian": "インドネシア語",
     "hindi": "ヒンディー語",
     "other": "その他",
-    "welsh": "ウェールズ語"
+    "welsh": "ウェールズ語",
+    "russian": "ロシア語"
   },
   "credits": {
     "photo-by": "写真：{name}",
@@ -1290,6 +1292,48 @@
       "alt": "青い看板に「书吧」「Books I guess」と書かれている",
       "intended": "ブックバー",
       "misread": "Books I guess"
+    },
+    "spanish-spanish": {
+      "description": "キャンプ用鉄板のパッケージでスペイン語訳の差し替えを忘れ、本文全体が「SPANISH SPANISH…」と印刷されたまま出荷されている。",
+      "alt": "スペイン語説明欄にSPANISHの文字が延々と繰り返されたオザークトレイルの鉄板パッケージ",
+      "intended": "スペイン語の説明文",
+      "misread": "SPANISH SPANISH SPANISH"
+    },
+    "no-escape": {
+      "description": "ロシア語の「ВЫХОДА НЕТ（出口なし）」を英語で「THERE IS NO ESCAPE（逃げ場はない）」と物々しく訳している。",
+      "alt": "赤い屋外看板にロシア語「ВЫХОДА НЕТ」と英語「THERE IS NO ESCAPE」と書かれている",
+      "intended": "NO EXIT",
+      "misread": "THERE IS NO ESCAPE"
+    },
+    "i-am-disorder": {
+      "description": "故障したカプチーノディスペンサーに貼られた手書きメモが「Out of order（故障中）」を「I AM DISORDER（我は混沌なり）」と書いている。",
+      "alt": "カプチーノマシンに貼られた白い紙に手書きで「I AM DISORDER」とある",
+      "intended": "Out of order",
+      "misread": "I AM DISORDER"
+    },
+    "reincarnation-machine": {
+      "description": "広島の病院の「再来機（再診受付機）」が、「再来」を輪廻転生と訳して「Machine Accepts Reincarnation（転生受付機）」になっている。",
+      "alt": "病院の黒い案内板に「再来機」「Machine Accepts Reincarnation」と書かれている",
+      "intended": "再診受付機",
+      "misread": "Machine Accepts Reincarnation"
+    },
+    "multiply-the-voice": {
+      "description": "漫画喫茶のトイレ案内が「レジにお声を掛けて下さい」の「掛ける」を掛け算と誤訳し、「声をレジに掛けてください（multiply the voice by the cash register）」になっている。",
+      "alt": "白い案内板に「レジにお声を掛けて下さい」と「Please multiply the voice by the cash register」とある",
+      "intended": "レジにお声がけください",
+      "misread": "Please multiply the voice by the cash register"
+    },
+    "relationship-of-a-bathtub": {
+      "description": "温泉のマナー掲示が浴槽の「縁（ふち）」を「縁（えにし・関係）」と誤訳し、「浴槽との関係のために集まる（I gather for a relationship of a bathtub）」になっている。",
+      "alt": "多言語の温泉マナー掲示に「I gather for a relationship of a bathtub」と中国語・韓国語が並ぶ",
+      "intended": "浴槽の縁に集まらないで",
+      "misread": "I gather for a relationship of a bathtub"
+    },
+    "forbidden-to-dog": {
+      "description": "金属プレートが「严禁遛狗（犬の散歩厳禁）」を「It is forbidden to dog（犬することは禁止）」と訳している。",
+      "alt": "犬の散歩禁止マークの下に「严禁遛狗」「It is forbidden to dog」とある金属板",
+      "intended": "犬の散歩禁止",
+      "misread": "It is forbidden to dog"
     }
   },
   "sponsor": {

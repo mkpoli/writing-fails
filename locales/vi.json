@@ -47,7 +47,8 @@
     "indonesian": "Tiếng Indonesia",
     "hindi": "Tiếng Hindi",
     "other": "Khác",
-    "welsh": "Tiếng Wales"
+    "welsh": "Tiếng Wales",
+    "russian": "Tiếng Nga"
   },
   "search": {
     "placeholder": "Tìm trong bộ sưu tập",
@@ -109,7 +110,8 @@
     "indonesian": "TIẾNG INDONESIA",
     "hindi": "TIẾNG HINDI",
     "other": "KHÁC",
-    "welsh": "TIẾNG WALES"
+    "welsh": "TIẾNG WALES",
+    "russian": "TIẾNG NGA"
   },
   "credits": {
     "photo-by": "ẢNH: {name}",
@@ -1290,6 +1292,48 @@
       "alt": "Biển xanh phía trên cửa ra vào ghi 书吧 và Books I guess",
       "intended": "Quán sách",
       "misread": "Books I guess"
+    },
+    "spanish-spanish": {
+      "description": "Vỏ hộp vỉ nướng dã ngoại bị in nguyên dòng chữ giữ chỗ “SPANISH” lặp đi lặp lại khắp phần hướng dẫn tiếng Tây Ban Nha.",
+      "alt": "Bao bì vỉ nướng Ozark Trail in lặp lại chữ SPANISH ở chỗ lẽ ra là hướng dẫn tiếng Tây Ban Nha",
+      "intended": "Hướng dẫn tiếng Tây Ban Nha",
+      "misread": "SPANISH SPANISH SPANISH"
+    },
+    "no-escape": {
+      "description": "Biển tiếng Nga ghi ВЫХОДА НЕТ (“không có lối ra”) dịch sang tiếng Anh đầy kịch tính thành “THERE IS NO ESCAPE” (“không lối thoát”).",
+      "alt": "Biển đỏ ngoài trời ghi ВЫХОДА НЕТ phía trên THERE IS NO ESCAPE",
+      "intended": "NO EXIT",
+      "misread": "THERE IS NO ESCAPE"
+    },
+    "i-am-disorder": {
+      "description": "Tờ giấy viết tay dán trên máy pha cappuccino hỏng ghi “I AM DISORDER” (“tôi là sự hỗn loạn”) thay vì “Out of order”.",
+      "alt": "Tờ giấy trắng dán trên máy pha cà phê viết tay dòng chữ I AM DISORDER",
+      "intended": "Out of order",
+      "misread": "I AM DISORDER"
+    },
+    "reincarnation-machine": {
+      "description": "Máy đăng ký tái khám 再来機 tại bệnh viện ở Hiroshima dịch chữ 再来 thành “đầu thai”, biến thành “Machine Accepts Reincarnation”.",
+      "alt": "Biển đen trên máy bệnh viện ghi 再来機 và Machine Accepts Reincarnation",
+      "intended": "Máy đăng ký tái khám",
+      "misread": "Machine Accepts Reincarnation"
+    },
+    "multiply-the-voice": {
+      "description": "Thông báo nhà vệ sinh quán truyện tranh ở Nhật dịch 掛ける trong レジにお声を掛けて下さい (“báo với quầy thu ngân”) theo nghĩa toán học (“nhân”), thành “Please multiply the voice by the cash register”.",
+      "alt": "Biển thông báo trắng ghi レジにお声を掛けて下さい và Please multiply the voice by the cash register",
+      "intended": "Xin báo với quầy thu ngân",
+      "misread": "Please multiply the voice by the cash register"
+    },
+    "relationship-of-a-bathtub": {
+      "description": "Bảng nội quy suối nước nóng dịch 縁 (“mép bồn tắm”) thành “mối quan hệ”, tạo ra câu “I gather for a relationship of a bathtub”.",
+      "alt": "Bảng nội quy đa ngôn ngữ ghi I gather for a relationship of a bathtub phía trên tiếng Trung và tiếng Hàn",
+      "intended": "Không tụ tập trên mép bồn tắm",
+      "misread": "I gather for a relationship of a bathtub"
+    },
+    "forbidden-to-dog": {
+      "description": "Biển kim loại dịch 严禁遛狗 (“nghiêm cấm dắt chó đi dạo”) thành “It is forbidden to dog”.",
+      "alt": "Biển kim loại có biểu tượng cấm dắt chó ghi 严禁遛狗 và It is forbidden to dog",
+      "intended": "Cấm dắt chó đi dạo",
+      "misread": "It is forbidden to dog"
     }
   },
   "sponsor": {
