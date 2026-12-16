@@ -1230,6 +1230,66 @@
       "alt": "A white sign tied to an iron fence reading 请勿入内 COME IN IS FORBIDEN and 违者罚款 IN CASE OF PENALTY",
       "intended": "Do not enter; violators fined",
       "misread": "COME IN IS FORBIDEN"
+    },
+    "sanzi-what": {
+      "description": "A buffet card for 撒子 (a typo for 馓子, crispy fried dough twists) hits the Southwestern Mandarin slang 撒子 (“what?”), labeling the whole tray “what.”",
+      "alt": "A buffet label in front of fried dough twists reading 撒子 above what",
+      "intended": "Fried dough twists",
+      "misread": "what"
+    },
+    "a-bit-dangerous": {
+      "description": "A red high-voltage warning sign turns 有电危险 (“danger: electricity”) into “A bit dangerous,” mistaking 有电 (“electrified”) for the near-homophone 有点 (“a bit”).",
+      "alt": "A red electrical hazard sign with a lightning icon reading 有电危险 and A bit dangerous",
+      "intended": "Danger: High voltage",
+      "misread": "A bit dangerous"
+    },
+    "opening-of-60": {
+      "description": "A seafood warning for 未开口的花甲请勿食 (“do not eat unopened clams”) reads 花甲 in its literary sense (“age 60”), producing “THE OPENING OF 60 DO NOT EAT.”",
+      "alt": "A black restaurant wall plaque reading 未开口的花甲请勿食 and THE OPENING OF 60 DO NOT EAT",
+      "intended": "Do not eat unopened clams",
+      "misread": "THE OPENING OF 60 DO NOT EAT"
+    },
+    "destroy-yantai": {
+      "description": "A cigarette extinguishing stand splits 灭烟台 (“extinguish-cigarette stand”) as 灭 (“destroy”) + 烟台 (the coastal city of Yantai), declaring “Destroy Yantai.”",
+      "alt": "A wood-grain ashtray stand labeled 灭烟台 above Destroy Yantai",
+      "intended": "Cigarette extinguisher",
+      "misread": "Destroy Yantai"
+    },
+    "bibi-who-is-high": {
+      "description": "A playful height-measuring board translates 比比谁高 (“see who is taller”) with pinyin for 比比 and “high” for 高, reading “Bibi who is high.”",
+      "alt": "A wooden height chart plaque reading 比比谁高 and Bibi who is high",
+      "intended": "See who is taller",
+      "misread": "Bibi who is high"
+    },
+    "tissue-into-lou": {
+      "description": "A restroom plaque at Hefei Wanda Plaza leaves 篓 (“basket”) in pinyin as “Lou,” translating 纸巾请入篓 into “Tissue please into Lou.”",
+      "alt": "A black restroom sign reading 纸巾请入篓 and Tissue please into Lou",
+      "intended": "Put tissues in the bin",
+      "misread": "Tissue please into Lou"
+    },
+    "between-the-pee": {
+      "description": "A restroom door plaque translates 间 (“room”) in 小便间 (“urinals”) as “between,” resulting in “Between the pee.”",
+      "alt": "A brown door sign reading 小便间 and Between the pee",
+      "intended": "Urinals",
+      "misread": "Between the pee"
+    },
+    "dont-juyige": {
+      "description": "A wooden pavilion sign named 别居一阁 (a pun on 别具一格, “unique in style”) parses 别 (“distinct”) as the imperative “Don't,” reading “Don't JuYiGe.”",
+      "alt": "A carved wooden pavilion plaque reading 别居一阁 and Don't JuYiGe",
+      "intended": "Bieju Pavilion",
+      "misread": "Don't JuYiGe"
+    },
+    "xiaoxin-jiao-slip": {
+      "description": "A trail warning sign leaves the first three characters of 小心脚滑 (“watch your step, slippery”) in pinyin and translates only 滑, reading “xiao xin jiao Slip.”",
+      "alt": "A red park trail sign reading 小心脚滑 and xiao xin jiao Slip",
+      "intended": "Caution: slippery",
+      "misread": "xiao xin jiao Slip"
+    },
+    "books-i-guess": {
+      "description": "A reading lounge sign translates 书吧 (“book bar”) by treating the loanword 吧 (“bar”) as the hedging particle 吧 (“I guess”), reading “Books I guess.”",
+      "alt": "A blue indoor sign above a doorway reading 书吧 and Books I guess",
+      "intended": "Book bar",
+      "misread": "Books I guess"
     }
   },
   "sponsor": {

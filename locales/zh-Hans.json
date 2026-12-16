@@ -1230,6 +1230,66 @@
       "alt": "绑在铁栅栏上的白牌，写着请勿入内 COME IN IS FORBIDEN与违者罚款 IN CASE OF PENALTY",
       "intended": "请勿入内 违者罚款",
       "misread": "COME IN IS FORBIDEN"
+    },
+    "sanzi-what": {
+      "description": "自助餐牌把「馓子」错写成「撒子」，机翻按西南官话「啥子」译成了「what」。",
+      "alt": "炸馓子前的餐牌写着「撒子」与what",
+      "intended": "炸馓子",
+      "misread": "what"
+    },
+    "a-bit-dangerous": {
+      "description": "高压警示牌把「有电危险」当成了近音的「有点危险」，译成了「A bit dangerous」（有一点危险）。",
+      "alt": "红色触电警示牌，写着「有电危险」与A bit dangerous",
+      "intended": "高压危险",
+      "misread": "A bit dangerous"
+    },
+    "opening-of-60": {
+      "description": "海鲜店提示牌把「未开口的花甲请勿食」里的「花甲」（蛤蜊）当成了「六十岁」，译成「THE OPENING OF 60 DO NOT EAT」。",
+      "alt": "黑色墙面提示牌，写着「未开口的花甲请勿食」与THE OPENING OF 60 DO NOT EAT",
+      "intended": "未开口的花甲请勿食用",
+      "misread": "THE OPENING OF 60 DO NOT EAT"
+    },
+    "destroy-yantai": {
+      "description": "灭烟台把「灭烟」「台」错断成「灭」加「烟台」（山东地名），译成了「Destroy Yantai」（毁灭烟台）。",
+      "alt": "木纹灭烟台上印着「灭烟台」与Destroy Yantai",
+      "intended": "灭烟台",
+      "misread": "Destroy Yantai"
+    },
+    "bibi-who-is-high": {
+      "description": "景区量身高木牌把「比比谁高」半音译半直译成了「Bibi who is high」。",
+      "alt": "木质指示牌写着「比比谁高」与Bibi who is high",
+      "intended": "比比谁高",
+      "misread": "Bibi who is high"
+    },
+    "tissue-into-lou": {
+      "description": "合肥万达广场卫生间提示牌把「纸巾请入篓」里的「篓」直接拼成Lou，写成了「Tissue please into Lou」。",
+      "alt": "黑色卫生间提示牌，写着「纸巾请入篓」与Tissue please into Lou",
+      "intended": "纸巾请入篓",
+      "misread": "Tissue please into Lou"
+    },
+    "between-the-pee": {
+      "description": "卫生间门牌把「小便间」里的「间」（房间）译成了「between」，成了「Between the pee」。",
+      "alt": "棕色门牌写着「小便间」与Between the pee",
+      "intended": "小便间",
+      "misread": "Between the pee"
+    },
+    "dont-juyige": {
+      "description": "凉亭木匾「别居一阁」（谐音「别具一格」）把「别」译成了「Don't」，其余照抄拼音成了「Don't JuYiGe」。",
+      "alt": "木匾上刻着「别居一阁」与Don't JuYiGe",
+      "intended": "别居一阁",
+      "misread": "Don't JuYiGe"
+    },
+    "xiaoxin-jiao-slip": {
+      "description": "步道警示牌把「小心脚滑」前三个字留作拼音，只翻译了「滑」，写成了「xiao xin jiao Slip」。",
+      "alt": "红色步道警示牌，写着「小心脚滑」与xiao xin jiao Slip",
+      "intended": "小心脚滑",
+      "misread": "xiao xin jiao Slip"
+    },
+    "books-i-guess": {
+      "description": "书吧门牌把「书吧」里的音译词「吧」（bar）当成语气词「吧」，译成了「Books I guess」（大概是书吧）。",
+      "alt": "蓝色门头牌写着「书吧」与Books I guess",
+      "intended": "书吧",
+      "misread": "Books I guess"
     }
   },
   "sponsor": {

@@ -1230,6 +1230,66 @@
       "alt": "鉄柵に付いた白い看板に「请勿入内 COME IN IS FORBIDEN」「违者罚款 IN CASE OF PENALTY」とある",
       "intended": "立入禁止・違反者は罰金",
       "misread": "COME IN IS FORBIDEN"
+    },
+    "sanzi-what": {
+      "description": "揚げ菓子「馓子」を「撒子」と誤記したため、方言で「何？」を意味する「撒子（啥子）」と誤認され、料理札が「what」になった。",
+      "alt": "揚げ菓子の前に置かれた料理札に「撒子」「what」と書かれている",
+      "intended": "揚げ菓子（サンズ）",
+      "misread": "what"
+    },
+    "a-bit-dangerous": {
+      "description": "高圧電気の警告板が「有电危险（感電注意）」の「有电」を音の似た「有点（ちょっと）」と取り違え、「A bit dangerous（ちょっと危険）」になっている。",
+      "alt": "赤い感電注意の看板に「有电危险」「A bit dangerous」と書かれている",
+      "intended": "感電危険",
+      "misread": "A bit dangerous"
+    },
+    "opening-of-60": {
+      "description": "貝料理店の注意書きが「未开口的花甲请勿食（開いていないアサリは食べないで）」の「花甲」を「還暦（60歳）」と訳し、「THE OPENING OF 60 DO NOT EAT」になった。",
+      "alt": "黒い壁プレートに「未开口的花甲请勿食」「THE OPENING OF 60 DO NOT EAT」と書かれている",
+      "intended": "開いていない貝は食べないで",
+      "misread": "THE OPENING OF 60 DO NOT EAT"
+    },
+    "destroy-yantai": {
+      "description": "灰皿スタンドの「灭烟台（火消し台）」を「灭（滅ぼす）＋烟台（煙台市）」と区切ってしまい、「Destroy Yantai（煙台を滅ぼせ）」になっている。",
+      "alt": "木目調の灰皿スタンドに「灭烟台」「Destroy Yantai」と書かれている",
+      "intended": "吸い殻入れ",
+      "misread": "Destroy Yantai"
+    },
+    "bibi-who-is-high": {
+      "description": "身長比べの木の看板が「比比谁高（誰が一番背が高いか比べよう）」を「Bibi who is high」と訳している。",
+      "alt": "木製プレートに「比比谁高」「Bibi who is high」と書かれている",
+      "intended": "背比べ",
+      "misread": "Bibi who is high"
+    },
+    "tissue-into-lou": {
+      "description": "合肥万達広場のトイレ表示が「纸巾请入篓（紙はくずかごへ）」の「篓」をそのままピンインにし、「Tissue please into Lou」になっている。",
+      "alt": "黒いトイレ案内板に「纸巾请入篓」「Tissue please into Lou」と書かれている",
+      "intended": "紙はゴミ箱へ",
+      "misread": "Tissue please into Lou"
+    },
+    "between-the-pee": {
+      "description": "トイレの扉プレートが「小便间（小便器室）」の「间（部屋）」を「between（〜の間）」と訳し、「Between the pee」になった。",
+      "alt": "茶色い扉プレートに「小便间」「Between the pee」と書かれている",
+      "intended": "小便器室",
+      "misread": "Between the pee"
+    },
+    "dont-juyige": {
+      "description": "東屋の扁額「别居一阁」（「别具一格」のもじり）の「别（別格の）」を禁止の「Don't」と誤訳し、「Don't JuYiGe」になっている。",
+      "alt": "木彫りの扁額に「别居一阁」「Don't JuYiGe」と刻まれている",
+      "intended": "別居一閣",
+      "misread": "Don't JuYiGe"
+    },
+    "xiaoxin-jiao-slip": {
+      "description": "遊歩道の注意看板が「小心脚滑（足元滑り注意）」の最初の3字をピンインのまま残し、「xiao xin jiao Slip」になっている。",
+      "alt": "赤い注意看板に「小心脚滑」「xiao xin jiao Slip」と書かれている",
+      "intended": "足元滑り注意",
+      "misread": "xiao xin jiao Slip"
+    },
+    "books-i-guess": {
+      "description": "ブックカフェの看板が「书吧（ブックバー）」の「吧（バー）」を推量の語気助詞「〜だろう」と訳し、「Books I guess（たぶん本）」になっている。",
+      "alt": "青い看板に「书吧」「Books I guess」と書かれている",
+      "intended": "ブックバー",
+      "misread": "Books I guess"
     }
   },
   "sponsor": {

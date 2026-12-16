@@ -1230,6 +1230,66 @@
       "alt": "Biển trắng buộc trên hàng rào sắt ghi 请勿入内 COME IN IS FORBIDEN và 违者罚款 IN CASE OF PENALTY",
       "intended": "Cấm vào, vi phạm sẽ bị phạt",
       "misread": "COME IN IS FORBIDEN"
+    },
+    "sanzi-what": {
+      "description": "Thẻ món quẩy chiên 馓子 viết nhầm thành 撒子 (từ địa phương nghĩa là “cái gì?”), khiến cả khay bánh được dịch thành “what”.",
+      "alt": "Thẻ món ăn trước khay bánh chiên ghi 撒子 và what",
+      "intended": "Bánh quẩy chiên",
+      "misread": "what"
+    },
+    "a-bit-dangerous": {
+      "description": "Biển cảnh báo điện cao thế nhầm 有电危险 (“nguy hiểm có điện”) với 有点危险 (“hơi nguy hiểm”), dịch thành “A bit dangerous”.",
+      "alt": "Biển cảnh báo điện màu đỏ ghi 有电危险 và A bit dangerous",
+      "intended": "Nguy hiểm điện cao thế",
+      "misread": "A bit dangerous"
+    },
+    "opening-of-60": {
+      "description": "Biển nhắc 未开口的花甲请勿食 (“không ăn nghêu chưa há miệng”) dịch 花甲 theo nghĩa “60 tuổi”, ra câu “THE OPENING OF 60 DO NOT EAT”.",
+      "alt": "Biển đen trên tường nhà hàng ghi 未开口的花甲请勿食 và THE OPENING OF 60 DO NOT EAT",
+      "intended": "Không ăn nghêu chưa mở vỏ",
+      "misread": "THE OPENING OF 60 DO NOT EAT"
+    },
+    "destroy-yantai": {
+      "description": "Trụ gạt tàn thuốc tách 灭烟台 (“bàn dập thuốc”) thành 灭 (“hủy diệt”) + 烟台 (thành phố Yên Đài), dịch thành “Destroy Yantai”.",
+      "alt": "Trụ gạt tàn màu gỗ ghi 灭烟台 phía trên Destroy Yantai",
+      "intended": "Nơi dập tàn thuốc",
+      "misread": "Destroy Yantai"
+    },
+    "bibi-who-is-high": {
+      "description": "Bảng đo chiều cao dịch 比比谁高 (“xem ai cao hơn”) nửa bính âm nửa tiếng Anh thành “Bibi who is high”.",
+      "alt": "Bảng gỗ ghi 比比谁高 và Bibi who is high",
+      "intended": "Đo xem ai cao hơn",
+      "misread": "Bibi who is high"
+    },
+    "tissue-into-lou": {
+      "description": "Biển nhà vệ sinh ở Hợp Phì để nguyên bính âm chữ 篓 (“sọt rác”) trong 纸巾请入篓, thành “Tissue please into Lou”.",
+      "alt": "Biển đen trong nhà vệ sinh ghi 纸巾请入篓 và Tissue please into Lou",
+      "intended": "Bỏ giấy vào thùng rác",
+      "misread": "Tissue please into Lou"
+    },
+    "between-the-pee": {
+      "description": "Biển cửa 小便间 (“phòng tiểu tiện”) dịch chữ 间 (“phòng”) thành “between”, ra “Between the pee”.",
+      "alt": "Biển cửa màu nâu ghi 小便间 và Between the pee",
+      "intended": "Khu tiểu tiện",
+      "misread": "Between the pee"
+    },
+    "dont-juyige": {
+      "description": "Biển tên đình 别居一阁 dịch chữ 别 (“khác biệt”) thành “Don't”, ra “Don't JuYiGe”.",
+      "alt": "Biển gỗ khắc chữ 别居一阁 và Don't JuYiGe",
+      "intended": "Biệt Cư Nhất Các",
+      "misread": "Don't JuYiGe"
+    },
+    "xiaoxin-jiao-slip": {
+      "description": "Biển cảnh báo 小心脚滑 (“cẩn thận trơn trượt”) giữ nguyên bính âm ba chữ đầu và chỉ dịch chữ 滑, thành “xiao xin jiao Slip”.",
+      "alt": "Biển đỏ ghi 小心脚滑 và xiao xin jiao Slip",
+      "intended": "Cẩn thận trơn trượt",
+      "misread": "xiao xin jiao Slip"
+    },
+    "books-i-guess": {
+      "description": "Biển 书吧 (“quán cà phê sách”) hiểu nhầm chữ 吧 (“bar”) thành trợ từ phỏng đoán, dịch thành “Books I guess” (“chắc là sách”).",
+      "alt": "Biển xanh phía trên cửa ra vào ghi 书吧 và Books I guess",
+      "intended": "Quán sách",
+      "misread": "Books I guess"
     }
   },
   "sponsor": {

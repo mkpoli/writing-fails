@@ -1813,5 +1813,143 @@
       "text": "违者罚款",
       "lang": "zh-Hans"
     }
+  ],
+  "sanzi-what": [
+    {
+      "text": "撒子",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "馓子",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "撒子",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "a-bit-dangerous": [
+    {
+      "text": "有电危险",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "有电",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "有点",
+      "lang": "zh-Hans"
+    }
+  ],
+  "opening-of-60": [
+    {
+      "text": "未开口的花甲请勿食",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "花甲",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "destroy-yantai": [
+    {
+      "text": "灭烟台",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "灭",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "烟台",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "bibi-who-is-high": [
+    {
+      "text": "比比谁高",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "比比",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "高",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "tissue-into-lou": [
+    {
+      "text": "篓",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "纸巾请入篓",
+      "lang": "zh-Hans"
+    }
+  ],
+  "between-the-pee": [
+    {
+      "text": "间",
+      "lang": "zh-Hans",
+      "occurrence": 0
+    },
+    {
+      "text": "小便间",
+      "lang": "zh-Hans"
+    }
+  ],
+  "dont-juyige": [
+    {
+      "text": "别居一阁",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "别具一格",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "别",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
+  ],
+  "xiaoxin-jiao-slip": [
+    {
+      "text": "小心脚滑",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "滑",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "books-i-guess": [
+    {
+      "text": "书吧",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "吧",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "吧",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
   ]
 }
