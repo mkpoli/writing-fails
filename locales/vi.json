@@ -1442,6 +1442,54 @@
       "alt": "Biển hiệu xanh lá ghi 绿松石, Green Loosen Stone, Teppan Yaki và 铁板烧",
       "intended": "Turquoise Teppanyaki",
       "misread": "Green Loosen Stone"
+    },
+    "boyanji": {
+      "description": "Một quầy vé số dán ngược thứ tự từ trên xuống bốn tờ chữ dọc ジャンボ (“Jumbo”), biến thành ボャンジ.",
+      "alt": "Cửa quầy vé số Nhật Bản dán bốn tờ chữ katakana dọc màu đỏ thành ボャンジ",
+      "intended": "ジャンボ (Jumbo)",
+      "misread": "ボャンジ (Boyanji)"
+    },
+    "crush-coffee-with-crap": {
+      "description": "Thực đơn quán cà phê in sai chữ “Cream” trên ly cà phê đá kem tươi thành “Crush Coffee with Crap”.",
+      "alt": "Ảnh ly cà phê phủ kem trên thực đơn kèm dòng Crush Coffee with Crap 2.5$",
+      "intended": "Crush Coffee with Cream",
+      "misread": "Crush Coffee with Crap"
+    },
+    "english-speaking-kooching": {
+      "description": "Biểu ngữ trung tâm luyện nói tiếng Anh ở Ấn Độ viết sai chính tả hầu hết môn học: “Kooching”, “Gramer”, “Prounciasion”, “Vocabalary”, “Persanality” và “Interview Skilla”.",
+      "alt": "Biểu ngữ vàng tiếng Hindi và tiếng Anh ghi B.M. SHARMA ENGLISH SPEAKING KOOCHING CENTER với hàng loạt lỗi chính tả",
+      "intended": "English Speaking Coaching Center",
+      "misread": "ENGLISH SPEAKING KOOCHING CENTER"
+    },
+    "do-not-throw-the-toilet": {
+      "description": "Thông báo nhà vệ sinh tiếng Slovakia (PROSÍME NEHÁŽTE DO ZÁCHODU, “xin đừng vứt vào bồn cầu”) bỏ quên chữ “into” trong tiếng Anh thành “PLEASE DO NOT THROW THE TOILET”, khiến ai đó phải dùng bút chì chèn thêm “^ into”.",
+      "alt": "Biển nhà vệ sinh ghi PLEASE DO NOT THROW THE TOILET có chữ into viết thêm bằng bút chì",
+      "intended": "Please do not throw into the toilet",
+      "misread": "PLEASE DO NOT THROW THE TOILET"
+    },
+    "this-bag-is-a-toy": {
+      "description": "Cảnh báo ngạt thở trên túi đựng quần áo dịch 这个袋子并非玩具 (“chiếc túi này không phải đồ chơi”) nhưng làm rơi từ phủ định thành “THIS BAG IS A TOY”.",
+      "alt": "Túi nilon trong suốt in chữ xanh 这个袋子并非玩具 phía trên dòng THIS BAG IS A TOY",
+      "intended": "This bag is not a toy",
+      "misread": "THIS BAG IS A TOY"
+    },
+    "braised-double-bacteria": {
+      "description": "Biển tên món tiệc buffet dịch 鲍汁双菌 (“song nấm sốt bào ngư”) theo nghĩa vi sinh của chữ 菌 thành “Braised double bacteria in abalone sauce”.",
+      "alt": "Bảng tên món ăn trên giá kim loại ghi Braised double bacteria in abalone sauce và 鲍汁双菌",
+      "intended": "Song nấm sốt bào ngư",
+      "misread": "Braised double bacteria in abalone sauce"
+    },
+    "shampoo-salmon": {
+      "description": "Biển tên món ăn gõ nhầm 香菠 (“dứa thơm”) trong 香菠三文鱼炒饭 thành 香波 (“dầu gội”), rồi dịch thẳng thành “Shampoo Salmon Fried Rice”.",
+      "alt": "Biển tên món ăn ghi 香波三文鱼炒饭 phía trên Shampoo Salmon Fried Rice",
+      "intended": "Cơm chiên cá hồi dứa thơm",
+      "misread": "Shampoo Salmon Fried Rice"
+    },
+    "car-hit-mushroom-face": {
+      "description": "Thực đơn dịch từng chữ món 车打芝士腌肉蘑菇面 (“mì nấm thịt xông khói phô mai Cheddar”), biến từ phiên âm 车打 thành “the car hit” và 面 (“mì”) thành “face”.",
+      "alt": "Trang thực đơn có ảnh đĩa mì ghi 车打芝士腌肉蘑菇面 và The car hit cheese bacon mushroom face",
+      "intended": "Mì nấm thịt xông khói phô mai Cheddar",
+      "misread": "The car hit cheese bacon mushroom face"
     }
   },
   "sponsor": {

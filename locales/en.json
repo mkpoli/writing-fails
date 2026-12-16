@@ -1442,6 +1442,54 @@
       "alt": "A green storefront sign reading 绿松石 Green Loosen Stone Teppan Yaki 铁板烧",
       "intended": "Turquoise Teppanyaki",
       "misread": "Green Loosen Stone"
+    },
+    "boyanji": {
+      "description": "A lottery booth posted the four vertical sheets for ジャンボ (“Jumbo”) in reverse order from top to bottom, spelling ボャンジ.",
+      "alt": "A Japanese lottery booth doorway with four stacked vertical red katakana sheets reading ボャンジ",
+      "intended": "ジャンボ (Jumbo)",
+      "misread": "ボャンジ (Boyanji)"
+    },
+    "crush-coffee-with-crap": {
+      "description": "A café photo menu misspells the topping on a whipped-cream iced coffee as “Crush Coffee with Crap.”",
+      "alt": "A café menu photo of an iced coffee topped with whipped cream labeled Crush Coffee with Crap 2.5$",
+      "intended": "Crush Coffee with Cream",
+      "misread": "Crush Coffee with Crap"
+    },
+    "english-speaking-kooching": {
+      "description": "A banner for an English coaching center in India misspells nearly every subject it advertises, including “Kooching,” “Gramer,” “Prounciasion,” “Presentasion,” “Group Diseussion,” “Vocabalary,” “Persanality,” and “Interview Skilla.”",
+      "alt": "A yellow Hindi and English street banner reading B.M. SHARMA ENGLISH SPEAKING KOOCHING CENTER with misspelled course names",
+      "intended": "English Speaking Coaching Center (Grammar, Pronunciation, Vocabulary)",
+      "misread": "ENGLISH SPEAKING KOOCHING CENTER (Gramer, Prounciasion, Vocabalary)"
+    },
+    "do-not-throw-the-toilet": {
+      "description": "A Slovak restroom notice (PROSÍME NEHÁŽTE DO ZÁCHODU, “please do not throw into the toilet”) omits “into” in English, reading “PLEASE DO NOT THROW THE TOILET” until a passerby penciled in “^ into.”",
+      "alt": "A laminated Slovak and English restroom sign reading PLEASE DO NOT THROW THE TOILET with into penciled above a caret",
+      "intended": "Please do not throw into the toilet",
+      "misread": "PLEASE DO NOT THROW THE TOILET"
+    },
+    "this-bag-is-a-toy": {
+      "description": "A garment-bag suffocation warning translates 这个袋子并非玩具 (“this bag is not a toy”) while dropping the negation, declaring “THIS BAG IS A TOY.”",
+      "alt": "A clear plastic garment bag printed in blue with 这个袋子并非玩具 above THIS BAG IS A TOY",
+      "intended": "This bag is not a toy",
+      "misread": "THIS BAG IS A TOY"
+    },
+    "braised-double-bacteria": {
+      "description": "A buffet dish card translates 鲍汁双菌 (“two kinds of mushrooms in abalone sauce”) using the microbiology sense of 菌, producing “Braised double bacteria in abalone sauce.”",
+      "alt": "A metal table stand holding a buffet card reading Braised double bacteria in abalone sauce above 鲍汁双菌",
+      "intended": "Braised two mushrooms in abalone sauce",
+      "misread": "Braised double bacteria in abalone sauce"
+    },
+    "shampoo-salmon": {
+      "description": "A buffet label writes 香菠三文鱼炒饭 (“fragrant pineapple salmon fried rice”) as 香波 (“shampoo”), then translates it faithfully as “Shampoo Salmon Fried Rice.”",
+      "alt": "A buffet dish sign reading 香波三文鱼炒饭 above Shampoo Salmon Fried Rice",
+      "intended": "Pineapple Salmon Fried Rice",
+      "misread": "Shampoo Salmon Fried Rice"
+    },
+    "car-hit-mushroom-face": {
+      "description": "A menu translates 车打芝士腌肉蘑菇面 (“cheddar cheese bacon mushroom noodles”) literally, turning the phonetic loan 车打 (“cheddar”) into “the car hit” and 面 (“noodles”) into “face.”",
+      "alt": "A restaurant menu item showing creamy pasta labeled 车打芝士腌肉蘑菇面 and The car hit cheese bacon mushroom face",
+      "intended": "Cheddar cheese bacon mushroom noodles",
+      "misread": "The car hit cheese bacon mushroom face"
     }
   },
   "sponsor": {

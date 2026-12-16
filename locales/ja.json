@@ -1442,6 +1442,54 @@
       "alt": "緑の看板に「绿松石」「Green Loosen Stone」「Teppan Yaki」「铁板烧」と書かれた店舗外観",
       "intended": "Turquoise Teppanyaki",
       "misread": "Green Loosen Stone"
+    },
+    "boyanji": {
+      "description": "宝くじ売り場で縦書き4枚の「ジャンボ」を上から逆順に貼ってしまい、「ボャンジ」になっている。",
+      "alt": "宝くじ売り場のドアに縦一列で「ボャンジ」と貼られたポスター",
+      "intended": "ジャンボ",
+      "misread": "ボャンジ"
+    },
+    "crush-coffee-with-crap": {
+      "description": "カフェの写真付きメニューで、ホイップクリーム入りアイスコーヒーが「Crush Coffee with Crap」と誤記されている。",
+      "alt": "ホイップクリーム付きコーヒーの下にCrush Coffee with Crap 2.5$と書かれたメニュー",
+      "intended": "Crush Coffee with Cream",
+      "misread": "Crush Coffee with Crap"
+    },
+    "english-speaking-kooching": {
+      "description": "インドの英会話教室の横断幕で、Kooching、Gramer、Prounciasion、Vocabalary、Persanalityなど講座名のほぼすべてにスペルミスがある。",
+      "alt": "B.M. SHARMA ENGLISH SPEAKING KOOCHING CENTERと誤字だらけの英語講座名が並ぶ黄色い横断幕",
+      "intended": "English Speaking Coaching Center",
+      "misread": "ENGLISH SPEAKING KOOCHING CENTER"
+    },
+    "do-not-throw-the-toilet": {
+      "description": "スロバキア語のトイレ注意書き「PROSÍME NEHÁŽTE DO ZÁCHODU（便器に投げ入れないでください）」の英訳でintoが抜け、「PLEASE DO NOT THROW THE TOILET（便器を投げないでください）」になり、誰かが鉛筆で「^ into」を書き足している。",
+      "alt": "PLEASE DO NOT THROW THE TOILETの行に鉛筆でintoが書き足されたトイレの貼り紙",
+      "intended": "Please do not throw into the toilet",
+      "misread": "PLEASE DO NOT THROW THE TOILET"
+    },
+    "this-bag-is-a-toy": {
+      "description": "衣類用ポリ袋の窒息警告で、「这个袋子并非玩具（この袋はおもちゃではありません）」の否定語が抜けて「THIS BAG IS A TOY（この袋はおもちゃです）」になっている。",
+      "alt": "透明な袋に青い文字で「这个袋子并非玩具」とTHIS BAG IS A TOYが印刷された写真",
+      "intended": "This bag is not a toy",
+      "misread": "THIS BAG IS A TOY"
+    },
+    "braised-double-bacteria": {
+      "description": "ビュッフェの料理名札で、「鲍汁双菌（2種きのこのアワビソース煮）」の「菌」が細菌と訳され、「Braised double bacteria in abalone sauce」になっている。",
+      "alt": "テーブルスタンドの名札にBraised double bacteria in abalone sauceと「鲍汁双菌」と書かれた写真",
+      "intended": "2種きのこのアワビソース煮",
+      "misread": "Braised double bacteria in abalone sauce"
+    },
+    "shampoo-salmon": {
+      "description": "「香菠三文鱼炒饭（パイナップルとサーモンのチャーハン）」が同音の「香波（シャンプー）」と誤記され、「Shampoo Salmon Fried Rice」と訳されている。",
+      "alt": "「香波三文鱼炒饭」の下にShampoo Salmon Fried Riceと書かれた料理札",
+      "intended": "パイナップルとサーモンのチャーハン",
+      "misread": "Shampoo Salmon Fried Rice"
+    },
+    "car-hit-mushroom-face": {
+      "description": "メニューの「车打芝士腌肉蘑菇面（チェダーチーズ・ベーコン・マッシュルーム麺）」が逐語訳され、音訳の「车打（チェダー）」がthe car hit、「面（麺）」がfaceになり「The car hit cheese bacon mushroom face」になっている。",
+      "alt": "パスタ写真の下に「车打芝士腌肉蘑菇面」とThe car hit cheese bacon mushroom faceと書かれたメニュー",
+      "intended": "チェダーチーズ・ベーコン・マッシュルーム麺",
+      "misread": "The car hit cheese bacon mushroom face"
     }
   },
   "sponsor": {

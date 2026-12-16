@@ -1232,5 +1232,21 @@
       "text": "valitettavasti hiss on rikki",
       "lang": "fi"
     }
+  ],
+  "boyanji": [
+    {
+      "text": "ジャンボ",
+      "lang": "ja"
+    },
+    {
+      "text": "ボャンジ",
+      "lang": "ja"
+    }
+  ],
+  "do-not-throw-the-toilet": [
+    {
+      "text": "PROSÍME NEHÁŽTE DO ZÁCHODU",
+      "lang": "sk"
+    }
   ]
 }
