@@ -1442,6 +1442,54 @@
       "alt": "绿松石, Green Loosen Stone, Teppan Yaki, 铁板烧가 적힌 초록색 간판",
       "intended": "Turquoise Teppanyaki",
       "misread": "Green Loosen Stone"
+    },
+    "boyanji": {
+      "description": "복권 판매점에서 세로 4장짜리 ジャンボ(점보) 포스터를 위에서 아래로 거꾸로 붙여 ボャンジ가 되었다.",
+      "alt": "복권 판매점 문에 세로로 ボャンジ라고 붙은 포스터",
+      "intended": "ジャンボ (점보)",
+      "misread": "ボャンジ (보얀지)"
+    },
+    "crush-coffee-with-crap": {
+      "description": "카페 사진 메뉴판에서 휘핑크림 커피의 ‘Cream’이 잘못 표기되어 ‘Crush Coffee with Crap’이 되었다.",
+      "alt": "휘핑크림 커피 사진 아래 Crush Coffee with Crap 2.5$라고 적힌 메뉴판",
+      "intended": "Crush Coffee with Cream",
+      "misread": "Crush Coffee with Crap"
+    },
+    "english-speaking-kooching": {
+      "description": "인도의 영어 회화 학원 현수막에 Kooching, Gramer, Prounciasion, Vocabalary, Persanality, Interview Skilla 등 과목명 거의 전부에 철자 오류가 들어갔다.",
+      "alt": "B.M. SHARMA ENGLISH SPEAKING KOOCHING CENTER와 오타투성이 과목명이 적힌 노란 현수막",
+      "intended": "English Speaking Coaching Center",
+      "misread": "ENGLISH SPEAKING KOOCHING CENTER"
+    },
+    "do-not-throw-the-toilet": {
+      "description": "슬로바키아어 화장실 안내문(PROSÍME NEHÁŽTE DO ZÁCHODU, 변기에 버리지 마세요)의 영어 번역에서 ‘into’가 빠져 ‘PLEASE DO NOT THROW THE TOILET(변기를 던지지 마세요)’이 되었고 누군가 연필로 ‘^ into’를 적어 넣었다.",
+      "alt": "PLEASE DO NOT THROW THE TOILET 위에 연필로 into가 덧붙여진 화장실 안내문",
+      "intended": "Please do not throw into the toilet",
+      "misread": "PLEASE DO NOT THROW THE TOILET"
+    },
+    "this-bag-is-a-toy": {
+      "description": "의류 비닐봉투의 질식 경고문 这个袋子并非玩具(이 봉투는 장난감이 아닙니다)에서 부정어가 빠져 ‘THIS BAG IS A TOY’가 되었다.",
+      "alt": "투명 봉투에 파란 글씨로 这个袋子并非玩具와 THIS BAG IS A TOY가 인쇄된 사진",
+      "intended": "This bag is not a toy",
+      "misread": "THIS BAG IS A TOY"
+    },
+    "braised-double-bacteria": {
+      "description": "뷔페 음식 명패가 鲍汁双菌(전복소스 두 가지 버섯 조림)의 菌을 세균으로 번역해 ‘Braised double bacteria in abalone sauce’가 되었다.",
+      "alt": "Braised double bacteria in abalone sauce와 鲍汁双菌이 적힌 뷔페 명패",
+      "intended": "전복소스 두 가지 버섯 조림",
+      "misread": "Braised double bacteria in abalone sauce"
+    },
+    "shampoo-salmon": {
+      "description": "香菠三文鱼炒饭(파인애플 연어 볶음밥)을 동음이의어 香波(샴푸)로 잘못 적고 ‘Shampoo Salmon Fried Rice’로 번역했다.",
+      "alt": "香波三文鱼炒饭 아래에 Shampoo Salmon Fried Rice가 적힌 뷔페 명패",
+      "intended": "파인애플 연어 볶음밥",
+      "misread": "Shampoo Salmon Fried Rice"
+    },
+    "car-hit-mushroom-face": {
+      "description": "메뉴의 车打芝士腌肉蘑菇面(체다 치즈 베이컨 버섯 면)을 직역해 음역어 车打(체다)를 ‘the car hit’으로, 面(면)을 ‘face’로 옮겨 ‘The car hit cheese bacon mushroom face’가 되었다.",
+      "alt": "파스타 사진 아래 车打芝士腌肉蘑菇面과 The car hit cheese bacon mushroom face가 적힌 메뉴판",
+      "intended": "체다 치즈 베이컨 버섯 면",
+      "misread": "The car hit cheese bacon mushroom face"
     }
   },
   "sponsor": {

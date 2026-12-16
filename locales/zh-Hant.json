@@ -1442,6 +1442,54 @@
       "alt": "綠色門頭招牌印著「绿松石」、Green Loosen Stone、Teppan Yaki與「铁板烧」",
       "intended": "Turquoise Teppanyaki",
       "misread": "Green Loosen Stone"
+    },
+    "boyanji": {
+      "description": "彩券亭把直排四張「ジャンボ」（Jumbo）由上到下貼反了順序，讀成了莫名其妙的「ボャンジ」。",
+      "alt": "日本彩券亭門上直排貼著四張紅字片假名海報，拼成「ボャンジ」",
+      "intended": "ジャンボ",
+      "misread": "ボャンジ"
+    },
+    "crush-coffee-with-crap": {
+      "description": "咖啡館圖文菜單把鮮奶油冰咖啡裡的Cream誤拼成了Crap，成了「Crush Coffee with Crap」。",
+      "alt": "咖啡館菜單上印著鮮奶油冰咖啡照片與Crush Coffee with Crap 2.5$",
+      "intended": "Crush Coffee with Cream",
+      "misread": "Crush Coffee with Crap"
+    },
+    "english-speaking-kooching": {
+      "description": "印度一家英語口說補習班的布條幾乎把所有課程名都拼錯了：Kooching、Gramer、Prounciasion、Vocabalary、Persanality、Interview Skilla。",
+      "alt": "印地語與英語雙語黃色布條寫著B.M. SHARMA ENGLISH SPEAKING KOOCHING CENTER及多處拼字錯誤的課程名",
+      "intended": "English Speaking Coaching Center",
+      "misread": "ENGLISH SPEAKING KOOCHING CENTER"
+    },
+    "do-not-throw-the-toilet": {
+      "description": "斯洛伐克語洗手間告示「PROSÍME NEHÁŽTE DO ZÁCHODU」（請勿往馬桶裡丟雜物）的英譯漏掉了into，變成了「PLEASE DO NOT THROW THE TOILET」（請勿丟馬桶），被路人用鉛筆補上了「^ into」。",
+      "alt": "護貝洗手間告示印著PLEASE DO NOT THROW THE TOILET，上方有人用鉛筆添了into",
+      "intended": "Please do not throw into the toilet",
+      "misread": "PLEASE DO NOT THROW THE TOILET"
+    },
+    "this-bag-is-a-toy": {
+      "description": "衣物包裝袋的防窒息警示把「这个袋子并非玩具」漏譯了否定詞，印成了「THIS BAG IS A TOY」（這個袋子是玩具）。",
+      "alt": "透明塑膠包裝袋上用藍色字體印著「这个袋子并非玩具」與THIS BAG IS A TOY",
+      "intended": "This bag is not a toy",
+      "misread": "THIS BAG IS A TOY"
+    },
+    "braised-double-bacteria": {
+      "description": "自助餐菜牌把「鲍汁双菌」裡的「菌」（食用菌）按細菌翻譯，成了「Braised double bacteria in abalone sauce」（鮑汁燜雙細菌）。",
+      "alt": "金屬桌牌插著菜名卡，寫著Braised double bacteria in abalone sauce與「鲍汁双菌」",
+      "intended": "鮑汁雙菇",
+      "misread": "Braised double bacteria in abalone sauce"
+    },
+    "shampoo-salmon": {
+      "description": "自助餐菜牌把「香菠三文鱼炒饭」（鳳梨）誤打成了同音詞「香波」（洗髮精），順理成章譯成了「Shampoo Salmon Fried Rice」。",
+      "alt": "菜名牌上印著「香波三文鱼炒饭」與Shampoo Salmon Fried Rice",
+      "intended": "香菠鮭魚炒飯",
+      "misread": "Shampoo Salmon Fried Rice"
+    },
+    "car-hit-mushroom-face": {
+      "description": "菜單把「车打芝士腌肉蘑菇面」逐字機翻，音譯詞「车打」（Cheddar）成了the car hit，「面」（麵條）成了face，拼出「The car hit cheese bacon mushroom face」。",
+      "alt": "餐廳菜單展示奶油義大利麵，下方寫著「车打芝士腌肉蘑菇面」與The car hit cheese bacon mushroom face",
+      "intended": "切達起司培根蘑菇麵",
+      "misread": "The car hit cheese bacon mushroom face"
     }
   },
   "sponsor": {

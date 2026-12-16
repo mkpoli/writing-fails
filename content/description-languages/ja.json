@@ -1757,5 +1757,44 @@
       "lang": "zh-Hans",
       "occurrence": 1
     }
+  ],
+  "do-not-throw-the-toilet": [
+    {
+      "text": "PROSÍME NEHÁŽTE DO ZÁCHODU",
+      "lang": "sk"
+    }
+  ],
+  "this-bag-is-a-toy": [
+    {
+      "text": "这个袋子并非玩具",
+      "lang": "zh-Hans"
+    }
+  ],
+  "braised-double-bacteria": [
+    {
+      "text": "鲍汁双菌",
+      "lang": "zh-Hans"
+    }
+  ],
+  "shampoo-salmon": [
+    {
+      "text": "香菠三文鱼炒饭",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "香波",
+      "lang": "zh-Hans"
+    }
+  ],
+  "car-hit-mushroom-face": [
+    {
+      "text": "车打芝士腌肉蘑菇面",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "车打",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
   ]
 }
