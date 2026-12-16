@@ -39,7 +39,14 @@
     "german": "German",
     "italian": "Italian",
     "thai": "Thai",
-    "georgian": "Georgian"
+    "georgian": "Georgian",
+    "ukrainian": "Ukrainian",
+    "vietnamese": "Vietnamese",
+    "hebrew": "Hebrew",
+    "arabic": "Arabic",
+    "indonesian": "Indonesian",
+    "hindi": "Hindi",
+    "other": "Other"
   },
   "search": {
     "placeholder": "Search the collection",
@@ -93,7 +100,14 @@
     "german": "German",
     "italian": "Italian",
     "thai": "Thai",
-    "georgian": "Georgian"
+    "georgian": "Georgian",
+    "ukrainian": "Ukrainian",
+    "vietnamese": "Vietnamese",
+    "hebrew": "Hebrew",
+    "arabic": "Arabic",
+    "indonesian": "Indonesian",
+    "hindi": "Hindi",
+    "other": "Other"
   },
   "credits": {
     "photo-by": "PHOTO BY {name}",
@@ -1004,6 +1018,162 @@
       "alt": "A worn escalator warning plate in Hangzhou with 小心衣物夹入 translated as Be careful chothes sandwich",
       "intended": "Watch out for caught clothing",
       "misread": "Be careful chothes sandwich"
+    },
+    "burning-waste": {
+      "description": "A trash bin label at a Japanese Airbnb renders 燃えるゴミ (“burnable waste”) literally as “Burning waste.”",
+      "alt": "A blue trash bin lid with orange labels reading 燃えるゴミ and Burning waste",
+      "intended": "Burnable waste",
+      "misread": "Burning waste"
+    },
+    "lilith-upside-down": {
+      "description": "On page 44 of the 1926 Macmillan hardcover edition of George Sterling’s Lilith, an entire line of stage directions was printed upside down.",
+      "alt": "A printed book page from Lilith (1926) with one line of italic stage directions printed upside down",
+      "intended": "Upright stage direction",
+      "misread": "Upside-down line"
+    },
+    "five-hyven": {
+      "description": "A 1919 Ukrainian People’s Republic 5-hryvnia banknote drops the Cyrillic letter Р from ГРИВЕНЬ, printing ПЯТЬ ГИВЕНЬ.",
+      "alt": "Reverse of a 1919 Ukrainian 5-hryvnia banknote with ПЯТЬ ГИВЕНЬ printed at top left",
+      "intended": "ПЯТЬ ГРИВЕНЬ",
+      "misread": "ПЯТЬ ГИВЕНЬ"
+    },
+    "never-eleven": {
+      "description": "The tower clock of St. Ethelbert’s Church in Littledean places IX at both nine and eleven o’clock instead of IX and XI.",
+      "alt": "A black church tower clock face with gold Roman numerals showing IX at both nine and eleven",
+      "intended": "IX, X, XI, XII",
+      "misread": "IX, X, IX, XII"
+    },
+    "cell-phone-monopoly": {
+      "description": "A Guangzhou phone shop translates 专卖 (“specialty store”) as “Cell Phone Monopoly Supermarket,” flanked by sideways vertical Arabic and stacked Cyrillic pillars.",
+      "alt": "A storefront reading Cell Phone Monopoly Supermarket with vertical Arabic on the left pillar and vertical Russian on the right",
+      "intended": "Cell Phone Specialty Store",
+      "misread": "Cell Phone Monopoly Supermarket"
+    },
+    "cosy-prompt": {
+      "description": "A park sign at Huanhuaxi Park translates 温馨提示：游客请走人行道 (“friendly reminder: please use the sidewalk”) into “Cosy Prompt / Visitor Please Sidewalk.”",
+      "alt": "A white hanging park sign reading 温馨提示：Cosy Prompt and 游客请走人行道 Visitor Please Sidewalk",
+      "intended": "Please use the sidewalk",
+      "misread": "Visitor Please Sidewalk"
+    },
+    "zurich-blindtext": {
+      "description": "A test sign installed at the Zurich Botanical Garden prints humorous German dummy text (“I am only a small dummy text; when I grow up I want to become James Joyce’s Ulysses”).",
+      "alt": "A botanical garden information board in Zurich filled with German placeholder Blindtext above flower photos",
+      "intended": "Botanical plant notes",
+      "misread": "Ich bin nur ein kleiner Blindtext"
+    },
+    "clock-0080": {
+      "description": "A digital street clock displays the impossible time 00:80.",
+      "alt": "An illuminated street clock above an ad kiosk displaying 00:80 at dusk",
+      "intended": "00:00–00:59",
+      "misread": "00:80"
+    },
+    "obstreperous-octopus": {
+      "description": "A grilled-octopus street stall banner in Thailand swaps “octopus” for “obstreperous” (“noisy and unruly”).",
+      "alt": "A food stall banner showing grilled octopus tentacles labeled obstreperous",
+      "intended": "octopus",
+      "misread": "obstreperous"
+    },
+    "pedo-vison": {
+      "description": "A foot-arch scanner (ピドビジョン) in a Sapporo shoe store combines the Latin root ped- (“foot”) with a typo in vision, labeling the pad “PEDO VISON.”",
+      "alt": "A gray foot-scanning pad labeled PEDO VISON above a Japanese diagram of foot arches",
+      "intended": "PEDO VISION (foot scanner)",
+      "misread": "PEDO VISON"
+    },
+    "hand-with-care": {
+      "description": "Vietnamese fragile packing tape (HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY) drops -LE from HANDLE, printing “HAND WITH CARE.”",
+      "alt": "Yellow fragile tape across a cardboard box reading HÀNG DỄ VỠ and FRAGILE HAND WITH CARE",
+      "intended": "HANDLE WITH CARE",
+      "misread": "HAND WITH CARE"
+    },
+    "crazy-buger": {
+      "description": "A Taipei diner spells its name “Crazy Burger” on the illuminated marquee and “Crazy Buger” in pink neon on the counter directly beneath.",
+      "alt": "A Taipei diner with Crazy Burger lit above the entrance and Crazy Buger in neon on the wooden counter",
+      "intended": "Crazy Burger",
+      "misread": "Crazy Buger"
+    },
+    "vending-disinfection": {
+      "description": "A sticker on a vending machine at National Taiwan University renders 本販賣機定期消毒 as “This Vending machine is disinfection.,” edited in red marker to “has been disinfected.”",
+      "alt": "A vending machine sticker reading This Vending machine is disinfection. corrected in red marker to has been disinfected",
+      "intended": "Regularly disinfected",
+      "misread": "is disinfection."
+    },
+    "no-smocking": {
+      "description": "A bronze sign in Beijing’s Beihai Park translates 禁止吸烟 (“no smoking”) as “NO SMOCKING.”",
+      "alt": "A bronze park sign with a no-smoking icon reading 禁止吸烟 and NO SMOCKING",
+      "intended": "NO SMOKING",
+      "misread": "NO SMOCKING"
+    },
+    "sour-milk": {
+      "description": "A Chinese yogurt carton (生力源 酸牛奶) translates 酸牛奶 (“yogurt,” literally “sour milk”) straight into English as “SOUR MILK.”",
+      "alt": "A white yogurt carton printed in blue reading 生力源 酸牛奶 and SOUR MILK",
+      "intended": "YOGURT",
+      "misread": "SOUR MILK"
+    },
+    "go-straight-on-public": {
+      "description": "A restroom sign at Shaowu bus station compresses 公厕出门直走 (“exit and walk straight for the public restroom”) into “Go straight on public.”",
+      "alt": "A blue and white WC sign reading 公厕出门直走 and Go straight on public",
+      "intended": "Public restroom straight ahead",
+      "misread": "Go straight on public"
+    },
+    "dizraeli": {
+      "description": "A trilingual street sign in Lod (דיזראלי / ديزرائيلي) misspells Benjamin Disraeli’s surname in English as “D'IZRAELI.”",
+      "alt": "A green and white trilingual street sign in Lod reading דיזראלי, D'IZRAELI, and ديزرائيلي",
+      "intended": "DISRAELI",
+      "misread": "D'IZRAELI"
+    },
+    "fire-stuck-in-trash": {
+      "description": "A Japanese trash-bin warning translates 他のゴミに火がついて (“other trash catches fire”) literally as “Fire is stuck in other trash.”",
+      "alt": "A metal trash bin with yellow warning stickers reading Fire is stuck in other trash, and it has the possibility that a fire is caused.",
+      "intended": "Other trash may catch fire",
+      "misread": "Fire is stuck in other trash"
+    },
+    "pedstrians-escort": {
+      "description": "A roadworks sign on the Isle of Skye drops an E from PEDESTRIANS, reading “PEDSTRIANS PLEASE WAIT FOR ESCORT” beside a red traffic light.",
+      "alt": "A yellow roadworks sign reading PEDSTRIANS PLEASE WAIT FOR ESCORT beside traffic cones and a red light",
+      "intended": "PEDESTRIANS",
+      "misread": "PEDSTRIANS"
+    },
+    "slow-lorrys": {
+      "description": "A warning sign in Lowestoft—nicknamed Britain’s easternmost spelling mistake—pluralizes lorry as “LORRYS.”",
+      "alt": "An orange sign reading SLOW LORRYS TURNING on a wooden pole as a lorry reverses past",
+      "intended": "SLOW LORRIES TURNING",
+      "misread": "SLOW LORRYS TURNING"
+    },
+    "himatsubushi-eel": {
+      "description": "A supermarket eel sign writes ひまつぶし (“killing time”) instead of ひつまぶし (hitsumabushi, chopped grilled eel over rice).",
+      "alt": "A supermarket price sign for broiled eel reading ひまつぶし用カット うなぎ蒲焼",
+      "intended": "ひつまぶし",
+      "misread": "ひまつぶし"
+    },
+    "haehnchen-kocht": {
+      "description": "An Avignon rotisserie poster translates French “POULET ROTI / A PARTIR DE” (“roast chicken, from €5.35”) via partir (“to leave”) into German “HÄHNCHEN KOCHT / A WEGZUGEHEN” (“chicken cooks, to walk away”) and English “HAS A LEAVE.”",
+      "alt": "A rotisserie chicken poster reading POULET ROTI, COOKED CHICKEN, HÄHNCHEN KOCHT and A PARTIR DE, HAS A LEAVE, A WEGZUGEHEN",
+      "intended": "Brathähnchen ab 5,35 €",
+      "misread": "HÄHNCHEN KOCHT / A WEGZUGEHEN"
+    },
+    "camping-set-on-fire": {
+      "description": "A Moroccan sign prohibiting camping and campfires (ممنوع التخييم وإضرام النار) translates into English as “Camping is prohibited and set on fire” and French as “Le camping est interdit et incendié.”",
+      "alt": "A sign on a stone wall reading ممنوع التخييم وإضرام النار above Camping is prohibited and set on fire",
+      "intended": "No camping or open fires",
+      "misread": "prohibited and set on fire"
+    },
+    "keine-eintragung": {
+      "description": "A multilingual no-entry sign in Port de Sóller translates “No entry” into German as “KEINE EINTRAGUNG” (“no registration”).",
+      "alt": "A white prohibition sign listing PROHIBIDO EL PASO, PROHIBIT EL PAS, INTERDIT LE PAS, KEINE EINTRAGUNG, and NO ENTRY",
+      "intended": "KEIN ZUTRITT",
+      "misread": "KEINE EINTRAGUNG"
+    },
+    "meiyou-jinru": {
+      "description": "A red chain sign in Bali translates “NO ENTRY / DILARANG MASUK” word for word into Traditional Chinese as 沒有進入 (“did not enter”).",
+      "alt": "A red sign hanging on a plastic chain reading NO ENTRY, DILARANG MASUK, and 沒有進入",
+      "intended": "禁止進入",
+      "misread": "沒有進入"
+    },
+    "india-five-rupee": {
+      "description": "The 1949 Reserve Bank of India 5-rupee banknote carries a Devanagari spelling error in the Hindi denomination panel on the reverse.",
+      "alt": "Reverse of a 1949 Reserve Bank of India 5-rupee banknote showing the multilingual denomination panel",
+      "intended": "पाँच रुपये",
+      "misread": "Misspelled Hindi panel"
     }
   },
   "sponsor": {

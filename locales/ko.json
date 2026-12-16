@@ -39,7 +39,14 @@
     "german": "독일어",
     "italian": "이탈리아어",
     "thai": "태국어",
-    "georgian": "조지아어"
+    "georgian": "조지아어",
+    "ukrainian": "우크라이나어",
+    "vietnamese": "베트남어",
+    "hebrew": "히브리어",
+    "arabic": "아랍어",
+    "indonesian": "인도네시아어",
+    "hindi": "힌디어",
+    "other": "기타"
   },
   "search": {
     "placeholder": "컬렉션 검색",
@@ -93,7 +100,14 @@
     "german": "독일어",
     "italian": "이탈리아어",
     "thai": "태국어",
-    "georgian": "조지아어"
+    "georgian": "조지아어",
+    "ukrainian": "우크라이나어",
+    "vietnamese": "베트남어",
+    "hebrew": "히브리어",
+    "arabic": "아랍어",
+    "indonesian": "인도네시아어",
+    "hindi": "힌디어",
+    "other": "기타"
   },
   "credits": {
     "photo-by": "사진: {name}",
@@ -1004,6 +1018,162 @@
       "alt": "항저우 에스컬레이터 주의판에서 '小心衣物夹入' 아래 'Be careful chothes sandwich'가 적힌 모습",
       "intended": "옷 끼임 주의",
       "misread": "Be careful chothes sandwich"
+    },
+    "burning-waste": {
+      "description": "일본 에어비앤비 쓰레기통 라벨이 '燃えるゴミ'(타는 쓰레기)를 'Burning waste'(불타고 있는 쓰레기)로 직역했다.",
+      "alt": "파란 쓰레기통 뚜껑에 '燃えるゴミ'와 'Burning waste' 주황색 라벨이 붙은 모습",
+      "intended": "Burnable waste",
+      "misread": "Burning waste"
+    },
+    "lilith-upside-down": {
+      "description": "1926년 맥밀런 양장본 조지 스털링의 《릴리스》 44쪽에서 이탤릭체 지문 한 줄 전체가 거꾸로 인쇄되었다.",
+      "alt": "1926년 《릴리스》 본문에서 지문 한 줄이 통째로 거꾸로 찍힌 모습",
+      "intended": "바로 선 지문",
+      "misread": "거꾸로 인쇄된 줄"
+    },
+    "five-hyven": {
+      "description": "1919년 우크라이나 인민공화국 5흐리우냐 지폐에서 키릴 문자 ГРИВЕНЬ의 Р가 빠져 'ПЯТЬ ГИВЕНЬ'으로 인쇄되었다.",
+      "alt": "왼쪽 위에 'ПЯТЬ ГИВЕНЬ' 오타가 찍힌 1919년 우크라이나 5흐리우냐 지폐 뒷면",
+      "intended": "ПЯТЬ ГРИВЕНЬ",
+      "misread": "ПЯТЬ ГИВЕНЬ"
+    },
+    "never-eleven": {
+      "description": "영국 리틀딘 성 에셀버트 교회의 시계탑이 11시 자리에도 XI 대신 IX를 붙여 9시가 두 번 나온다.",
+      "alt": "9시와 11시 위치가 모두 IX로 표시된 교회 시계탑 문자판",
+      "intended": "IX, X, XI, XII",
+      "misread": "IX, X, IX, XII"
+    },
+    "cell-phone-monopoly": {
+      "description": "광저우 휴대전화 매장이 '专卖'(전문 판매)를 'Cell Phone Monopoly Supermarket'(독점 슈퍼마켓)으로 번역했고, 양쪽 기둥에는 세로로 누운 아랍어와 키릴 문자가 서 있다.",
+      "alt": "'Cell Phone Monopoly Supermarket' 간판 양옆 기둥에 세로 아랍어와 세로 러시아어가 적힌 매장 모습",
+      "intended": "휴대전화 전문점",
+      "misread": "Cell Phone Monopoly Supermarket"
+    },
+    "cosy-prompt": {
+      "description": "청두 완화시 공원 표지판이 '温馨提示：游客请走人行道'를 'Cosy Prompt / Visitor Please Sidewalk'로 옮겨 놓았다.",
+      "alt": "'温馨提示：Cosy Prompt'와 '游客请走人行道 Visitor Please Sidewalk'가 적힌 공원 표지판",
+      "intended": "인도로 걸어 주세요",
+      "misread": "Visitor Please Sidewalk"
+    },
+    "zurich-blindtext": {
+      "description": "취리히 식물원의 시험 안내판에 독일어 유머 더미 텍스트('나는 작은 더미 텍스트일 뿐, 크면 제임스 조이스의 율리시스가 되고 싶다')가 그대로 인쇄되어 있다.",
+      "alt": "꽃 사진 위로 독일어 더미 텍스트(Blindtext)가 인쇄된 취리히 식물원 안내판",
+      "intended": "식물 해설문",
+      "misread": "Ich bin nur ein kleiner Blindtext"
+    },
+    "clock-0080": {
+      "description": "거리의 디지털 시계가 존재하지 않는 시각 '00:80'을 표시하고 있다.",
+      "alt": "해 질 녘 거리 광고판 위의 디지털 시계가 00:80을 표시한 모습",
+      "intended": "00:00~00:59",
+      "misread": "00:80"
+    },
+    "obstreperous-octopus": {
+      "description": "태국 길거리 문어 구이 노점 현수막이 'octopus' 대신 'obstreperous'(시끄럽고 제멋대로인)라고 적어 놓았다.",
+      "alt": "구운 문어 다리 사진 위에 'obstreperous'가 적힌 태국 노점 현수막",
+      "intended": "octopus",
+      "misread": "obstreperous"
+    },
+    "pedo-vison": {
+      "description": "삿포로 신발 가게의 발 아치 측정기(ピドビジョン)가 발을 뜻하는 라틴어 어근 ped-와 vision 오타가 겹쳐 'PEDO VISON'이 되었다.",
+      "alt": "발 아치 안내도 위에 'PEDO VISON'이라고 적힌 회색 측정판",
+      "intended": "PEDO VISION(발 측정기)",
+      "misread": "PEDO VISON"
+    },
+    "hand-with-care": {
+      "description": "베트남 파손주의 테이프(HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY)에서 HANDLE의 LE가 빠져 'HAND WITH CARE'가 되었다.",
+      "alt": "상자 위 노란 테이프에 'HÀNG DỄ VỠ'와 'FRAGILE HAND WITH CARE'가 인쇄된 모습",
+      "intended": "HANDLE WITH CARE",
+      "misread": "HAND WITH CARE"
+    },
+    "crazy-buger": {
+      "description": "타이베이 식당 위쪽 간판은 'Crazy Burger'인데 바로 아래 카운터 분홍 네온사인은 'Crazy Buger'로 적혀 있다.",
+      "alt": "위쪽 'Crazy Burger' 간판 아래 카운터에 'Crazy Buger' 네온사인이 켜진 타이베이 식당",
+      "intended": "Crazy Burger",
+      "misread": "Crazy Buger"
+    },
+    "vending-disinfection": {
+      "description": "국립타이완대학 자판기 스티커가 '本販賣機定期消毒'을 'This Vending machine is disinfection.'으로 적자 누군가 빨간 펜으로 'has been disinfected'로 고쳐 놓았다.",
+      "alt": "'This Vending machine is disinfection.' 위에 빨간 펜으로 'has been'과 'ed'를 고쳐 쓴 자판기 스티커",
+      "intended": "정기 소독 완료",
+      "misread": "is disinfection."
+    },
+    "no-smocking": {
+      "description": "베이징 베이하이 공원의 청동 표지판이 '禁止吸烟'(금연)을 'NO SMOCKING'으로 잘못 적었다.",
+      "alt": "금연 아이콘 옆에 '禁止吸烟'과 'NO SMOCKING'이 적힌 베이하이 공원 표지판",
+      "intended": "NO SMOKING",
+      "misread": "NO SMOCKING"
+    },
+    "sour-milk": {
+      "description": "중국 요거트 팩(生力源 酸牛奶)이 '酸牛奶'을 그대로 'SOUR MILK'(신 우유)로 직역했다.",
+      "alt": "파란 글씨로 '生力源 酸牛奶'과 'SOUR MILK'가 인쇄된 흰 요거트 팩",
+      "intended": "YOGURT",
+      "misread": "SOUR MILK"
+    },
+    "go-straight-on-public": {
+      "description": "푸젠 사오우 버스터미널 화장실 안내판이 '公厕出门直走'를 'Go straight on public'으로 번역했다.",
+      "alt": "파란 화장실 안내판에 '公厕出门直走'와 'Go straight on public'이 적힌 모습",
+      "intended": "공중화장실 직진",
+      "misread": "Go straight on public"
+    },
+    "dizraeli": {
+      "description": "이스라엘 로드의 3개 언어 도로명판(דיזראלי / ديزرائيلي)이 벤저민 디즈레일리의 영어 철자를 'D'IZRAELI'로 적었다.",
+      "alt": "히브리어 'דיזראלי', 영어 'D'IZRAELI', 아랍어 'ديزرائيلي'가 함께 적힌 도로명판",
+      "intended": "DISRAELI",
+      "misread": "D'IZRAELI"
+    },
+    "fire-stuck-in-trash": {
+      "description": "일본 쓰레기통 경고문이 '他のゴミに火がついて'(다른 쓰레기에 불이 붙어)를 'Fire is stuck in other trash'(다른 쓰레기에 불이 끼어 있다)로 직역했다.",
+      "alt": "금속 쓰레기통에 'Fire is stuck in other trash'라고 적힌 노란 경고 스티커",
+      "intended": "다른 쓰레기에 인화 주의",
+      "misread": "Fire is stuck in other trash"
+    },
+    "pedstrians-escort": {
+      "description": "스코틀랜드 스카이섬 도로공사 표지판에서 PEDESTRIANS의 E가 빠져 빨간 신호등 옆에 'PEDSTRIANS PLEASE WAIT FOR ESCORT'라고 적혀 있다.",
+      "alt": "빨간 신호등과 콘 옆에 'PEDSTRIANS PLEASE WAIT FOR ESCORT' 노란 표지판이 선 모습",
+      "intended": "PEDESTRIANS",
+      "misread": "PEDSTRIANS"
+    },
+    "slow-lorrys": {
+      "description": "영국 로스토프트의 주의 표지판이 lorry의 복수형을 'LORRYS'로 잘못 적었다.",
+      "alt": "트럭이 후진하는 옆 기둥에 'SLOW LORRYS TURNING' 주황색 표지판이 붙은 모습",
+      "intended": "SLOW LORRIES TURNING",
+      "misread": "SLOW LORRYS TURNING"
+    },
+    "himatsubushi-eel": {
+      "description": "슈퍼마켓 장어구이 판매대가 'ひつまぶし'(히쓰마부시) 대신 'ひまつぶし'(시간 때우기)라고 적어 놓았다.",
+      "alt": "장어구이 팩 앞에 'ひまつぶし用カット うなぎ蒲焼'라고 적힌 가격표",
+      "intended": "ひつまぶし",
+      "misread": "ひまつぶし"
+    },
+    "haehnchen-kocht": {
+      "description": "아비뇽 통닭 포스터가 프랑스어 'POULET ROTI / A PARTIR DE'(5.35유로부터)를 직역해 독일어 'HÄHNCHEN KOCHT / A WEGZUGEHEN'(닭이 요리하며 떠나다)과 영어 'HAS A LEAVE'가 되었다.",
+      "alt": "'POULET ROTI', 'COOKED CHICKEN', 'HÄHNCHEN KOCHT'와 'A PARTIR DE', 'HAS A LEAVE', 'A WEGZUGEHEN'이 적힌 포스터",
+      "intended": "Brathähnchen ab 5,35 €",
+      "misread": "HÄHNCHEN KOCHT / A WEGZUGEHEN"
+    },
+    "camping-set-on-fire": {
+      "description": "모로코의 야영·화기 금지 표지판(ممنوع التخييم وإضرام النار)이 영어 'Camping is prohibited and set on fire'(야영 금지 및 방화), 프랑스어 'Le camping est interdit et incendié'로 오역되었다.",
+      "alt": "돌벽 위 표지판에 아랍어 'ممنوع التخييم وإضرام النار'와 영어 'Camping is prohibited and set on fire'가 적힌 모습",
+      "intended": "야영 및 취사 금지",
+      "misread": "prohibited and set on fire"
+    },
+    "keine-eintragung": {
+      "description": "스페인 포르트데소예르의 다국어 출입금지 표지판이 'No entry'를 독일어 'KEINE EINTRAGUNG'(등록 없음)으로 잘못 옮겼다.",
+      "alt": "5개 언어 출입금지 표지판 넷째 줄에 독일어 'KEINE EINTRAGUNG'이 적힌 모습",
+      "intended": "KEIN ZUTRITT",
+      "misread": "KEINE EINTRAGUNG"
+    },
+    "meiyou-jinru": {
+      "description": "발리의 빨간 출입금지 표지판이 'NO ENTRY / DILARANG MASUK'을 중국어 번체로 직역해 '沒有進入'(들어가지 않음)이 되었다.",
+      "alt": "빨간 사슬에 걸린 표지판에 'NO ENTRY', 'DILARANG MASUK', '沒有進入'이 적힌 모습",
+      "intended": "禁止進入",
+      "misread": "沒有進入"
+    },
+    "india-five-rupee": {
+      "description": "1949년 인도 중앙은행 5루피 지폐 뒷면의 다국어 액면 표시 중 힌디어(데바나가리 문자) 표기에 철자 오류가 있다.",
+      "alt": "뒷면에 여러 언어 액면이 인쇄된 1949년 인도 5루피 지폐",
+      "intended": "पाँच रुपये",
+      "misread": "힌디어 표기 오타"
     }
   },
   "sponsor": {

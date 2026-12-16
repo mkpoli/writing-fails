@@ -39,7 +39,14 @@
     "german": "ドイツ語",
     "italian": "イタリア語",
     "thai": "タイ語",
-    "georgian": "ジョージア語"
+    "georgian": "ジョージア語",
+    "ukrainian": "ウクライナ語",
+    "vietnamese": "ベトナム語",
+    "hebrew": "ヘブライ語",
+    "arabic": "アラビア語",
+    "indonesian": "インドネシア語",
+    "hindi": "ヒンディー語",
+    "other": "その他"
   },
   "search": {
     "placeholder": "コレクションを検索",
@@ -93,7 +100,14 @@
     "german": "ドイツ語",
     "italian": "イタリア語",
     "thai": "タイ語",
-    "georgian": "ジョージア語"
+    "georgian": "ジョージア語",
+    "ukrainian": "ウクライナ語",
+    "vietnamese": "ベトナム語",
+    "hebrew": "ヘブライ語",
+    "arabic": "アラビア語",
+    "indonesian": "インドネシア語",
+    "hindi": "ヒンディー語",
+    "other": "その他"
   },
   "credits": {
     "photo-by": "写真：{name}",
@@ -1004,6 +1018,162 @@
       "alt": "杭州のエスカレーター注意板。「小心衣物夹入」の下に「Be careful chothes sandwich」と書かれている",
       "intended": "衣類の巻き込みに注意",
       "misread": "Be careful chothes sandwich"
+    },
+    "burning-waste": {
+      "description": "日本のAirbnbのゴミ箱ラベルが「燃えるゴミ」（可燃ごみ）を「Burning waste（燃えているゴミ）」と直訳している。",
+      "alt": "青いゴミ箱の蓋に「燃えるゴミ」と「Burning waste」のオレンジ色のラベルが貼られている",
+      "intended": "Burnable waste",
+      "misread": "Burning waste"
+    },
+    "lilith-upside-down": {
+      "description": "1926年マクミラン社刊ジョージ・スターリング『リリス』44ページで、ト書きの1行まるごとが上下逆さまに印刷されている。",
+      "alt": "1926年刊『リリス』の紙面で、イタリック体のト書き1行が上下逆さまに組まれている",
+      "intended": "正立のト書き",
+      "misread": "逆さの1行"
+    },
+    "five-hyven": {
+      "description": "1919年ウクライナ人民共和国5フリヴニャ紙幣で、キリル文字ГРИВЕНЬのРが抜け「ПЯТЬ ГИВЕНЬ」と印刷されている。",
+      "alt": "左上に「ПЯТЬ ГИВЕНЬ」と誤植された1919年ウクライナ5フリヴニャ紙幣の裏面",
+      "intended": "ПЯТЬ ГРИВЕНЬ",
+      "misread": "ПЯТЬ ГИВЕНЬ"
+    },
+    "never-eleven": {
+      "description": "イギリス・リトルディーンの聖エセルバート教会の時計塔で、11時の位置もXIではなくIXになっており、9時が2つある。",
+      "alt": "9時と11時の位置が両方ともIXになっている教会の黒い時計文字盤",
+      "intended": "IX, X, XI, XII",
+      "misread": "IX, X, IX, XII"
+    },
+    "cell-phone-monopoly": {
+      "description": "広州の携帯電話店が「专卖（専門販売）」を「Cell Phone Monopoly Supermarket（独占スーパー）」と訳し、左右の柱には横倒しのアラビア語と縦積みキリル文字が並ぶ。",
+      "alt": "「Cell Phone Monopoly Supermarket」の看板と、左柱に縦書きアラビア語、右柱に縦書きロシア語が並ぶ店頭",
+      "intended": "携帯電話専門店",
+      "misread": "Cell Phone Monopoly Supermarket"
+    },
+    "cosy-prompt": {
+      "description": "成都・浣花渓公園の看板が「温馨提示：游客请走人行道」を「Cosy Prompt / Visitor Please Sidewalk」と直訳している。",
+      "alt": "「温馨提示：Cosy Prompt」「游客请走人行道 Visitor Please Sidewalk」と書かれた白い公園看板",
+      "intended": "歩道をお歩きください",
+      "misread": "Visitor Please Sidewalk"
+    },
+    "zurich-blindtext": {
+      "description": "チューリッヒ植物園の試作看板に、ドイツ語のユーモラスなダミー文章（「私は小さなダミーテキスト。大きくなったらジョイスの『ユリシーズ』になりたい」）がそのまま印刷されている。",
+      "alt": "植物写真の上にドイツ語のダミーテキスト（Blindtext）が並んだチューリッヒ植物園の解説板",
+      "intended": "植物の解説文",
+      "misread": "Ich bin nur ein kleiner Blindtext"
+    },
+    "clock-0080": {
+      "description": "街頭のデジタル時計が存在しない時刻「00:80」を表示している。",
+      "alt": "夕暮れの街頭で「00:80」と点灯するデジタル時計",
+      "intended": "00:00〜00:59",
+      "misread": "00:80"
+    },
+    "obstreperous-octopus": {
+      "description": "タイの屋台の焼きタコ看板で、octopusが「obstreperous（騒々しくて手に負えない）」になっている。",
+      "alt": "焼きタコの足の写真の上に「obstreperous」と書かれたタイの屋台看板",
+      "intended": "octopus",
+      "misread": "obstreperous"
+    },
+    "pedo-vison": {
+      "description": "札幌の靴店の足裏測定器「ピドビジョン」で、足を意味するラテン語語根ped-とvisionの誤植が重なり「PEDO VISON」になっている。",
+      "alt": "足裏アーチ解説図の上に「PEDO VISON」と書かれた灰色の測定台",
+      "intended": "PEDO VISION（足裏測定器）",
+      "misread": "PEDO VISON"
+    },
+    "hand-with-care": {
+      "description": "ベトナムの壊れ物注意テープ（HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY）でHANDLEのLEが抜け、「HAND WITH CARE」になっている。",
+      "alt": "段ボール箱に貼られた黄色いテープ。「HÀNG DỄ VỠ」と「FRAGILE HAND WITH CARE」とある",
+      "intended": "HANDLE WITH CARE",
+      "misread": "HAND WITH CARE"
+    },
+    "crazy-buger": {
+      "description": "台北のダイナーで、頭上の看板は「Crazy Burger」なのに、すぐ下のカウンターのネオンサインが「Crazy Buger」になっている。",
+      "alt": "入口上に「Crazy Burger」、すぐ下のカウンターにピンクのネオンで「Crazy Buger」とある台北の店",
+      "intended": "Crazy Burger",
+      "misread": "Crazy Buger"
+    },
+    "vending-disinfection": {
+      "description": "国立台湾大学の自販機シールが「本販賣機定期消毒」を「This Vending machine is disinfection.」と訳し、誰かが赤ペンで「has been disinfected」と添削している。",
+      "alt": "「This Vending machine is disinfection.」に赤ペンで「has been」「ed」と添削された自販機シール",
+      "intended": "定期消毒済み",
+      "misread": "is disinfection."
+    },
+    "no-smocking": {
+      "description": "北京・北海公園のブロンズ案内板で、「禁止吸烟（禁煙）」の英語が「NO SMOCKING」と誤記されている。",
+      "alt": "禁煙マークの横に「禁止吸烟」「NO SMOCKING」と記された北海公園の案内板",
+      "intended": "NO SMOKING",
+      "misread": "NO SMOCKING"
+    },
+    "sour-milk": {
+      "description": "中国のヨーグルトパック（生力源 酸牛奶）が「酸牛奶」をそのまま「SOUR MILK（腐った牛乳）」と直訳している。",
+      "alt": "青字で「生力源 酸牛奶」「SOUR MILK」と印刷された白いヨーグルトパック",
+      "intended": "YOGURT",
+      "misread": "SOUR MILK"
+    },
+    "go-straight-on-public": {
+      "description": "福建・邵武バスターミナルのトイレ案内板が「公厕出门直走」を「Go straight on public」と訳している。",
+      "alt": "青白のトイレ案内板に「公厕出门直走」「Go straight on public」とある",
+      "intended": "公衆トイレは直進",
+      "misread": "Go straight on public"
+    },
+    "dizraeli": {
+      "description": "イスラエル・ロドの3言語通り標識（דיזראלי / ديزرائيلي）で、ベンジャミン・ディズレーリの英語綴りが「D'IZRAELI」になっている。",
+      "alt": "ヘブライ語「דיזראלי」、英語「D'IZRAELI」、アラビア語「ديزرائيلي」が並ぶ緑縁の通り標識",
+      "intended": "DISRAELI",
+      "misread": "D'IZRAELI"
+    },
+    "fire-stuck-in-trash": {
+      "description": "日本のゴミ箱の注意書きが「他のゴミに火がついて」を「Fire is stuck in other trash（他のゴミに火が挟まる）」と直訳している。",
+      "alt": "金属製ゴミ箱に「Fire is stuck in other trash, and it has the possibility that a fire is caused.」の黄色シール",
+      "intended": "他のゴミに引火する恐れ",
+      "misread": "Fire is stuck in other trash"
+    },
+    "pedstrians-escort": {
+      "description": "スコットランド・スカイ島の工事看板でPEDESTRIANSのEが抜け、赤信号の脇に「PEDSTRIANS PLEASE WAIT FOR ESCORT」と掲げられている。",
+      "alt": "赤い仮設信号とコーンの横に置かれた黄色い看板に「PEDSTRIANS PLEASE WAIT FOR ESCORT」とある",
+      "intended": "PEDESTRIANS",
+      "misread": "PEDSTRIANS"
+    },
+    "slow-lorrys": {
+      "description": "イギリス最東端の町ローストフトの注意看板で、lorryの複数形が「LORRYS」と誤記されている。",
+      "alt": "トラックが後退する脇の電柱に「SLOW LORRYS TURNING」のオレンジ色看板がある",
+      "intended": "SLOW LORRIES TURNING",
+      "misread": "SLOW LORRYS TURNING"
+    },
+    "himatsubushi-eel": {
+      "description": "スーパーのうなぎ蒲焼売り場で、「ひつまぶし用カット」が「ひまつぶし用カット」になっている。",
+      "alt": "うなぎ蒲焼パックの前に置かれた「ひまつぶし用カット うなぎ蒲焼」の値札",
+      "intended": "ひつまぶし",
+      "misread": "ひまつぶし"
+    },
+    "haehnchen-kocht": {
+      "description": "アヴィニョンの鶏丸焼きポスターがフランス語「POULET ROTI / A PARTIR DE（5.35ユーロから）」を直訳し、ドイツ語「HÄHNCHEN KOCHT / A WEGZUGEHEN（鶏が料理して立ち去る）」と英語「HAS A LEAVE」になった。",
+      "alt": "「POULET ROTI」「COOKED CHICKEN」「HÄHNCHEN KOCHT」と「A PARTIR DE」「HAS A LEAVE」「A WEGZUGEHEN」が並ぶポスター",
+      "intended": "Brathähnchen ab 5,35 €",
+      "misread": "HÄHNCHEN KOCHT / A WEGZUGEHEN"
+    },
+    "camping-set-on-fire": {
+      "description": "モロッコのキャンプ・火気禁止看板（ممنوع التخييم وإضرام النار）が、英語「Camping is prohibited and set on fire（キャンプ禁止・放火される）」、仏語「Le camping est interdit et incendié」と誤訳されている。",
+      "alt": "石壁の看板にアラビア語「ممنوع التخييم وإضرام النار」と英語「Camping is prohibited and set on fire」が並ぶ",
+      "intended": "キャンプ・焚き火禁止",
+      "misread": "prohibited and set on fire"
+    },
+    "keine-eintragung": {
+      "description": "スペイン・ポルト・デ・ソレルの多言語立入禁止看板が「No entry」をドイツ語で「KEINE EINTRAGUNG（登録なし）」と訳している。",
+      "alt": "5言語で立入禁止を示す看板の4行目にドイツ語「KEINE EINTRAGUNG」とある",
+      "intended": "KEIN ZUTRITT",
+      "misread": "KEINE EINTRAGUNG"
+    },
+    "meiyou-jinru": {
+      "description": "バリ島の赤い立入禁止看板が「NO ENTRY / DILARANG MASUK」を繁体字中国語へ逐語訳し、「沒有進入（入っていない）」になっている。",
+      "alt": "赤い鎖に掛かった看板に「NO ENTRY」「DILARANG MASUK」「沒有進入」と書かれている",
+      "intended": "禁止進入",
+      "misread": "沒有進入"
+    },
+    "india-five-rupee": {
+      "description": "1949年インド準備銀行5ルピー紙幣の裏面で、多言語額面欄のヒンディー語（デーヴァナーガリー文字）表記に誤植がある。",
+      "alt": "裏面に多言語の額面欄が並ぶ1949年インド5ルピー紙幣",
+      "intended": "पाँच रुपये",
+      "misread": "ヒンディー語欄の誤植"
     }
   },
   "sponsor": {

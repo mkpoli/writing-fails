@@ -39,7 +39,14 @@
     "german": "Tiếng Đức",
     "italian": "Tiếng Ý",
     "thai": "Tiếng Thái",
-    "georgian": "Tiếng Gruzia"
+    "georgian": "Tiếng Gruzia",
+    "ukrainian": "Tiếng Ukraina",
+    "vietnamese": "Tiếng Việt",
+    "hebrew": "Tiếng Do Thái",
+    "arabic": "Tiếng Ả Rập",
+    "indonesian": "Tiếng Indonesia",
+    "hindi": "Tiếng Hindi",
+    "other": "Khác"
   },
   "search": {
     "placeholder": "Tìm trong bộ sưu tập",
@@ -93,7 +100,14 @@
     "german": "Tiếng Đức",
     "italian": "Tiếng Ý",
     "thai": "TIẾNG THÁI",
-    "georgian": "TIẾNG GRUZIA"
+    "georgian": "TIẾNG GRUZIA",
+    "ukrainian": "TIẾNG UKRAINA",
+    "vietnamese": "TIẾNG VIỆT",
+    "hebrew": "TIẾNG DO THÁI",
+    "arabic": "TIẾNG Ả RẬP",
+    "indonesian": "TIẾNG INDONESIA",
+    "hindi": "TIẾNG HINDI",
+    "other": "KHÁC"
   },
   "credits": {
     "photo-by": "ẢNH: {name}",
@@ -1004,6 +1018,162 @@
       "alt": "Bảng cảnh báo thang cuốn ở Hàng Châu dịch 小心衣物夹入 thành Be careful chothes sandwich",
       "intended": "Cẩn thận kẹt quần áo",
       "misread": "Be careful chothes sandwich"
+    },
+    "burning-waste": {
+      "description": "Nhãn thùng rác tại một Airbnb ở Nhật dịch cụm 燃えるゴミ (“rác đốt được”) theo nghĩa đen thành “Burning waste” (“rác đang cháy”).",
+      "alt": "Nắp thùng rác xanh dán nhãn cam ghi 燃えるゴミ và Burning waste",
+      "intended": "Burnable waste",
+      "misread": "Burning waste"
+    },
+    "lilith-upside-down": {
+      "description": "Ở trang 44 ấn bản bìa cứng năm 1926 tác phẩm Lilith của George Sterling, cả một dòng chỉ dẫn sân khấu bị in lộn ngược.",
+      "alt": "Trang sách in năm 1926 của tác phẩm Lilith có nguyên một dòng chữ nghiêng bị in lộn ngược",
+      "intended": "Dòng chữ xuôi",
+      "misread": "Dòng in ngược"
+    },
+    "five-hyven": {
+      "description": "Tờ tiền 5 hryvnia năm 1919 của Cộng hòa Nhân dân Ukraina bị thiếu chữ Р trong ГРИВЕНЬ, in thành ПЯТЬ ГИВЕНЬ.",
+      "alt": "Mặt sau tờ 5 hryvnia Ukraina năm 1919 in sai ПЯТЬ ГИВЕНЬ ở góc trên bên trái",
+      "intended": "ПЯТЬ ГРИВЕНЬ",
+      "misread": "ПЯТЬ ГИВЕНЬ"
+    },
+    "never-eleven": {
+      "description": "Đồng hồ tháp nhà thờ St. Ethelbert ở Littledean gắn chữ số La Mã IX ở cả vị trí 9 giờ lẫn 11 giờ thay vì IX và XI.",
+      "alt": "Mặt đồng hồ tháp nhà thờ màu đen có hai chữ số IX ở vị trí 9 giờ và 11 giờ",
+      "intended": "IX, X, XI, XII",
+      "misread": "IX, X, IX, XII"
+    },
+    "cell-phone-monopoly": {
+      "description": "Cửa hàng điện thoại ở Quảng Châu dịch 专卖 (“chuyên bán”) thành “Cell Phone Monopoly Supermarket”, hai bên cột còn có chữ Ả Rập xoay dọc và chữ Nga xếp chồng từng ký tự.",
+      "alt": "Mặt tiền cửa hàng ghi Cell Phone Monopoly Supermarket cùng hai cột chữ Ả Rập và chữ Nga viết dọc",
+      "intended": "Cửa hàng chuyên điện thoại",
+      "misread": "Cell Phone Monopoly Supermarket"
+    },
+    "cosy-prompt": {
+      "description": "Biển công viên Hoán Hoa Khê dịch 温馨提示：游客请走人行道 thành “Cosy Prompt / Visitor Please Sidewalk”.",
+      "alt": "Biển công viên màu trắng ghi 温馨提示：Cosy Prompt và 游客请走人行道 Visitor Please Sidewalk",
+      "intended": "Vui lòng đi trên vỉa hè",
+      "misread": "Visitor Please Sidewalk"
+    },
+    "zurich-blindtext": {
+      "description": "Tấm bảng thử nghiệm ở Vườn thực vật Zurich in nguyên văn đoạn chữ mẫu hài hước tiếng Đức (“Tôi chỉ là đoạn chữ mẫu nhỏ, lớn lên muốn thành Ulysses của James Joyce”).",
+      "alt": "Bảng thông tin ở Vườn thực vật Zurich in chữ mẫu tiếng Đức Blindtext phía trên ảnh hoa",
+      "intended": "Mô tả thực vật",
+      "misread": "Ich bin nur ein kleiner Blindtext"
+    },
+    "clock-0080": {
+      "description": "Đồng hồ điện tử ngoài phố hiển thị khung giờ bất khả thi 00:80.",
+      "alt": "Đồng hồ điện tử phát sáng trên phố hiển thị 00:80 lúc chạng vạng",
+      "intended": "00:00–00:59",
+      "misread": "00:80"
+    },
+    "obstreperous-octopus": {
+      "description": "Biển quầy bạch tuộc nướng ở Thái Lan thay chữ “octopus” thành “obstreperous” (“ồn ào, khó bảo”).",
+      "alt": "Biển quầy đồ ăn in hình xúc tu bạch tuộc nướng kèm chữ obstreperous",
+      "intended": "octopus",
+      "misread": "obstreperous"
+    },
+    "pedo-vison": {
+      "description": "Máy đo vòm bàn chân (ピドビジョン) ở tiệm giày Sapporo ghép gốc từ Latin ped- (“bàn chân”) với lỗi chính tả từ vision thành “PEDO VISON”.",
+      "alt": "Tấm đo bàn chân màu xám in chữ PEDO VISON phía trên hình minh họa vòm chân",
+      "intended": "PEDO VISION (máy đo chân)",
+      "misread": "PEDO VISON"
+    },
+    "hand-with-care": {
+      "description": "Băng dính hàng dễ vỡ của Việt Nam (HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY) rơi mất -LE trong HANDLE, in thành “HAND WITH CARE”.",
+      "alt": "Băng dính vàng dán trên thùng các-tông ghi HÀNG DỄ VỠ và FRAGILE HAND WITH CARE",
+      "intended": "HANDLE WITH CARE",
+      "misread": "HAND WITH CARE"
+    },
+    "crazy-buger": {
+      "description": "Quán ăn ở Đài Bắc ghi “Crazy Burger” trên biển chính nhưng đèn neon ngay quầy phía dưới lại viết “Crazy Buger”.",
+      "alt": "Quán ăn Đài Bắc có biển Crazy Burger phía trên và đèn neon Crazy Buger ngay quầy gỗ bên dưới",
+      "intended": "Crazy Burger",
+      "misread": "Crazy Buger"
+    },
+    "vending-disinfection": {
+      "description": "Nhãn máy bán hàng tự động tại Đại học Quốc lập Đài Loan dịch 本販賣機定期消毒 thành “This Vending machine is disinfection.” và bị người qua đường dùng bút đỏ sửa thành “has been disinfected”.",
+      "alt": "Nhãn máy bán hàng ghi This Vending machine is disinfection. được sửa bằng bút đỏ thành has been disinfected",
+      "intended": "Khử khuẩn định kỳ",
+      "misread": "is disinfection."
+    },
+    "no-smocking": {
+      "description": "Biển đồng ở công viên Bắc Hải (Bắc Kinh) viết sai 禁止吸烟 (“cấm hút thuốc”) thành “NO SMOCKING”.",
+      "alt": "Biển đồng công viên có biểu tượng cấm hút thuốc kèm chữ 禁止吸烟 và NO SMOCKING",
+      "intended": "NO SMOKING",
+      "misread": "NO SMOCKING"
+    },
+    "sour-milk": {
+      "description": "Hộp sữa chua Trung Quốc (生力源 酸牛奶) dịch thẳng 酸牛奶 (“sữa chua”) sang tiếng Anh thành “SOUR MILK” (“sữa bị chua/hỏng”).",
+      "alt": "Hộp sữa chua trắng in chữ xanh 生力源 酸牛奶 và SOUR MILK",
+      "intended": "YOGURT",
+      "misread": "SOUR MILK"
+    },
+    "go-straight-on-public": {
+      "description": "Biển chỉ dẫn nhà vệ sinh ở bến xe Thiệu Vũ rút gọn 公厕出门直走 thành “Go straight on public”.",
+      "alt": "Biển WC xanh trắng ghi 公厕出门直走 và Go straight on public",
+      "intended": "Đi thẳng tới nhà vệ sinh công cộng",
+      "misread": "Go straight on public"
+    },
+    "dizraeli": {
+      "description": "Biển tên đường ba ngôn ngữ ở Lod (דיזראלי / ديزرائيلي) viết sai họ Benjamin Disraeli trong tiếng Anh thành “D'IZRAELI”.",
+      "alt": "Biển tên đường viền xanh ở Lod ghi דיזראלי, D'IZRAELI và ديزرائيلي",
+      "intended": "DISRAELI",
+      "misread": "D'IZRAELI"
+    },
+    "fire-stuck-in-trash": {
+      "description": "Cảnh báo trên thùng rác ở Nhật dịch 他のゴミに火がついて (“rác khác bắt lửa”) theo nghĩa đen thành “Fire is stuck in other trash”.",
+      "alt": "Thùng rác kim loại dán nhãn vàng ghi Fire is stuck in other trash, and it has the possibility that a fire is caused.",
+      "intended": "Rác khác có thể bắt lửa",
+      "misread": "Fire is stuck in other trash"
+    },
+    "pedstrians-escort": {
+      "description": "Biển công trình đường bộ ở đảo Skye rơi mất chữ E trong PEDESTRIANS, viết “PEDSTRIANS PLEASE WAIT FOR ESCORT” ngay cạnh đèn đỏ.",
+      "alt": "Biển vàng bên đường ghi PEDSTRIANS PLEASE WAIT FOR ESCORT cạnh cọc tiêu và đèn đỏ",
+      "intended": "PEDESTRIANS",
+      "misread": "PEDSTRIANS"
+    },
+    "slow-lorrys": {
+      "description": "Biển cảnh báo ở Lowestoft viết sai dạng số nhiều của lorry thành “LORRYS”.",
+      "alt": "Biển cam ghi SLOW LORRYS TURNING trên cột gỗ cạnh chiếc xe tải đang lùi",
+      "intended": "SLOW LORRIES TURNING",
+      "misread": "SLOW LORRYS TURNING"
+    },
+    "himatsubushi-eel": {
+      "description": "Bảng giá lươn nướng ở siêu thị Nhật viết nhầm ひつまぶし (món cơm lươn hitsumabushi) thành ひまつぶし (“giết thời gian”).",
+      "alt": "Bảng giá lươn nướng siêu thị ghi ひまつぶし用カット うなぎ蒲焼",
+      "intended": "ひつまぶし",
+      "misread": "ひまつぶし"
+    },
+    "haehnchen-kocht": {
+      "description": "Áp phích gà quay ở Avignon dịch cụm tiếng Pháp “POULET ROTI / A PARTIR DE” (“từ 5,35 €”) theo nghĩa động từ partir (“rời đi”) thành tiếng Đức “HÄHNCHEN KOCHT / A WEGZUGEHEN” và tiếng Anh “HAS A LEAVE”.",
+      "alt": "Áp phích gà quay ghi POULET ROTI, COOKED CHICKEN, HÄHNCHEN KOCHT và A PARTIR DE, HAS A LEAVE, A WEGZUGEHEN",
+      "intended": "Brathähnchen ab 5,35 €",
+      "misread": "HÄHNCHEN KOCHT / A WEGZUGEHEN"
+    },
+    "camping-set-on-fire": {
+      "description": "Biển cấm cắm trại và đốt lửa ở Maroc (ممنوع التخييم وإضرام النار) dịch sang tiếng Anh thành “Camping is prohibited and set on fire” và tiếng Pháp thành “Le camping est interdit et incendié”.",
+      "alt": "Biển trên tường đá ghi ممنوع التخييم وإضرام النار phía trên Camping is prohibited and set on fire",
+      "intended": "Cấm cắm trại và đốt lửa",
+      "misread": "prohibited and set on fire"
+    },
+    "keine-eintragung": {
+      "description": "Biển cấm vào đa ngôn ngữ ở Port de Sóller dịch “No entry” sang tiếng Đức thành “KEINE EINTRAGUNG” (“không đăng ký”).",
+      "alt": "Biển cấm năm ngôn ngữ có dòng tiếng Đức ghi KEINE EINTRAGUNG",
+      "intended": "KEIN ZUTRITT",
+      "misread": "KEINE EINTRAGUNG"
+    },
+    "meiyou-jinru": {
+      "description": "Biển cấm vào ở Bali dịch từng chữ “NO ENTRY / DILARANG MASUK” sang tiếng Trung phồn thể thành 沒有進入 (“không có đi vào”).",
+      "alt": "Biển đỏ treo trên dây xích ghi NO ENTRY, DILARANG MASUK và 沒有進入",
+      "intended": "禁止進入",
+      "misread": "沒有進入"
+    },
+    "india-five-rupee": {
+      "description": "Mặt sau tờ 5 rupee năm 1949 của Ngân hàng Dự trữ Ấn Độ có lỗi chính tả chữ Devanagari ở dòng mệnh giá tiếng Hindi.",
+      "alt": "Mặt sau tờ tiền 5 rupee Ấn Độ năm 1949 với khung mệnh giá đa ngôn ngữ",
+      "intended": "पाँच रुपये",
+      "misread": "Lỗi chính tả dòng tiếng Hindi"
     }
   },
   "sponsor": {
