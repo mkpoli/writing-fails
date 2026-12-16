@@ -3658,5 +3658,205 @@
     "reading": null,
     "keywords": "Chinese English sign 请勿入内 违者罚款 COME IN IS FORBIDEN IN CASE OF PENALTY translation",
     "number": 183
+  },
+  {
+    "id": "sanzi-what",
+    "type": "label",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "what",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/sanzi-what.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "reading": null,
+    "keywords": "Chinese English label 撒子 馓子 what fried dough twists translation",
+    "number": 184
+  },
+  {
+    "id": "a-bit-dangerous",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "A bit dangerous",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/a-bit-dangerous.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 有电危险 有点危险 A bit dangerous high voltage translation",
+    "number": 185
+  },
+  {
+    "id": "opening-of-60",
+    "type": "notice",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "THE OPENING OF 60 DO NOT EAT",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/opening-of-60.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55873"
+    },
+    "reading": null,
+    "keywords": "Chinese English notice 未开口的花甲请勿食 THE OPENING OF 60 DO NOT EAT clams translation",
+    "number": 186
+  },
+  {
+    "id": "destroy-yantai",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Destroy Yantai",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/destroy-yantai.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55895"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55895"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 灭烟台 Destroy Yantai ashtray cigarette stand translation",
+    "number": 187
+  },
+  {
+    "id": "bibi-who-is-high",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Bibi who is high",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/bibi-who-is-high.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55895"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55895"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 比比谁高 Bibi who is high height chart translation",
+    "number": 188
+  },
+  {
+    "id": "tissue-into-lou",
+    "type": "notice",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Tissue please into Lou",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/tissue-into-lou.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55911"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55911"
+    },
+    "reading": null,
+    "keywords": "Chinese English notice 纸巾请入篓 Tissue please into Lou Wanda Plaza Hefei translation",
+    "number": 189
+  },
+  {
+    "id": "between-the-pee",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Between the pee",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/between-the-pee.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55911"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55911"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 小便间 Between the pee urinal room restroom translation",
+    "number": 190
+  },
+  {
+    "id": "dont-juyige",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Don't JuYiGe",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/dont-juyige.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 别居一阁 Don't JuYiGe pavilion translation",
+    "number": 191
+  },
+  {
+    "id": "xiaoxin-jiao-slip",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "xiao xin jiao Slip",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/xiaoxin-jiao-slip.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 小心脚滑 xiao xin jiao Slip slippery translation",
+    "number": 192
+  },
+  {
+    "id": "books-i-guess",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Books I guess",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/books-i-guess.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=55927"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 书吧 Books I guess book bar cafe translation",
+    "number": 193
   }
 ]

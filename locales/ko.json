@@ -1230,6 +1230,66 @@
       "alt": "철책에 걸린 흰 표지판에 '请勿入内 COME IN IS FORBIDEN'과 '违者罚款 IN CASE OF PENALTY'가 적힌 모습",
       "intended": "출입 금지·위반 시 벌금",
       "misread": "COME IN IS FORBIDEN"
+    },
+    "sanzi-what": {
+      "description": "튀김 과자 '馓子'를 '撒子'로 잘못 적자 방언에서 '뭐?'를 뜻하는 '撒子(啥子)'로 번역되어 음식 이름표가 'what'이 되었다.",
+      "alt": "튀김 과자 앞 이름표에 '撒子'와 'what'이라고 적힌 모습",
+      "intended": "튀김 과자(산쯔)",
+      "misread": "what"
+    },
+    "a-bit-dangerous": {
+      "description": "고압 전기 경고판이 '有电危险'(감전 위험)의 '有电'을 발음이 비슷한 '有点'(조금)으로 오인해 'A bit dangerous'(조금 위험함)가 되었다.",
+      "alt": "빨간 감전 경고판에 '有电危险'와 'A bit dangerous'가 적힌 모습",
+      "intended": "감전 위험",
+      "misread": "A bit dangerous"
+    },
+    "opening-of-60": {
+      "description": "해산물 식당 안내문이 '未开口的花甲请勿食'(입 안 벌린 바지락은 먹지 마세요)의 '花甲'을 환갑(60세)으로 번역해 'THE OPENING OF 60 DO NOT EAT'이 되었다.",
+      "alt": "검은 벽 안내판에 '未开口的花甲请勿食'과 'THE OPENING OF 60 DO NOT EAT'이 적힌 모습",
+      "intended": "입 안 벌린 조개 섭취 금지",
+      "misread": "THE OPENING OF 60 DO NOT EAT"
+    },
+    "destroy-yantai": {
+      "description": "담배 끄는 재떨이의 '灭烟台'(담배 끄는 곳)를 '灭'(파괴하다)+'烟台'(옌타이시)로 잘못 끊어 'Destroy Yantai'(옌타이를 파괴하라)가 되었다.",
+      "alt": "나무 무늬 재떨이에 '灭烟台'와 'Destroy Yantai'가 적힌 모습",
+      "intended": "담배 끄는 곳",
+      "misread": "Destroy Yantai"
+    },
+    "bibi-who-is-high": {
+      "description": "키 재기 판이 '比比谁高'(누가 더 큰지 겨뤄 보자)를 병음과 직역으로 섞어 'Bibi who is high'로 옮겼다.",
+      "alt": "나무 판에 '比比谁高'와 'Bibi who is high'가 적힌 모습",
+      "intended": "누가 더 큰지 겨루기",
+      "misread": "Bibi who is high"
+    },
+    "tissue-into-lou": {
+      "description": "허페이 완다 플라자 화장실 안내판이 '纸巾请入篓'(휴지는 휴지통에)의 '篓'를 병음 'Lou'로 남겨 'Tissue please into Lou'가 되었다.",
+      "alt": "검은 화장실 안내판에 '纸巾请入篓'와 'Tissue please into Lou'가 적힌 모습",
+      "intended": "휴지는 휴지통에",
+      "misread": "Tissue please into Lou"
+    },
+    "between-the-pee": {
+      "description": "화장실 문패가 '小便间'(소변기실)의 '间'(방)을 'between'(사이)으로 직역해 'Between the pee'가 되었다.",
+      "alt": "갈색 문패에 '小便间'과 'Between the pee'가 적힌 모습",
+      "intended": "소변기실",
+      "misread": "Between the pee"
+    },
+    "dont-juyige": {
+      "description": "정자 현판 '别居一阁'('别具一格'의 말장난)에서 '别'(색다른)을 금지 표현 'Don't'로 오역해 'Don't JuYiGe'가 되었다.",
+      "alt": "나무 현판에 '别居一阁'과 'Don't JuYiGe'가 새겨진 모습",
+      "intended": "별거일각",
+      "misread": "Don't JuYiGe"
+    },
+    "xiaoxin-jiao-slip": {
+      "description": "산책로 주의 표지판이 '小心脚滑'(발 미끄럼 주의)의 앞 세 글자를 병음 그대로 두고 '滑'만 번역해 'xiao xin jiao Slip'이 되었다.",
+      "alt": "빨간 주의 표지판에 '小心脚滑'과 'xiao xin jiao Slip'이 적힌 모습",
+      "intended": "미끄럼 주의",
+      "misread": "xiao xin jiao Slip"
+    },
+    "books-i-guess": {
+      "description": "북카페 간판이 '书吧'(북바)의 '吧'(바)를 추측 어기사 '吧'(~일걸)로 해석해 'Books I guess'(아마도 책)가 되었다.",
+      "alt": "파란 실내 간판에 '书吧'와 'Books I guess'가 적힌 모습",
+      "intended": "북바",
+      "misread": "Books I guess"
     }
   },
   "sponsor": {

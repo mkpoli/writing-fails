@@ -1467,5 +1467,78 @@
       "text": "违者罚款",
       "lang": "zh-Hans"
     }
+  ],
+  "a-bit-dangerous": [
+    {
+      "text": "有电危险",
+      "lang": "zh-Hans"
+    }
+  ],
+  "opening-of-60": [
+    {
+      "text": "未开口的花甲请勿食",
+      "lang": "zh-Hans"
+    }
+  ],
+  "destroy-yantai": [
+    {
+      "text": "灭烟",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "灭",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "烟台",
+      "lang": "zh-Hans"
+    }
+  ],
+  "bibi-who-is-high": [
+    {
+      "text": "比比谁高",
+      "lang": "zh-Hans"
+    }
+  ],
+  "tissue-into-lou": [
+    {
+      "text": "纸巾请入篓",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "篓",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "between-the-pee": [
+    {
+      "text": "小便间",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "间",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "dont-juyige": [
+    {
+      "text": "别居一阁",
+      "lang": "zh-Hans"
+    }
+  ],
+  "xiaoxin-jiao-slip": [
+    {
+      "text": "小心脚滑",
+      "lang": "zh-Hans"
+    }
+  ],
+  "books-i-guess": [
+    {
+      "text": "书吧",
+      "lang": "zh-Hans"
+    }
   ]
 }
