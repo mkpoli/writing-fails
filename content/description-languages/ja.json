@@ -1408,5 +1408,97 @@
       "lang": "zh-Hans",
       "occurrence": 1
     }
+  ],
+  "five-hyven": [
+    {
+      "text": "ГРИВЕНЬ",
+      "lang": "uk"
+    },
+    {
+      "text": "Р",
+      "lang": "uk",
+      "occurrence": 1
+    },
+    {
+      "text": "ПЯТЬ ГИВЕНЬ",
+      "lang": "uk"
+    }
+  ],
+  "cell-phone-monopoly": [
+    {
+      "text": "专卖",
+      "lang": "zh-Hans"
+    }
+  ],
+  "cosy-prompt": [
+    {
+      "text": "温馨提示：游客请走人行道",
+      "lang": "zh-Hans"
+    }
+  ],
+  "hand-with-care": [
+    {
+      "text": "HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY",
+      "lang": "vi"
+    }
+  ],
+  "vending-disinfection": [
+    {
+      "text": "本販賣機定期消毒",
+      "lang": "zh-Hant"
+    }
+  ],
+  "no-smocking": [
+    {
+      "text": "禁止吸烟",
+      "lang": "zh-Hans"
+    }
+  ],
+  "sour-milk": [
+    {
+      "text": "生力源 酸牛奶",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "酸牛奶",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    }
+  ],
+  "go-straight-on-public": [
+    {
+      "text": "公厕出门直走",
+      "lang": "zh-Hans"
+    }
+  ],
+  "dizraeli": [
+    {
+      "text": "דיזראלי",
+      "lang": "he"
+    },
+    {
+      "text": "ديزرائيلي",
+      "lang": "ar"
+    }
+  ],
+  "camping-set-on-fire": [
+    {
+      "text": "ممنوع التخييم وإضرام النار",
+      "lang": "ar"
+    },
+    {
+      "text": "Le camping est interdit et incendié",
+      "lang": "fr"
+    }
+  ],
+  "meiyou-jinru": [
+    {
+      "text": "DILARANG MASUK",
+      "lang": "id"
+    },
+    {
+      "text": "沒有進入",
+      "lang": "zh-Hant"
+    }
   ]
 }

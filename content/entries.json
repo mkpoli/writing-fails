@@ -2958,5 +2958,525 @@
     "reading": null,
     "keywords": "Chinese English escalator notice 小心衣物夹入 Be careful chothes sandwich Hangzhou Chinglish translation",
     "number": 148
+  },
+  {
+    "id": "burning-waste",
+    "type": "label",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Burning waste",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/burning-waste.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:%22Burning_waste%22_%E7%87%83%E3%81%88%E3%82%8B%E3%82%B4%E3%83%9F_at_Japan_Airbnb.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SYCED VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:%22Burning_waste%22_%E7%87%83%E3%81%88%E3%82%8B%E3%82%B4%E3%83%9F_at_Japan_Airbnb.jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese English label 燃えるゴミ Burning waste burnable trash Airbnb translation",
+    "number": 149
+  },
+  {
+    "id": "lilith-upside-down",
+    "type": "text",
+    "language": "english",
+    "kind": "flipped",
+    "title": "Lilith (1926)",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/lilith-upside-down.png",
+      "href": "https://commons.wikimedia.org/wiki/File:1926_Lilith_page_44_upside-down_dialog.png"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "VINCEEMERY VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:1926_Lilith_page_44_upside-down_dialog.png"
+    },
+    "reading": null,
+    "keywords": "English book 1926 Lilith George Sterling Macmillan upside down stage direction flipped",
+    "number": 150
+  },
+  {
+    "id": "five-hyven",
+    "type": "text",
+    "language": "ukrainian",
+    "kind": "typo",
+    "title": "ПЯТЬ ГИВЕНЬ",
+    "titleLang": "uk",
+    "image": {
+      "src": "assets/five-hyven.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:5_%D0%B3%D1%80%D0%B8%D0%B2%D0%B5%D0%BD%D1%8C_1919_%D0%93%D0%98%D0%92%D0%95%D0%9D%D0%AC.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SLIDER ONE VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:5_%D0%B3%D1%80%D0%B8%D0%B2%D0%B5%D0%BD%D1%8C_1919_%D0%93%D0%98%D0%92%D0%95%D0%9D%D0%AC.jpg"
+    },
+    "reading": null,
+    "keywords": "Ukrainian banknote 1919 ПЯТЬ ГИВЕНЬ ГРИВЕНЬ 5 hryvnia Cyrillic missing Р typo",
+    "number": 151
+  },
+  {
+    "id": "never-eleven",
+    "type": "sign",
+    "language": "english",
+    "kind": "typo",
+    "title": "IX, X, IX, XII",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/never-eleven.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:A_place_where_it%27s_never_11_o%27clock_-_geograph.org.uk_-_741326.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "PAULINE ECCLES VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:A_place_where_it%27s_never_11_o%27clock_-_geograph.org.uk_-_741326.jpg"
+    },
+    "reading": null,
+    "keywords": "English church clock Littledean St Ethelbert Roman numerals IX XI eleven typo",
+    "number": 152
+  },
+  {
+    "id": "cell-phone-monopoly",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Cell Phone Monopoly Supermarket",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/cell-phone-monopoly.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Cell_Phone_Monopoly_Supermarket,_Canton_(2898635476).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "CORY DOCTOROW VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Cell_Phone_Monopoly_Supermarket,_Canton_(2898635476).jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English Arabic Russian sign 手机专卖 Cell Phone Monopoly Supermarket Guangzhou vertical translation",
+    "number": 153
+  },
+  {
+    "id": "cosy-prompt",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Cosy Prompt",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/cosy-prompt.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_-_Cosy_Prompt_-_Visitor_please_Sidewalk_-_Huanhuaxi_Park_(1615445533).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "ALPHA VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_-_Cosy_Prompt_-_Visitor_please_Sidewalk_-_Huanhuaxi_Park_(1615445533).jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 温馨提示 游客请走人行道 Cosy Prompt Visitor Please Sidewalk Huanhuaxi Park translation",
+    "number": 154
+  },
+  {
+    "id": "zurich-blindtext",
+    "type": "board",
+    "language": "german",
+    "kind": "wording",
+    "title": "Ich bin nur ein kleiner Blindtext",
+    "titleLang": "de",
+    "image": {
+      "src": "assets/zurich-blindtext.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_der_Universit%C3%A4t_Z%C3%BCrich_2011-10-24_14-50-46.JPG"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "ROLAND ZH VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Botanischer_Garten_der_Universit%C3%A4t_Z%C3%BCrich_2011-10-24_14-50-46.JPG"
+    },
+    "reading": null,
+    "keywords": "German Zurich Botanical Garden Blindtext dummy text lorem ipsum Ulysses wording",
+    "number": 155
+  },
+  {
+    "id": "clock-0080",
+    "type": "sign",
+    "language": "other",
+    "kind": "typo",
+    "title": "00:80",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/clock-0080.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:00h80min!.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "TUVÁLKIN VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:00h80min!.jpg"
+    },
+    "reading": null,
+    "keywords": "digital street clock 00:80 00h80min digits typo",
+    "number": 156
+  },
+  {
+    "id": "obstreperous-octopus",
+    "type": "banner",
+    "language": "thai",
+    "kind": "typo",
+    "title": "obstreperous",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/obstreperous-octopus.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish_Thailand_Octopus_Obstreperous.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SGROEY VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish_Thailand_Octopus_Obstreperous.jpg"
+    },
+    "reading": null,
+    "keywords": "Thai English banner grilled octopus obstreperous street food typo",
+    "number": 157
+  },
+  {
+    "id": "pedo-vison",
+    "type": "board",
+    "language": "japanese",
+    "kind": "wording",
+    "title": "PEDO VISON",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/pedo-vison.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Example_of_Engrish_in_shoe_store_in_Sapporo_(pedo_vision).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SGROEY VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Example_of_Engrish_in_shoe_store_in_Sapporo_(pedo_vision).jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese English shoe store Sapporo ピドビジョン PEDO VISON foot arch scanner wording",
+    "number": 158
+  },
+  {
+    "id": "hand-with-care",
+    "type": "packaging",
+    "language": "vietnamese",
+    "kind": "typo",
+    "title": "HAND WITH CARE",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/hand-with-care.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:NewOne_-_b%C4%83ng_d%C3%ADnh_h%C3%A0ng_d%E1%BB%85_v%E1%BB%A1_-_printed_fragile_adhesive_tape_03.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "NEWONE VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:NewOne_-_b%C4%83ng_d%C3%ADnh_h%C3%A0ng_d%E1%BB%85_v%E1%BB%A1_-_printed_fragile_adhesive_tape_03.jpg"
+    },
+    "reading": null,
+    "keywords": "Vietnamese English tape HÀNG DỄ VỠ VUI LÒNG NHẸ TAY HAND WITH CARE fragile typo",
+    "number": 159
+  },
+  {
+    "id": "crazy-buger",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "typo",
+    "title": "Crazy Buger",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/crazy-buger.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Crazy_Burger_(Buger),_Taipei,_2023_(01).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "BAHNFREND VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Crazy_Burger_(Buger),_Taipei,_2023_(01).jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English Taipei diner Crazy Burger Crazy Buger neon sign typo",
+    "number": 160
+  },
+  {
+    "id": "vending-disinfection",
+    "type": "notice",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "This Vending machine is disinfection.",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/vending-disinfection.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Corrected_Vending_Machine_Engrish_at_NTU_CLD.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "BATTLESNAKE1 VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Corrected_Vending_Machine_Engrish_at_NTU_CLD.jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English Japanese NTU 本販賣機定期消毒 This Vending machine is disinfection disinfected translation",
+    "number": 161
+  },
+  {
+    "id": "no-smocking",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "typo",
+    "title": "NO SMOCKING",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/no-smocking.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_signs_at_Beihai_Park.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "DANIEL CASE VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish_signs_at_Beihai_Park.jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English Beihai Park 禁止吸烟 NO SMOCKING smoking typo",
+    "number": 162
+  },
+  {
+    "id": "sour-milk",
+    "type": "packaging",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "SOUR MILK",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/sour-milk.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:A_yogurt_that_has_chinglish_name_sour_milk.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "RII'JEG'FKEP'C VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:A_yogurt_that_has_chinglish_name_sour_milk.jpg"
+    },
+    "reading": null,
+    "keywords": "Chinese English packaging 生力源 酸牛奶 yogurt SOUR MILK translation",
+    "number": 163
+  },
+  {
+    "id": "go-straight-on-public",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Go straight on public",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/go-straight-on-public.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish-GoStraightOnPublic.JPG"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "PANSHIBO VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Chinglish-GoStraightOnPublic.JPG"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 公厕出门直走 Go straight on public WC bus station translation",
+    "number": 164
+  },
+  {
+    "id": "dizraeli",
+    "type": "sign",
+    "language": "hebrew",
+    "kind": "typo",
+    "title": "D'IZRAELI",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/dizraeli.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:D%27Izraeli_street_sign_in_Lod.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "DGTAL VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:D%27Izraeli_street_sign_in_Lod.jpg"
+    },
+    "reading": null,
+    "keywords": "Hebrew English Arabic street sign Lod דיזראלי ديزرائيلي Disraeli D'IZRAELI typo",
+    "number": 165
+  },
+  {
+    "id": "fire-stuck-in-trash",
+    "type": "notice",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Fire is stuck in other trash",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/fire-stuck-in-trash.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish-_Trash_Can_(3355437115).jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "TOMER GABEL VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Engrish-_Trash_Can_(3355437115).jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese English trash bin 他のゴミに火がついて Fire is stuck in other trash translation",
+    "number": 166
+  },
+  {
+    "id": "pedstrians-escort",
+    "type": "sign",
+    "language": "english",
+    "kind": "typo",
+    "title": "PEDSTRIANS PLEASE WAIT FOR ESCORT",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/pedstrians-escort.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Red_light_and_escort_services_-_geograph.org.uk_-_635316.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "JOHN ALLAN VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Red_light_and_escort_services_-_geograph.org.uk_-_635316.jpg"
+    },
+    "reading": null,
+    "keywords": "English Scottish roadworks sign PEDSTRIANS pedestrians escort red light typo",
+    "number": 167
+  },
+  {
+    "id": "slow-lorrys",
+    "type": "sign",
+    "language": "english",
+    "kind": "typo",
+    "title": "SLOW LORRYS TURNING",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/slow-lorrys.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Lowestoft,_Britain%27s_easternmost_spelling_mistake_-_geograph.org.uk_-_1602700.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "CHRIS DOWNER VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Lowestoft,_Britain%27s_easternmost_spelling_mistake_-_geograph.org.uk_-_1602700.jpg"
+    },
+    "reading": null,
+    "keywords": "English Lowestoft road sign SLOW LORRYS TURNING lorries typo",
+    "number": 168
+  },
+  {
+    "id": "himatsubushi-eel",
+    "type": "label",
+    "language": "japanese",
+    "kind": "typo",
+    "title": "ひまつぶし用カット",
+    "titleLang": "ja",
+    "image": {
+      "src": "assets/himatsubushi-eel.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Himatsubushi.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "RYOSUKE HOSOI VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Himatsubushi.jpg"
+    },
+    "reading": null,
+    "keywords": "Japanese supermarket label ひまつぶし ひつまぶし うなぎ蒲焼 broiled eel typo",
+    "number": 169
+  },
+  {
+    "id": "haehnchen-kocht",
+    "type": "poster",
+    "language": "french",
+    "kind": "translation",
+    "title": "HÄHNCHEN KOCHT",
+    "titleLang": "de",
+    "image": {
+      "src": "assets/haehnchen-kocht.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:H%C3%A4hnchen_kocht_%C3%A0_wegzugehen.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "SARANG VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:H%C3%A4hnchen_kocht_%C3%A0_wegzugehen.jpg"
+    },
+    "reading": null,
+    "keywords": "French English German poster POULET ROTI HÄHNCHEN KOCHT A PARTIR DE HAS A LEAVE A WEGZUGEHEN Avignon translation",
+    "number": 170
+  },
+  {
+    "id": "camping-set-on-fire",
+    "type": "sign",
+    "language": "arabic",
+    "kind": "translation",
+    "title": "Camping is prohibited and set on fire",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/camping-set-on-fire.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:No_fires_in_Morocco.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "HAMELTION VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:No_fires_in_Morocco.jpg"
+    },
+    "reading": null,
+    "keywords": "Arabic English French sign Morocco ممنوع التخييم وإضرام النار Camping is prohibited and set on fire translation",
+    "number": 171
+  },
+  {
+    "id": "keine-eintragung",
+    "type": "sign",
+    "language": "spanish",
+    "kind": "translation",
+    "title": "KEINE EINTRAGUNG",
+    "titleLang": "de",
+    "image": {
+      "src": "assets/keine-eintragung.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Keine_Eintragung,_Port_de_S%C3%B3ller.jpeg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "AISANO VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Keine_Eintragung,_Port_de_S%C3%B3ller.jpeg"
+    },
+    "reading": null,
+    "keywords": "Spanish Catalan French German English sign PROHIBIDO EL PASO KEINE EINTRAGUNG Port de Sóller translation",
+    "number": 172
+  },
+  {
+    "id": "meiyou-jinru",
+    "type": "sign",
+    "language": "indonesian",
+    "kind": "translation",
+    "title": "沒有進入",
+    "titleLang": "zh-Hant",
+    "image": {
+      "src": "assets/meiyou-jinru.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:Machine_translation_in_Bali.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "YEJIANFEI VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:Machine_translation_in_Bali.jpg"
+    },
+    "reading": null,
+    "keywords": "Indonesian English Chinese sign Bali NO ENTRY DILARANG MASUK 沒有進入 translation",
+    "number": 173
+  },
+  {
+    "id": "india-five-rupee",
+    "type": "text",
+    "language": "hindi",
+    "kind": "typo",
+    "title": "Five Rupees (1949)",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/india-five-rupee.jpg",
+      "href": "https://commons.wikimedia.org/wiki/File:India,_5_rupee_note,_1949,_reverse.jpg"
+    },
+    "credit": {
+      "role": "photo",
+      "label": "YANN VIA COMMONS",
+      "href": "https://commons.wikimedia.org/wiki/File:India,_5_rupee_note,_1949,_reverse.jpg"
+    },
+    "reading": null,
+    "keywords": "Hindi Indian 5 rupee banknote 1949 Reserve Bank of India spelling error typo",
+    "number": 174
   }
 ]

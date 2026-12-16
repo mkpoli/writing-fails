@@ -1335,5 +1335,104 @@
       "lang": "zh-Hans",
       "occurrence": 1
     }
+  ],
+  "burning-waste": [
+    {
+      "text": "燃えるゴミ",
+      "lang": "ja"
+    }
+  ],
+  "five-hyven": [
+    {
+      "text": "Р",
+      "lang": "uk",
+      "occurrence": 0
+    },
+    {
+      "text": "ГРИВЕНЬ",
+      "lang": "uk"
+    },
+    {
+      "text": "ПЯТЬ ГИВЕНЬ",
+      "lang": "uk"
+    }
+  ],
+  "cell-phone-monopoly": [
+    {
+      "text": "专卖",
+      "lang": "zh-Hans"
+    }
+  ],
+  "cosy-prompt": [
+    {
+      "text": "温馨提示：游客请走人行道",
+      "lang": "zh-Hans"
+    }
+  ],
+  "pedo-vison": [
+    {
+      "text": "ピドビジョン",
+      "lang": "ja"
+    }
+  ],
+  "hand-with-care": [
+    {
+      "text": "HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY",
+      "lang": "vi"
+    }
+  ],
+  "no-smocking": [
+    {
+      "text": "禁止吸烟",
+      "lang": "zh-Hans"
+    }
+  ],
+  "go-straight-on-public": [
+    {
+      "text": "公厕出门直走",
+      "lang": "zh-Hans"
+    }
+  ],
+  "dizraeli": [
+    {
+      "text": "דיזראלי",
+      "lang": "he"
+    },
+    {
+      "text": "ديزرائيلي",
+      "lang": "ar"
+    }
+  ],
+  "fire-stuck-in-trash": [
+    {
+      "text": "他のゴミに火がついて",
+      "lang": "ja"
+    }
+  ],
+  "himatsubushi-eel": [
+    {
+      "text": "ひつまぶし",
+      "lang": "ja"
+    },
+    {
+      "text": "ひまつぶし",
+      "lang": "ja"
+    }
+  ],
+  "camping-set-on-fire": [
+    {
+      "text": "ممنوع التخييم وإضرام النار",
+      "lang": "ar"
+    },
+    {
+      "text": "Le camping est interdit et incendié",
+      "lang": "fr"
+    }
+  ],
+  "meiyou-jinru": [
+    {
+      "text": "DILARANG MASUK",
+      "lang": "id"
+    }
   ]
 }

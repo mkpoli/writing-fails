@@ -39,7 +39,14 @@
     "german": "德語",
     "italian": "義大利語",
     "thai": "泰語",
-    "georgian": "喬治亞語"
+    "georgian": "喬治亞語",
+    "ukrainian": "烏克蘭語",
+    "vietnamese": "越南語",
+    "hebrew": "希伯來語",
+    "arabic": "阿拉伯語",
+    "indonesian": "印尼語",
+    "hindi": "印地語",
+    "other": "其他"
   },
   "search": {
     "placeholder": "搜尋合集",
@@ -93,7 +100,14 @@
     "german": "德語",
     "italian": "義大利語",
     "thai": "泰語",
-    "georgian": "喬治亞語"
+    "georgian": "喬治亞語",
+    "ukrainian": "烏克蘭語",
+    "vietnamese": "越南語",
+    "hebrew": "希伯來語",
+    "arabic": "阿拉伯語",
+    "indonesian": "印尼語",
+    "hindi": "印地語",
+    "other": "其他"
   },
   "credits": {
     "photo-by": "圖片：{name}",
@@ -1004,6 +1018,162 @@
       "alt": "杭州商場電扶梯警示牌，「小心衣物夹入」下方譯為Be careful chothes sandwich",
       "intended": "小心衣物夾入",
       "misread": "Be careful chothes sandwich"
+    },
+    "burning-waste": {
+      "description": "日本民宿的垃圾桶標籤把「燃えるゴミ」（可燃垃圾）直譯成了「Burning waste」（正在燃燒的垃圾）。",
+      "alt": "藍色垃圾桶蓋上貼著橙色標籤，寫著「燃えるゴミ」和Burning waste",
+      "intended": "Burnable waste",
+      "misread": "Burning waste"
+    },
+    "lilith-upside-down": {
+      "description": "1926年麥克米倫精裝版喬治·斯特林詩劇《莉莉絲》第44頁，整行斜體舞台指示被上下倒印。",
+      "alt": "1926年版《莉莉絲》書頁特寫，其中一行斜體舞台指示完全倒置印刷",
+      "intended": "正立舞台指示",
+      "misread": "倒印的一行"
+    },
+    "five-hyven": {
+      "description": "1919年烏克蘭人民共和國5格里夫納紙幣漏掉了西里爾字母Р，把ГРИВЕНЬ印成了「ПЯТЬ ГИВЕНЬ」。",
+      "alt": "1919年烏克蘭5格里夫納紙幣背面，左上角錯印為ПЯТЬ ГИВЕНЬ",
+      "intended": "ПЯТЬ ГРИВЕНЬ",
+      "misread": "ПЯТЬ ГИВЕНЬ"
+    },
+    "never-eleven": {
+      "description": "英國利特爾迪恩聖埃塞爾伯特教堂的鐘樓在9點和11點位置都裝了羅馬數字IX，鐘面上沒有XI。",
+      "alt": "黑色教堂塔樓鐘面，9點和11點位置均顯示金色羅馬數字IX",
+      "intended": "IX, X, XI, XII",
+      "misread": "IX, X, IX, XII"
+    },
+    "cell-phone-monopoly": {
+      "description": "廣州手機賣場把「专卖」譯成「Cell Phone Monopoly Supermarket」（手機壟斷超市），左右門柱上還豎排著橫倒的阿拉伯文和逐字堆疊的俄文。",
+      "alt": "寫著Cell Phone Monopoly Supermarket的店鋪門頭，左柱豎排阿拉伯文、右柱豎排俄文",
+      "intended": "手機專賣店",
+      "misread": "Cell Phone Monopoly Supermarket"
+    },
+    "cosy-prompt": {
+      "description": "成都浣花溪公園的告示牌把「温馨提示：游客请走人行道」譯成了「Cosy Prompt / Visitor Please Sidewalk」。",
+      "alt": "懸掛的白色公園告示牌，寫著温馨提示：Cosy Prompt與游客请走人行道 Visitor Please Sidewalk",
+      "intended": "遊客請走人行道",
+      "misread": "Visitor Please Sidewalk"
+    },
+    "zurich-blindtext": {
+      "description": "蘇黎世植物園的測試展板直接印上了德語幽默佔位文本（「我只是一小段佔位文字，長大後想成為喬伊斯的《尤利西斯》」）。",
+      "alt": "蘇黎世植物園的展板，花卉照片上方印著整段德語佔位文本Blindtext",
+      "intended": "植物說明文字",
+      "misread": "Ich bin nur ein kleiner Blindtext"
+    },
+    "clock-0080": {
+      "description": "街頭的電子時鐘顯示出不存在的時間「00:80」。",
+      "alt": "傍晚街頭廣告亭上方的電子時鐘亮著00:80",
+      "intended": "00:00–00:59",
+      "misread": "00:80"
+    },
+    "obstreperous-octopus": {
+      "description": "泰國街邊烤章魚攤位的招牌把octopus（章魚）印成了「obstreperous」（吵鬧難管的）。",
+      "alt": "泰國小吃攤招牌，烤章魚觸鬚照片上印著obstreperous",
+      "intended": "octopus",
+      "misread": "obstreperous"
+    },
+    "pedo-vison": {
+      "description": "札幌鞋店的足弓掃描儀（ピドビジョン）把拉丁詞根ped-（足）與vision的拼寫錯誤湊成了「PEDO VISON」。",
+      "alt": "灰色足部掃描儀踏板印著PEDO VISON，下方放著日文足弓說明卡",
+      "intended": "PEDO VISION（足部掃描儀）",
+      "misread": "PEDO VISON"
+    },
+    "hand-with-care": {
+      "description": "越南易碎品封箱膠帶（HÀNG DỄ VỠ / VUI LÒNG NHẸ TAY）把HANDLE漏掉了LE，印成了「HAND WITH CARE」。",
+      "alt": "紙箱上的黃色易碎膠帶，印著HÀNG DỄ VỠ與FRAGILE HAND WITH CARE",
+      "intended": "HANDLE WITH CARE",
+      "misread": "HAND WITH CARE"
+    },
+    "crazy-buger": {
+      "description": "臺北一家漢堡店上方燈箱寫著「Crazy Burger」，正下方吧台的粉色霓虹燈卻拼成了「Crazy Buger」。",
+      "alt": "臺北餐館門頭燈箱寫著Crazy Burger，下方木質吧台霓虹燈寫著Crazy Buger",
+      "intended": "Crazy Burger",
+      "misread": "Crazy Buger"
+    },
+    "vending-disinfection": {
+      "description": "臺灣大學自動販賣機上的「本販賣機定期消毒」貼紙寫著「This Vending machine is disinfection.」，被路人用紅筆批改成了「has been disinfected」。",
+      "alt": "自動販賣機貼紙上的This Vending machine is disinfection.被紅筆改成has been disinfected",
+      "intended": "定期消毒",
+      "misread": "is disinfection."
+    },
+    "no-smocking": {
+      "description": "北京北海公園的銅質指示牌把「禁止吸烟」的英文拼成了「NO SMOCKING」。",
+      "alt": "北海公園銅質指示牌，禁煙圖示旁寫著禁止吸烟與NO SMOCKING",
+      "intended": "NO SMOKING",
+      "misread": "NO SMOCKING"
+    },
+    "sour-milk": {
+      "description": "生力源酸牛奶包裝把「酸牛奶」直譯成了英文「SOUR MILK」（發酸變質的牛奶）。",
+      "alt": "白底藍字的優格盒，印著「生力源 酸牛奶」和SOUR MILK",
+      "intended": "YOGURT",
+      "misread": "SOUR MILK"
+    },
+    "go-straight-on-public": {
+      "description": "福建邵武汽車站的廁所指示牌把「公厕出门直走」譯成了「Go straight on public」。",
+      "alt": "藍白廁所指示牌，寫著公厕出门直走與Go straight on public",
+      "intended": "公廁出門直走",
+      "misread": "Go straight on public"
+    },
+    "dizraeli": {
+      "description": "以色列盧德的三語路牌（דיזראלי / ديزرائيلي）把班傑明·迪斯雷利的英文姓氏拼成了「D'IZRAELI」。",
+      "alt": "綠框三語路牌，寫著希伯來語דיזראלי、英語D'IZRAELI與阿拉伯語ديزرائيلي",
+      "intended": "DISRAELI",
+      "misread": "D'IZRAELI"
+    },
+    "fire-stuck-in-trash": {
+      "description": "日本垃圾桶警示貼把「他のゴミに火がついて」（引燃其他垃圾）直譯成了「Fire is stuck in other trash」（火卡在別的垃圾裡）。",
+      "alt": "金屬垃圾桶上的黃色警示貼，寫著Fire is stuck in other trash, and it has the possibility that a fire is caused.",
+      "intended": "謹防引燃其他垃圾",
+      "misread": "Fire is stuck in other trash"
+    },
+    "pedstrians-escort": {
+      "description": "蘇格蘭斯凱島的施工告示把PEDESTRIANS漏掉了E，在紅燈旁立著「PEDSTRIANS PLEASE WAIT FOR ESCORT」。",
+      "alt": "臨時紅燈與交通錐旁的黃色施工牌，寫著PEDSTRIANS PLEASE WAIT FOR ESCORT",
+      "intended": "PEDESTRIANS",
+      "misread": "PEDSTRIANS"
+    },
+    "slow-lorrys": {
+      "description": "英國洛斯托夫特的警示牌把lorry的複數錯拼為「LORRYS」，被稱為英國最東端的拼寫錯誤。",
+      "alt": "一輛卡車倒車經過，旁邊木桿上掛著橙色牌子寫著SLOW LORRYS TURNING",
+      "intended": "SLOW LORRIES TURNING",
+      "misread": "SLOW LORRYS TURNING"
+    },
+    "himatsubushi-eel": {
+      "description": "超市的烤鰻魚標價牌把「ひつまぶし」（鰻魚飯三吃）寫成了「ひまつぶし」（消磨時間）。",
+      "alt": "烤鰻魚盒前的超市價籤，寫著「ひまつぶし用カット うなぎ蒲焼」",
+      "intended": "ひつまぶし",
+      "misread": "ひまつぶし"
+    },
+    "haehnchen-kocht": {
+      "description": "亞維儂烤雞海報把法語「POULET ROTI / A PARTIR DE」（5.35歐元起）按partir（離開）機譯成了德語「HÄHNCHEN KOCHT / A WEGZUGEHEN」（小雞做飯走開）和英語「HAS A LEAVE」。",
+      "alt": "烤雞海報並列寫著POULET ROTI、COOKED CHICKEN、HÄHNCHEN KOCHT以及A PARTIR DE、HAS A LEAVE、A WEGZUGEHEN",
+      "intended": "Brathähnchen ab 5,35 €",
+      "misread": "HÄHNCHEN KOCHT / A WEGZUGEHEN"
+    },
+    "camping-set-on-fire": {
+      "description": "摩洛哥禁止露營與生火的告示牌（ممنوع التخييم وإضرام النار）被英譯為「Camping is prohibited and set on fire」（禁止露營並縱火）、法譯為「Le camping est interdit et incendié」。",
+      "alt": "石牆上的告示牌，阿拉伯語ممنوع التخييم وإضرام النار下方寫著Camping is prohibited and set on fire",
+      "intended": "禁止露營和生火",
+      "misread": "prohibited and set on fire"
+    },
+    "keine-eintragung": {
+      "description": "西班牙索列爾港的多語禁止通行牌把「No entry」譯成了德語「KEINE EINTRAGUNG」（無登記）。",
+      "alt": "五語禁止通行牌，第四行德語寫著KEINE EINTRAGUNG",
+      "intended": "KEIN ZUTRITT",
+      "misread": "KEINE EINTRAGUNG"
+    },
+    "meiyou-jinru": {
+      "description": "峇里島的紅色禁入牌把「NO ENTRY / DILARANG MASUK」逐詞機譯成了繁體中文「沒有進入」。",
+      "alt": "掛在紅色塑膠鏈上的告示牌，寫著NO ENTRY、DILARANG MASUK與沒有進入",
+      "intended": "禁止進入",
+      "misread": "沒有進入"
+    },
+    "india-five-rupee": {
+      "description": "1949年印度儲備銀行5盧比紙幣背面的多語面額欄中，印地語天城文拼寫有誤。",
+      "alt": "1949年印度5盧比紙幣背面，印有多語言面額欄",
+      "intended": "पाँच रुपये",
+      "misread": "印地語面額拼寫錯誤"
     }
   },
   "sponsor": {
