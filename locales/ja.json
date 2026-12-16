@@ -1394,6 +1394,54 @@
       "alt": "壁に掲げられた「珍爱生命远离毒品」「LIVE LIFE TO DRUGS」のプレート",
       "intended": "命を大切にし、薬物から離れよう",
       "misread": "LIVE LIFE TO DRUGS"
+    },
+    "afraid-of-wet": {
+      "description": "3Dプリンターの輸送箱で、傘マーク下の「怕湿（水濡れ厳禁）」が直訳され「Afraid of wet（濡れるのが怖い）」になっている。",
+      "alt": "傘マークの下にAfraid of wetと印刷された3Dプリンターの段ボール箱",
+      "intended": "Keep dry（水濡れ厳禁）",
+      "misread": "Afraid of wet"
+    },
+    "mutant-coconut": {
+      "description": "マカプノ（突然変異種のココナッツ）のシロップ漬け瓶が、そのまま「Gelatinous Mutant Coconut in Syrup（ゼラチン質ミュータント・ココナッツ）」と表記されている。",
+      "alt": "Gelatinous Mutant Coconut in Syrupと書かれた黄色いラベルの瓶",
+      "intended": "Coconut sport strings in syrup",
+      "misread": "Gelatinous Mutant Coconut in Syrup"
+    },
+    "for-satanizing": {
+      "description": "コインランドリーの休業案内で「Sanitizing（消毒）」の綴りが入れ替わり、「For Satanizing（悪魔化のため）」になっている。",
+      "alt": "Laundry Room Closed ... For Satanizingと書かれた貼り紙",
+      "intended": "For Sanitizing",
+      "misread": "For Satanizing"
+    },
+    "infinitely-damn": {
+      "description": "ワイヤレスマウスの外箱に「Wireless era, infinitely damn」という謎のキャッチコピーが印刷されている。",
+      "alt": "Wireless era, infinitely damnと書かれたワイヤレスマウスの箱",
+      "intended": "ワイヤレス時代の無限の可能性",
+      "misread": "Wireless era, infinitely damn"
+    },
+    "all-french-fries": {
+      "description": "中華料理店のメニューで、見本文字の「French fries」を差し替え忘れ、すべてのご飯・麺料理の英訳が「French fries」になっている。",
+      "alt": "十数種類の中華メニューすべての下にFrench friesと印字されたメニュー表",
+      "intended": "各料理の英訳",
+      "misread": "すべてFrench fries"
+    },
+    "elevator-so-broken": {
+      "description": "フィンランド語の故障案内「valitettavasti hiss on rikki（残念ながらエレベーターは故障中）」が、古風な綴り混じりで「due to happenstance beyonde our controll this elevator is so broken」と訳されている。",
+      "alt": "valitettavasti hiss on rikkiの下にdue to happenstance beyonde our controll this elevator is so brokenと書かれた案内板",
+      "intended": "エレベーターは故障中です",
+      "misread": "due to happenstance beyonde our controll this elevator is so broken"
+    },
+    "fragrant-hot-marxism": {
+      "description": "四川風レストラン「香辣主义」の看板で、「主义（〜主義）」がマルクス主義と訳され「FRAGRANT AND HOT MARXISM」になっている。",
+      "alt": "赤い看板に「香辣主义」とFRAGRANT AND HOT MARXISMが並ぶ写真",
+      "intended": "香辣主義",
+      "misread": "FRAGRANT AND HOT MARXISM"
+    },
+    "green-loosen-stone": {
+      "description": "鉄板焼き店「绿松石铁板烧（トルコ石鉄板焼）」の看板が「绿松石」を1字ずつ訳し、「松」をloosenとして「Green Loosen Stone」としている。",
+      "alt": "緑の看板に「绿松石」「Green Loosen Stone」「Teppan Yaki」「铁板烧」と書かれた店舗外観",
+      "intended": "Turquoise Teppanyaki",
+      "misread": "Green Loosen Stone"
     }
   },
   "sponsor": {

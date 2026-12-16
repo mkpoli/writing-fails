@@ -1394,6 +1394,54 @@
       "alt": "A gold plaque on a wall reading 珍爱生命远离毒品 above LIVE LIFE TO DRUGS",
       "intended": "Cherish life, stay away from drugs",
       "misread": "LIVE LIFE TO DRUGS"
+    },
+    "afraid-of-wet": {
+      "description": "A 3D-printer shipping carton translates 怕湿 (“keep dry”) beneath an umbrella icon literally as “Afraid of wet.”",
+      "alt": "A brown cardboard 3D printer box with an umbrella icon labeled Afraid of wet",
+      "intended": "Keep dry",
+      "misread": "Afraid of wet"
+    },
+    "mutant-coconut": {
+      "description": "A jar of macapuno coconut sport strings labels its botanical mutation bluntly as “Gelatinous Mutant Coconut in Syrup.”",
+      "alt": "A glass jar with a yellow label reading Gelatinous Mutant Coconut in Syrup",
+      "intended": "Coconut sport strings in syrup",
+      "misread": "Gelatinous Mutant Coconut in Syrup"
+    },
+    "for-satanizing": {
+      "description": "A laundry-room closure notice transposes two letters in “Sanitizing,” announcing the room is closed “For Satanizing.”",
+      "alt": "A printed notice reading Laundry Room Closed Friday September 18th 1:00pm-3:00pm For Satanizing",
+      "intended": "For Sanitizing",
+      "misread": "For Satanizing"
+    },
+    "infinitely-damn": {
+      "description": "A wireless mouse box prints the slogan “Wireless era, infinitely damn” where an enthusiastic Chinese tagline belonged.",
+      "alt": "A white wireless mouse box reading Small and light,easy to carry and Wireless era, infinitely damn",
+      "intended": "Wireless era, limitless possibilities",
+      "misread": "Wireless era, infinitely damn"
+    },
+    "all-french-fries": {
+      "description": "A Chinese restaurant menu left the placeholder “French fries” unedited under every single rice and noodle dish on the page.",
+      "alt": "A Chinese menu listing over a dozen rice and noodle dishes, each translated underneath as French fries",
+      "intended": "Individual English dish names",
+      "misread": "French fries (every dish)"
+    },
+    "elevator-so-broken": {
+      "description": "A Finnish out-of-order sign (valitettavasti hiss on rikki) renders “unfortunately the elevator is broken” into mock-archaic English: “due to happenstance beyonde our controll this elevator is so broken.”",
+      "alt": "A glass-mounted sign reading valitettavasti hiss on rikki above due to happenstance beyonde our controll this elevator is so broken",
+      "intended": "Unfortunately the elevator is out of order",
+      "misread": "due to happenstance beyonde our controll this elevator is so broken"
+    },
+    "fragrant-hot-marxism": {
+      "description": "A spicy restaurant signboard named 香辣主义 (“Fragrant & Spicy-ism”) translates the suffix 主义 (“-ism”) as “FRAGRANT AND HOT MARXISM.”",
+      "alt": "A red Chinese restaurant signboard reading 香辣主义 above FRAGRANT AND HOT MARXISM",
+      "intended": "Fragrant & Spicy-ism",
+      "misread": "FRAGRANT AND HOT MARXISM"
+    },
+    "green-loosen-stone": {
+      "description": "A teppanyaki restaurant named 绿松石铁板烧 (“Turquoise Teppanyaki”) translates 绿松石 character by character—rendering 松 as “loosen”—into “Green Loosen Stone.”",
+      "alt": "A green storefront sign reading 绿松石 Green Loosen Stone Teppan Yaki 铁板烧",
+      "intended": "Turquoise Teppanyaki",
+      "misread": "Green Loosen Stone"
     }
   },
   "sponsor": {

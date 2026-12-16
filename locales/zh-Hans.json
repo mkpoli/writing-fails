@@ -1394,6 +1394,54 @@
       "alt": "墙上的金色标牌写着「珍爱生命远离毒品」与LIVE LIFE TO DRUGS",
       "intended": "珍爱生命远离毒品",
       "misread": "LIVE LIFE TO DRUGS"
+    },
+    "afraid-of-wet": {
+      "description": "3D打印机外箱在雨伞图标下方把「怕湿」（防潮）直译成了拟人化的「Afraid of wet」。",
+      "alt": "棕色纸箱上印着雨伞图标与Afraid of wet字样",
+      "intended": "Keep dry（防潮）",
+      "misread": "Afraid of wet"
+    },
+    "mutant-coconut": {
+      "description": "菲律宾变异椰肉罐头把植物学上的芽变直白地印成了「Gelatinous Mutant Coconut in Syrup」（糖浆胶质变异椰子）。",
+      "alt": "黄色标签玻璃罐印着Gelatinous Mutant Coconut in Syrup",
+      "intended": "Coconut sport strings in syrup",
+      "misread": "Gelatinous Mutant Coconut in Syrup"
+    },
+    "for-satanizing": {
+      "description": "洗衣房暂停开放通知把「Sanitizing」（消毒）里的两个字母颠倒，写成了「For Satanizing」（正在撒旦化）。",
+      "alt": "打印通知写着Laundry Room Closed ... For Satanizing",
+      "intended": "For Sanitizing",
+      "misread": "For Satanizing"
+    },
+    "infinitely-damn": {
+      "description": "无线鼠标外包装上印着莫名暴躁的机翻宣传语「Wireless era, infinitely damn」。",
+      "alt": "白色无线鼠标盒印着Wireless era, infinitely damn",
+      "intended": "无线时代，无限可能",
+      "misread": "Wireless era, infinitely damn"
+    },
+    "all-french-fries": {
+      "description": "中餐馆菜单忘记替换占位词「French fries」，导致整页十几道盖饭与意粉的英文名全都是「French fries」。",
+      "alt": "中餐菜单上每道盖饭下方都印着French fries",
+      "intended": "各菜品英文名",
+      "misread": "全部都是French fries"
+    },
+    "elevator-so-broken": {
+      "description": "芬兰语电梯故障告示「valitettavasti hiss on rikki」被译成充满戏剧感与仿古拼写的「due to happenstance beyonde our controll this elevator is so broken」。",
+      "alt": "玻璃上的告示印着valitettavasti hiss on rikki与due to happenstance beyonde our controll this elevator is so broken",
+      "intended": "电梯故障暂停使用",
+      "misread": "due to happenstance beyonde our controll this elevator is so broken"
+    },
+    "fragrant-hot-marxism": {
+      "description": "餐厅招牌「香辣主义」把「主义」译成了马克思主义，印成「FRAGRANT AND HOT MARXISM」。",
+      "alt": "红色招牌写着「香辣主义」与FRAGRANT AND HOT MARXISM",
+      "intended": "香辣主义",
+      "misread": "FRAGRANT AND HOT MARXISM"
+    },
+    "green-loosen-stone": {
+      "description": "「绿松石铁板烧」把「绿松石」（Turquoise）逐字拆译，将「松」译作loosen，成了「Green Loosen Stone」。",
+      "alt": "绿色门头招牌印着「绿松石」、Green Loosen Stone、Teppan Yaki与「铁板烧」",
+      "intended": "Turquoise Teppanyaki",
+      "misread": "Green Loosen Stone"
     }
   },
   "sponsor": {

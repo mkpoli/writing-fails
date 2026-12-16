@@ -1226,5 +1226,11 @@
       "text": "請不要奉任何東西",
       "lang": "zh-Hant"
     }
+  ],
+  "elevator-so-broken": [
+    {
+      "text": "valitettavasti hiss on rikki",
+      "lang": "fi"
+    }
   ]
 }

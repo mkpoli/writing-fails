@@ -4198,5 +4198,165 @@
     "reading": null,
     "keywords": "Chinese English sign 珍爱生命远离毒品 LIVE LIFE TO DRUGS cherish life stay away from drugs translation",
     "number": 210
+  },
+  {
+    "id": "afraid-of-wet",
+    "type": "packaging",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Afraid of wet",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/afraid-of-wet.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "Chinese English packaging 3D printer box umbrella Afraid of wet keep dry translation",
+    "number": 211
+  },
+  {
+    "id": "mutant-coconut",
+    "type": "label",
+    "language": "english",
+    "kind": "wording",
+    "title": "Gelatinous Mutant Coconut in Syrup",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/mutant-coconut.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "English label macapuno Gelatinous Mutant Coconut in Syrup coconut sport wording",
+    "number": 212
+  },
+  {
+    "id": "for-satanizing",
+    "type": "notice",
+    "language": "english",
+    "kind": "typo",
+    "title": "For Satanizing",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/for-satanizing.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "English notice laundry room closed For Satanizing For Sanitizing typo transposition",
+    "number": 213
+  },
+  {
+    "id": "infinitely-damn",
+    "type": "packaging",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Wireless era, infinitely damn",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/infinitely-damn.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "Chinese English packaging wireless mouse box Wireless era infinitely damn translation",
+    "number": 214
+  },
+  {
+    "id": "all-french-fries",
+    "type": "menu",
+    "language": "chinese",
+    "kind": "wording",
+    "title": "French fries",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/all-french-fries.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "Chinese English menu placeholder French fries every dish wording",
+    "number": 215
+  },
+  {
+    "id": "elevator-so-broken",
+    "type": "notice",
+    "language": "other",
+    "kind": "translation",
+    "title": "this elevator is so broken",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/elevator-so-broken.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57772"
+    },
+    "reading": null,
+    "keywords": "Finnish English notice valitettavasti hiss on rikki due to happenstance beyonde our controll this elevator is so broken translation",
+    "number": 216
+  },
+  {
+    "id": "fragrant-hot-marxism",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "FRAGRANT AND HOT MARXISM",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/fragrant-hot-marxism.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=22885"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=22885"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 香辣主义 FRAGRANT AND HOT MARXISM restaurant translation",
+    "number": 217
+  },
+  {
+    "id": "green-loosen-stone",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Green Loosen Stone",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/green-loosen-stone.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=39095"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=39095"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 绿松石铁板烧 Green Loosen Stone Turquoise Teppanyaki translation",
+    "number": 218
   }
 ]
