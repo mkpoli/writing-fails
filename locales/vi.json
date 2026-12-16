@@ -46,7 +46,8 @@
     "arabic": "Tiếng Ả Rập",
     "indonesian": "Tiếng Indonesia",
     "hindi": "Tiếng Hindi",
-    "other": "Khác"
+    "other": "Khác",
+    "welsh": "Tiếng Wales"
   },
   "search": {
     "placeholder": "Tìm trong bộ sưu tập",
@@ -107,7 +108,8 @@
     "arabic": "TIẾNG Ả RẬP",
     "indonesian": "TIẾNG INDONESIA",
     "hindi": "TIẾNG HINDI",
-    "other": "KHÁC"
+    "other": "KHÁC",
+    "welsh": "TIẾNG WALES"
   },
   "credits": {
     "photo-by": "ẢNH: {name}",
@@ -1174,6 +1176,60 @@
       "alt": "Mặt sau tờ tiền 5 rupee Ấn Độ năm 1949 với khung mệnh giá đa ngôn ngữ",
       "intended": "पाँच रुपये",
       "misread": "Lỗi chính tả dòng tiếng Hindi"
+    },
+    "swansea-welsh": {
+      "description": "Hội đồng Swansea gửi email nhờ dịch biển cấm xe tải sang tiếng Wales nhưng lại in luôn thư trả lời tự động vắng mặt lên biển đường: “Hiện tôi không có ở văn phòng. Hãy gửi mọi tài liệu cần dịch.”",
+      "alt": "Biển báo song ngữ Anh–Wales ở Swansea in dòng trả lời tự động Nid wyf yn y swyddfa ar hyn o bryd",
+      "intended": "Cấm xe tải hạng nặng",
+      "misread": "Tôi không có ở văn phòng"
+    },
+    "save-world-from-kyoto": {
+      "description": "Áp phích Takashimaya Kyoto thiếu dấu phẩy trong “Save the world, from Kyoto”, biến khẩu hiệu hy vọng thành lời kêu gọi cứu thế giới khỏi Kyoto.",
+      "alt": "Áp phích Takashimaya Kyoto có hình cá chép và dòng chữ Rising Again. Save The World from Kyoto JAPAN.",
+      "intended": "Save the world, from Kyoto",
+      "misread": "Save The World from Kyoto"
+    },
+    "brand-jungle-mismatch": {
+      "description": "Biển quảng cáo bốn ô của tiệm thu mua đồ hiệu ở Nhật bị lệch toàn bộ chữ và hình: GOLD trên túi xách, JEWELRY trên đồng hồ, WATCH dưới thỏi vàng và BAG dưới chiếc nhẫn.",
+      "alt": "Biển hiệu bốn ô với chữ GOLD, JEWELRY, WATCH, BAG bị gắn lệch hoàn toàn so với bốn biểu tượng",
+      "intended": "Chữ và biểu tượng khớp nhau",
+      "misread": "Lệch cả 4 ô"
+    },
+    "optimistic-about-children": {
+      "description": "Biển an toàn thang máy dịch 看好儿童 (“trông chừng trẻ em”) theo nghĩa khác của 看好 (“lạc quan về”) thành “Optimistic about children”.",
+      "alt": "Biển kim loại trong thang máy ghi 看好儿童 và Optimistic about children",
+      "intended": "Trông chừng trẻ em",
+      "misread": "Optimistic about children"
+    },
+    "reward-may": {
+      "description": "Biển công viên ở Thượng Hải dịch 文明赏梅 (“thưởng mai văn minh”) từng chữ thành “Civilizaton Of The Reward May”.",
+      "alt": "Biển trong suốt trong công viên ghi 文明赏梅 và Civilizaton Of The Reward May",
+      "intended": "Thưởng hoa mai văn minh",
+      "misread": "Civilizaton Of The Reward May"
+    },
+    "thousand-layers-belly": {
+      "description": "Thẻ món buffet ở Đôn Hoàng dịch 捞汁千层肚 (sách bò trộn xốt) theo nghĩa đen thành “Fishing for a thousand layers of belly”.",
+      "alt": "Thẻ món ăn ghi 捞汁千层肚 và Fishing for a thousand layers of belly",
+      "intended": "Sách bò trộn xốt",
+      "misread": "Fishing for a thousand layers of belly"
+    },
+    "take-as-much-as-you-can": {
+      "description": "Biển chống lãng phí thức ăn tại khách sạn Thượng Ngu dịch 吃多少 拿多少 (“ăn bao nhiêu lấy bấy nhiêu”) thành nghĩa ngược hẳn: “Take as much AS YOU CAN”.",
+      "alt": "Biển đỏ trong nhà hàng khách sạn ghi 吃多少 拿多少 và Take as much AS YOU CAN",
+      "intended": "Ăn bao nhiêu lấy bấy nhiêu",
+      "misread": "Take as much AS YOU CAN"
+    },
+    "fist-in-computer": {
+      "description": "Biển hiệu cửa hàng máy tính ở Hàn Quốc rơi mất chữ r trong First, thành “Fist in computer”.",
+      "alt": "Biển hiệu xanh của KTN ghi Fist in computer bằng chữ trắng",
+      "intended": "First in computer",
+      "misread": "Fist in computer"
+    },
+    "come-in-is-forbiden": {
+      "description": "Biển treo trên hàng rào dịch 请勿入内 / 违者罚款 (“cấm vào, vi phạm phạt tiền”) thành “COME IN IS FORBIDEN / IN CASE OF PENALTY”.",
+      "alt": "Biển trắng buộc trên hàng rào sắt ghi 请勿入内 COME IN IS FORBIDEN và 违者罚款 IN CASE OF PENALTY",
+      "intended": "Cấm vào, vi phạm sẽ bị phạt",
+      "misread": "COME IN IS FORBIDEN"
     }
   },
   "sponsor": {

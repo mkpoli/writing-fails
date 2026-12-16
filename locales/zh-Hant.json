@@ -46,7 +46,8 @@
     "arabic": "阿拉伯語",
     "indonesian": "印尼語",
     "hindi": "印地語",
-    "other": "其他"
+    "other": "其他",
+    "welsh": "威爾斯語"
   },
   "search": {
     "placeholder": "搜尋合集",
@@ -107,7 +108,8 @@
     "arabic": "阿拉伯語",
     "indonesian": "印尼語",
     "hindi": "印地語",
-    "other": "其他"
+    "other": "其他",
+    "welsh": "威爾斯語"
   },
   "credits": {
     "photo-by": "圖片：{name}",
@@ -1174,6 +1176,60 @@
       "alt": "1949年印度5盧比紙幣背面，印有多語言面額欄",
       "intended": "पाँच रुपये",
       "misread": "印地語面額拼寫錯誤"
+    },
+    "swansea-welsh": {
+      "description": "英國斯旺西市政廳發電子郵件請翻譯把「大型貨車禁止駛入」譯成威爾斯語，卻把對方的休假自動回覆（「我目前不在辦公室，請寄送需要翻譯的文件」）直接印上了路牌。",
+      "alt": "斯旺西雙語路牌，英文禁行提示下方印著威爾斯語不在辦公室的自動回覆",
+      "intended": "大型貨車禁止駛入",
+      "misread": "我目前不在辦公室"
+    },
+    "save-world-from-kyoto": {
+      "description": "京都高島屋海報漏掉了「Save the world, from Kyoto」裡的逗號，把「從京都出發拯救世界」寫成了「拯救世界免受京都危害」。",
+      "alt": "繪有錦鯉和戴口罩人物的京都高島屋海報，寫著Rising Again. Save The World from Kyoto JAPAN.",
+      "intended": "從京都出發拯救世界",
+      "misread": "從京都手中拯救世界"
+    },
+    "brand-jungle-mismatch": {
+      "description": "日本一家回收店的四格招牌把英文和圖示全部錯位：GOLD配手提包、JEWELRY配手錶、金條下標著WATCH、鑽戒下標著BAG。",
+      "alt": "粉色和黃色四格招牌，GOLD、JEWELRY、WATCH、BAG與包、錶、金條、戒指圖示全部錯配",
+      "intended": "圖文一一對應",
+      "misread": "四格全部錯位"
+    },
+    "optimistic-about-children": {
+      "description": "電梯警示牌把「看好儿童」裡的「看好」按「前景看好、樂觀」譯成了「Optimistic about children」（對兒童感到樂觀）。",
+      "alt": "金屬電梯警示牌，大人牽小孩圖示下方寫著「看好儿童」與Optimistic about children",
+      "intended": "照看好兒童",
+      "misread": "Optimistic about children"
+    },
+    "reward-may": {
+      "description": "上海公園告示牌把「文明赏梅」逐字硬譯，把「赏」譯成Reward、「梅」按諧音譯成May，成了「Civilizaton Of The Reward May」。",
+      "alt": "透明公園告示牌，寫著文明赏梅與Civilizaton Of The Reward May",
+      "intended": "文明賞梅",
+      "misread": "Civilizaton Of The Reward May"
+    },
+    "thousand-layers-belly": {
+      "description": "敦煌飯店自助餐菜牌把「捞汁千层肚」按字面直譯成了「Fishing for a thousand layers of belly」（垂釣一千層肚子）。",
+      "alt": "餐盤旁的小菜牌，寫著「捞汁千层肚」與Fishing for a thousand layers of belly",
+      "intended": "撈汁千層肚",
+      "misread": "Fishing for a thousand layers of belly"
+    },
+    "take-as-much-as-you-can": {
+      "description": "上虞賓館倡導節約糧食的告示把「吃多少 拿多少」譯成了完全相反的「Take as much AS YOU CAN」（能拿多少拿多少）。",
+      "alt": "飯店餐廳紅色告示牌，寫著文明餐桌與Take as much AS YOU CAN 吃多少 拿多少",
+      "intended": "吃多少拿多少",
+      "misread": "Take as much AS YOU CAN"
+    },
+    "fist-in-computer": {
+      "description": "韓國一家電腦店的招牌把First漏掉了字母r，寫成了「Fist in computer」（電腦裡的拳頭）。",
+      "alt": "藍色KTN招牌上方白字寫著Fist in computer",
+      "intended": "First in computer",
+      "misread": "Fist in computer"
+    },
+    "come-in-is-forbiden": {
+      "description": "鐵柵欄上的告示牌把「请勿入内／违者罚款」直譯成了「COME IN IS FORBIDEN / IN CASE OF PENALTY」。",
+      "alt": "綁在鐵柵欄上的白牌，寫著请勿入内 COME IN IS FORBIDEN與违者罚款 IN CASE OF PENALTY",
+      "intended": "請勿入內 違者罰款",
+      "misread": "COME IN IS FORBIDEN"
     }
   },
   "sponsor": {
