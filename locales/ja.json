@@ -1334,6 +1334,66 @@
       "alt": "犬の散歩禁止マークの下に「严禁遛狗」「It is forbidden to dog」とある金属板",
       "intended": "犬の散歩禁止",
       "misread": "It is forbidden to dog"
+    },
+    "security-will-shoot": {
+      "description": "京都の従業員用出入口の注意書きで、「発報」が同音異義語の「発砲」に誤変換され、「警備が発砲します。」になっている。",
+      "alt": "黄色い注意書きに「警備が発砲します。」と印字された写真",
+      "intended": "警備が発報します",
+      "misread": "警備が発砲します"
+    },
+    "mythical-beast-alert": {
+      "description": "名古屋の店舗の営業時間変更の貼り紙で、「厳重警戒措置」が同音の「幻獣警戒措置」に誤変換されている。",
+      "alt": "「愛知県による幻獣警戒措置の延長に伴い」と書かれた営業時間変更のお知らせ",
+      "intended": "厳重警戒措置",
+      "misread": "幻獣警戒措置"
+    },
+    "black-hair-and-cattle": {
+      "description": "飲食店の看板が「日本A5黑毛和牛」を逐語訳し、「和牛」を「和（and）」と「牛（cattle）」に分けて「Japanese A5 black hair and cattle」としている。",
+      "alt": "霜降り肉の写真と「日本A5黑毛和牛」「Japanese A5 black hair and cattle」が並ぶ看板",
+      "intended": "日本A5黒毛和牛",
+      "misread": "Japanese A5 black hair and cattle"
+    },
+    "animal-colon": {
+      "description": "日本の自動車用芳香剤「アニマルコロン」のパッケージで、Cologneが「Animal Colon（動物の結腸）」と誤記されている。",
+      "alt": "「アニマルコロン」「Animal Colon」と書かれた自動車用芳香剤のパッケージ",
+      "intended": "Animal Cologne",
+      "misread": "Animal Colon"
+    },
+    "labatory": {
+      "description": "屋外の「お手洗」案内板で、LavatoryがLaboratoryと混同され「LABATORY」と綴られている。",
+      "alt": "赤い矢印の上に「お手洗」、下に「LABATORY」と書かれた案内板",
+      "intended": "LAVATORY",
+      "misread": "LABATORY"
+    },
+    "no-entry-on-peacetime": {
+      "description": "非常用ガラス扉の「非紧急情况请止步（非常時以外は立入禁止）」が「No Entry On Peacetime（平時は立入禁止）」と訳されている。",
+      "alt": "「非紧急情况请止步」と「No Entry On Peacetime」が貼られたガラス扉",
+      "intended": "非常時以外は立入禁止",
+      "misread": "No Entry On Peacetime"
+    },
+    "please-do-not-anything": {
+      "description": "「物を置かないでください」の多言語案内板で、英語が動詞を落として「Please do not anything」になり、中国語も「放」を「奉」と誤記して「請不要奉任何東西」になっている。",
+      "alt": "「物を置かないでください」「請不要奉任何東西」「Please do not anything」が並ぶ看板",
+      "intended": "物を置かないでください",
+      "misread": "Please do not anything"
+    },
+    "wait-outside-a-noodle": {
+      "description": "床面の待機線テープで、「请在一米线外等候（1メートル線の外でお待ちください）」の「一米线」が「一＋米线（ライスヌードル）」と区切られ、「PLEASE WAIT OUTSIDE A NOODLE」になっている。",
+      "alt": "床に貼られた「请在一米线外等候」「PLEASE WAIT OUTSIDE A NOODLE」の黄色いテープ",
+      "intended": "1メートル線の外でお待ちください",
+      "misread": "PLEASE WAIT OUTSIDE A NOODLE"
+    },
+    "sixi-roasted-husband": {
+      "description": "中華料理店のメニューで「四喜烤麸（揚げ麩の煮込み）」が「四喜烤夫」と書かれ、「Sixi roasted husband（焼き夫）」と直訳されている。",
+      "alt": "「四喜烤夫」「Sixi roasted husband」と書かれた写真付きメニュー",
+      "intended": "四喜烤麸（麩の煮込み）",
+      "misread": "Sixi roasted husband"
+    },
+    "live-life-to-drugs": {
+      "description": "薬物乱用防止の標語「珍爱生命远离毒品（命を大切にし、薬物から離れよう）」が正反対の「LIVE LIFE TO DRUGS」と訳されている。",
+      "alt": "壁に掲げられた「珍爱生命远离毒品」「LIVE LIFE TO DRUGS」のプレート",
+      "intended": "命を大切にし、薬物から離れよう",
+      "misread": "LIVE LIFE TO DRUGS"
     }
   },
   "sponsor": {

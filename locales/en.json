@@ -1334,6 +1334,66 @@
       "alt": "A metal sign with a crossed-out dog-walker icon reading 严禁遛狗 and It is forbidden to dog",
       "intended": "No dog walking",
       "misread": "It is forbidden to dog"
+    },
+    "security-will-shoot": {
+      "description": "A staff entrance warning in Kyoto replaces 発報 (“alarm activation”) with the homophone 発砲 (“open fire”), warning that “security will shoot.”",
+      "alt": "A yellow warning notice reading 警備が発砲します in black Japanese text",
+      "intended": "警備が発報します (Security alarm will trigger)",
+      "misread": "警備が発砲します (Security will open fire)"
+    },
+    "mythical-beast-alert": {
+      "description": "A store-hours notice in Nagoya converts 厳重警戒措置 (“strict vigilance measures”) into the homophone 幻獣警戒措置 (“mythical-beast vigilance measures”).",
+      "alt": "A red-and-white Japanese store hours notice citing 愛知県による幻獣警戒措置",
+      "intended": "厳重警戒措置 (Strict vigilance measures)",
+      "misread": "幻獣警戒措置 (Mythical-beast vigilance measures)"
+    },
+    "black-hair-and-cattle": {
+      "description": "A restaurant plaque translates 日本A5黑毛和牛 (“Japanese A5 Kuroge Wagyu”) word for word, splitting 和牛 into 和 (“and”) and 牛 (“cattle”) to yield “Japanese A5 black hair and cattle.”",
+      "alt": "A dark wall plaque showing marbled beef beside 日本A5黑毛和牛 and Japanese A5 black hair and cattle",
+      "intended": "Japanese A5 Kuroge Wagyu",
+      "misread": "Japanese A5 black hair and cattle"
+    },
+    "animal-colon": {
+      "description": "A Japanese car air freshener named アニマルコロン (“Animal Cologne”) drops the silent letters in “cologne” and prints “Animal Colon” on the box.",
+      "alt": "A hanging car air freshener box labeled アニマルコロン and Animal Colon",
+      "intended": "Animal Cologne",
+      "misread": "Animal Colon"
+    },
+    "labatory": {
+      "description": "An outdoor restroom sign for お手洗 (“restroom”) blends “lavatory” and “laboratory” into “LABATORY.”",
+      "alt": "A weathered white metal sign with a red left arrow reading お手洗 above LABATORY",
+      "intended": "LAVATORY",
+      "misread": "LABATORY"
+    },
+    "no-entry-on-peacetime": {
+      "description": "An emergency glass door translates 非紧急情况请止步 (“do not enter except in an emergency”) as “No Entry On Peacetime.”",
+      "alt": "Glass double doors with a yellow band reading 非紧急情况请止步 and No Entry On Peacetime",
+      "intended": "Emergency exit only",
+      "misread": "No Entry On Peacetime"
+    },
+    "please-do-not-anything": {
+      "description": "A multilingual sign for 物を置かないでください (“please do not place objects here”) drops the verb in English (“Please do not anything”) and mistypes 放 as 奉 in Chinese (請不要奉任何東西).",
+      "alt": "A white and green sign with a stop hand icon reading 物を置かないでください, 請不要奉任何東西, and Please do not anything",
+      "intended": "Please do not place anything here",
+      "misread": "Please do not anything"
+    },
+    "wait-outside-a-noodle": {
+      "description": "A yellow floor strip parses 一米线 (“one-meter line”) in 请在一米线外等候 as 一 (“a”) + 米线 (“rice noodle”), producing “PLEASE WAIT OUTSIDE A NOODLE.”",
+      "alt": "A yellow floor tape reading 请在一米线外等候 above PLEASE WAIT OUTSIDE A NOODLE",
+      "intended": "Please wait behind the one-meter line",
+      "misread": "PLEASE WAIT OUTSIDE A NOODLE"
+    },
+    "sixi-roasted-husband": {
+      "description": "A Chinese restaurant menu writes 四喜烤麸 (“Four-Happiness braised wheat gluten”) as 四喜烤夫 and translates 烤夫 literally as “roasted husband.”",
+      "alt": "A photo menu page showing braised wheat gluten labeled 四喜烤夫 and Sixi roasted husband",
+      "intended": "Four-Happiness braised wheat gluten",
+      "misread": "Sixi roasted husband"
+    },
+    "live-life-to-drugs": {
+      "description": "An anti-drug wall plaque translates 珍爱生命远离毒品 (“cherish life, stay away from drugs”) into the opposite message: “LIVE LIFE TO DRUGS.”",
+      "alt": "A gold plaque on a wall reading 珍爱生命远离毒品 above LIVE LIFE TO DRUGS",
+      "intended": "Cherish life, stay away from drugs",
+      "misread": "LIVE LIFE TO DRUGS"
     }
   },
   "sponsor": {

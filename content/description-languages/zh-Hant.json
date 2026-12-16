@@ -1574,5 +1574,77 @@
       "text": "严禁遛狗",
       "lang": "zh-Hans"
     }
+  ],
+  "security-will-shoot": [
+    {
+      "text": "発報",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "発砲",
+      "lang": "ja",
+      "occurrence": 0
+    },
+    {
+      "text": "警備が発砲します。",
+      "lang": "ja"
+    }
+  ],
+  "mythical-beast-alert": [
+    {
+      "text": "厳重警戒措置",
+      "lang": "ja"
+    },
+    {
+      "text": "幻獣警戒措置",
+      "lang": "ja"
+    }
+  ],
+  "animal-colon": [
+    {
+      "text": "アニマルコロン",
+      "lang": "ja"
+    }
+  ],
+  "labatory": [
+    {
+      "text": "お手洗",
+      "lang": "ja"
+    }
+  ],
+  "no-entry-on-peacetime": [
+    {
+      "text": "非紧急情况请止步",
+      "lang": "zh-Hans"
+    }
+  ],
+  "please-do-not-anything": [
+    {
+      "text": "物を置かないでください",
+      "lang": "ja"
+    }
+  ],
+  "wait-outside-a-noodle": [
+    {
+      "text": "请在一米线外等候",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "一米线",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "米线",
+      "lang": "zh-Hans",
+      "occurrence": 2
+    }
+  ],
+  "live-life-to-drugs": [
+    {
+      "text": "珍爱生命远离毒品",
+      "lang": "zh-Hans"
+    }
   ]
 }

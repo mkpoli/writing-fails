@@ -1334,6 +1334,66 @@
       "alt": "Biển kim loại có biểu tượng cấm dắt chó ghi 严禁遛狗 và It is forbidden to dog",
       "intended": "Cấm dắt chó đi dạo",
       "misread": "It is forbidden to dog"
+    },
+    "security-will-shoot": {
+      "description": "Một thông báo ở lối đi nhân viên tại Kyoto gõ nhầm 発報 (“báo động”) thành từ đồng âm 発砲 (“nổ súng”), khiến câu cảnh báo thành “bảo vệ sẽ nổ súng”.",
+      "alt": "Biển cảnh báo màu vàng ghi dòng chữ tiếng Nhật 警備が発砲します",
+      "intended": "警備が発報します (Chuông báo động sẽ kêu)",
+      "misread": "警備が発砲します (Bảo vệ sẽ nổ súng)"
+    },
+    "mythical-beast-alert": {
+      "description": "Thông báo đổi giờ mở cửa ở Nagoya gõ nhầm 厳重警戒措置 (“biện pháp cảnh giác nghiêm ngặt”) thành từ đồng âm 幻獣警戒措置 (“biện pháp cảnh giác thần thú”).",
+      "alt": "Thông báo giờ mở cửa tiếng Nhật có dòng 愛知県による幻獣警戒措置",
+      "intended": "厳重警戒措置 (Biện pháp cảnh giác nghiêm ngặt)",
+      "misread": "幻獣警戒措置 (Biện pháp cảnh giác thần thú)"
+    },
+    "black-hair-and-cattle": {
+      "description": "Biển quảng cáo nhà hàng dịch sát từng chữ 日本A5黑毛和牛 (“bò Wagyu lông đen A5 Nhật Bản”), tách 和牛 thành 和 (“và”) và 牛 (“gia súc”) thành “Japanese A5 black hair and cattle”.",
+      "alt": "Biển nhà hàng in ảnh thịt bò cùng dòng 日本A5黑毛和牛 và Japanese A5 black hair and cattle",
+      "intended": "Bò Wagyu lông đen A5 Nhật Bản",
+      "misread": "Japanese A5 black hair and cattle"
+    },
+    "animal-colon": {
+      "description": "Hộp sáp thơm ô tô Nhật Bản アニマルコロン (“Animal Cologne”) viết sai từ “Cologne” thành “Animal Colon” (“ruột kết động vật”).",
+      "alt": "Hộp sáp thơm ô tô ghi アニマルコロン và Animal Colon",
+      "intended": "Animal Cologne",
+      "misread": "Animal Colon"
+    },
+    "labatory": {
+      "description": "Biển chỉ nhà vệ sinh ngoài trời お手洗 ghép nhầm “lavatory” và “laboratory” thành “LABATORY”.",
+      "alt": "Biển kim loại trắng có mũi tên đỏ ghi お手洗 ở trên và LABATORY ở dưới",
+      "intended": "LAVATORY",
+      "misread": "LABATORY"
+    },
+    "no-entry-on-peacetime": {
+      "description": "Cửa kính thoát hiểm dịch 非紧急情况请止步 (“chỉ mở khi khẩn cấp”) thành “No Entry On Peacetime” (“cấm vào thời bình”).",
+      "alt": "Cửa kính đôi dán dải vàng ghi 非紧急情况请止步 và No Entry On Peacetime",
+      "intended": "Chỉ mở khi khẩn cấp",
+      "misread": "No Entry On Peacetime"
+    },
+    "please-do-not-anything": {
+      "description": "Biển đa ngôn ngữ 物を置かないでください (“xin đừng đặt đồ”) làm rơi động từ trong tiếng Anh (“Please do not anything”) và viết nhầm 放 thành 奉 trong tiếng Hoa (請不要奉任何東西).",
+      "alt": "Biển trắng xanh có biểu tượng bàn tay dừng ghi 物を置かないでください, 請不要奉任何東西 và Please do not anything",
+      "intended": "Xin đừng đặt đồ ở đây",
+      "misread": "Please do not anything"
+    },
+    "wait-outside-a-noodle": {
+      "description": "Vạch chờ màu vàng trên sàn tách 一米线 (“vạch một mét”) trong 请在一米线外等候 thành 一 (“một”) + 米线 (“bún”), dịch thành “PLEASE WAIT OUTSIDE A NOODLE”.",
+      "alt": "Dải băng vàng trên sàn ghi 请在一米线外等候 và PLEASE WAIT OUTSIDE A NOODLE",
+      "intended": "Xin chờ ngoài vạch một mét",
+      "misread": "PLEASE WAIT OUTSIDE A NOODLE"
+    },
+    "sixi-roasted-husband": {
+      "description": "Thực đơn nhà hàng Trung Hoa viết món mì căn kho 四喜烤麸 thành 四喜烤夫 rồi dịch sát chữ thành “Sixi roasted husband” (“chồng nướng”).",
+      "alt": "Trang thực đơn có ảnh món mì căn kho ghi 四喜烤夫 và Sixi roasted husband",
+      "intended": "Mì căn kho Tứ Hỷ",
+      "misread": "Sixi roasted husband"
+    },
+    "live-life-to-drugs": {
+      "description": "Biển tuyên truyền phòng chống ma túy dịch 珍爱生命远离毒品 (“trân quý sinh mạng, tránh xa ma túy”) thành nghĩa ngược hẳn: “LIVE LIFE TO DRUGS”.",
+      "alt": "Tấm biển màu vàng trên tường ghi 珍爱生命远离毒品 và LIVE LIFE TO DRUGS",
+      "intended": "Trân quý sinh mạng, tránh xa ma túy",
+      "misread": "LIVE LIFE TO DRUGS"
     }
   },
   "sponsor": {

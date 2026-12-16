@@ -3998,5 +3998,205 @@
     "reading": null,
     "keywords": "Chinese English sign 严禁遛狗 It is forbidden to dog no dog walking translation",
     "number": 200
+  },
+  {
+    "id": "security-will-shoot",
+    "type": "notice",
+    "language": "japanese",
+    "kind": "typo",
+    "title": "警備が発砲します",
+    "titleLang": "ja",
+    "image": {
+      "src": "assets/security-will-shoot.jpg",
+      "href": "https://j-town.net/2023/10/01349423.html?p=all"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "J-TOWN NET",
+      "href": "https://j-town.net/2023/10/01349423.html?p=all"
+    },
+    "reading": "keibi ga happō shimasu",
+    "keywords": "Japanese notice 警備が発砲します 発報 発砲 security alarm shoot Kyoto typo homophone",
+    "number": 201
+  },
+  {
+    "id": "mythical-beast-alert",
+    "type": "notice",
+    "language": "japanese",
+    "kind": "typo",
+    "title": "幻獣警戒措置",
+    "titleLang": "ja",
+    "image": {
+      "src": "assets/mythical-beast-alert.jpg",
+      "href": "https://j-town.net/2021/03/23320630.html?p=all"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "J-TOWN NET",
+      "href": "https://j-town.net/2021/03/23320630.html?p=all"
+    },
+    "reading": "genjū keikai sochi",
+    "keywords": "Japanese notice 幻獣警戒措置 厳重警戒措置 Aichi Nagoya mythical beast strict alert typo homophone",
+    "number": 202
+  },
+  {
+    "id": "black-hair-and-cattle",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Japanese A5 black hair and cattle",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/black-hair-and-cattle.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=53598"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=53598"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 日本A5黑毛和牛 Japanese A5 black hair and cattle wagyu translation",
+    "number": 203
+  },
+  {
+    "id": "animal-colon",
+    "type": "packaging",
+    "language": "japanese",
+    "kind": "typo",
+    "title": "Animal Colon",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/animal-colon.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "reading": null,
+    "keywords": "Japanese English packaging アニマルコロン Animal Colon Animal Cologne car air freshener typo",
+    "number": 204
+  },
+  {
+    "id": "labatory",
+    "type": "sign",
+    "language": "japanese",
+    "kind": "typo",
+    "title": "LABATORY",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/labatory.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "reading": null,
+    "keywords": "Japanese English sign お手洗 LABATORY lavatory laboratory restroom typo",
+    "number": 205
+  },
+  {
+    "id": "no-entry-on-peacetime",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "No Entry On Peacetime",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/no-entry-on-peacetime.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=69716"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 非紧急情况请止步 No Entry On Peacetime emergency door translation",
+    "number": 206
+  },
+  {
+    "id": "please-do-not-anything",
+    "type": "sign",
+    "language": "japanese",
+    "kind": "translation",
+    "title": "Please do not anything",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/please-do-not-anything.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57685"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=57685"
+    },
+    "reading": null,
+    "keywords": "Japanese Chinese English sign 物を置かないでください 請不要奉任何東西 Please do not anything translation",
+    "number": 207
+  },
+  {
+    "id": "wait-outside-a-noodle",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "PLEASE WAIT OUTSIDE A NOODLE",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/wait-outside-a-noodle.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=49772"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=49772"
+    },
+    "reading": null,
+    "keywords": "Chinese English floor sign 请在一米线外等候 PLEASE WAIT OUTSIDE A NOODLE one-meter line rice noodle translation",
+    "number": 208
+  },
+  {
+    "id": "sixi-roasted-husband",
+    "type": "menu",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Sixi roasted husband",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/sixi-roasted-husband.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=41679"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=41679"
+    },
+    "reading": null,
+    "keywords": "Chinese English menu 四喜烤夫 四喜烤麸 Sixi roasted husband braised wheat gluten translation",
+    "number": 209
+  },
+  {
+    "id": "live-life-to-drugs",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "LIVE LIFE TO DRUGS",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/live-life-to-drugs.jpg",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=51845"
+    },
+    "credit": {
+      "role": "reported-by",
+      "label": "LANGUAGE LOG",
+      "href": "https://languagelog.ldc.upenn.edu/nll/?p=51845"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign 珍爱生命远离毒品 LIVE LIFE TO DRUGS cherish life stay away from drugs translation",
+    "number": 210
   }
 ]

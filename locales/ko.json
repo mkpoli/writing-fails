@@ -1334,6 +1334,66 @@
       "alt": "반려견 산책 금지 픽토그램 아래 '严禁遛狗'와 'It is forbidden to dog'이 적힌 금속판",
       "intended": "반려견 산책 금지",
       "misread": "It is forbidden to dog"
+    },
+    "security-will-shoot": {
+      "description": "교토의 직원 출입구 경고문에서 発報(경보 발동)가 동음이의어 発砲(발포)로 잘못 입력되어 ‘경비가 발포합니다’가 되었다.",
+      "alt": "노란 경고문에 警備が発砲します라고 적힌 사진",
+      "intended": "警備が発報します (경보가 울립니다)",
+      "misread": "警備が発砲します (경비가 발포합니다)"
+    },
+    "mythical-beast-alert": {
+      "description": "나고야 매장의 영업시간 안내문에서 厳重警戒措置(엄중 경계 조치)가 동음이의어 幻獣警戒措置(환수 경계 조치)로 잘못 변환되었다.",
+      "alt": "愛知県による幻獣警戒措置라고 적힌 일본어 영업시간 변경 안내문",
+      "intended": "厳重警戒措置 (엄중 경계 조치)",
+      "misread": "幻獣警戒措置 (환수 경계 조치)"
+    },
+    "black-hair-and-cattle": {
+      "description": "식당 안내판이 日本A5黑毛和牛(일본 A5 흑모 와규)를 직역하면서 和牛를 和(and)와 牛(cattle)로 끊어 ‘Japanese A5 black hair and cattle’로 옮겼다.",
+      "alt": "소고기 사진 옆에 日本A5黑毛和牛와 Japanese A5 black hair and cattle가 적힌 안내판",
+      "intended": "일본 A5 흑모 와규",
+      "misread": "Japanese A5 black hair and cattle"
+    },
+    "animal-colon": {
+      "description": "일본 차량용 방향제 アニマルコロン(Animal Cologne) 포장에서 Cologne이 ‘Animal Colon(동물의 결장)’으로 오기되었다.",
+      "alt": "アニマルコロン과 Animal Colon이 인쇄된 차량용 방향제 상자",
+      "intended": "Animal Cologne",
+      "misread": "Animal Colon"
+    },
+    "labatory": {
+      "description": "야외 화장실 안내판 お手洗에서 Lavatory와 Laboratory가 뒤섞여 ‘LABATORY’로 표기되었다.",
+      "alt": "빨간 화살표 위아래로 お手洗와 LABATORY가 적힌 표지판",
+      "intended": "LAVATORY",
+      "misread": "LABATORY"
+    },
+    "no-entry-on-peacetime": {
+      "description": "비상 유리문의 非紧急情况请止步(비상시 외 출입 금지)가 ‘No Entry On Peacetime(평시 출입 금지)’으로 번역되었다.",
+      "alt": "非紧急情况请止步와 No Entry On Peacetime이 붙은 유리문",
+      "intended": "비상시 외 출입 금지",
+      "misread": "No Entry On Peacetime"
+    },
+    "please-do-not-anything": {
+      "description": "物を置かないでください(물건을 두지 마세요) 다국어 표지판에서 영어는 동사가 빠져 ‘Please do not anything’이 되었고, 중국어도 放을 奉으로 잘못 써 請不要奉任何東西가 되었다.",
+      "alt": "物を置かないでください, 請不要奉任何東西, Please do not anything가 함께 적힌 표지판",
+      "intended": "물건을 두지 마세요",
+      "misread": "Please do not anything"
+    },
+    "wait-outside-a-noodle": {
+      "description": "바닥 대기선 스티커가 请在一米线外等候(1미터 선 밖에서 대기)의 一米线을 一(하나) + 米线(쌀국수)으로 해석해 ‘PLEASE WAIT OUTSIDE A NOODLE’로 번역했다.",
+      "alt": "바닥 노란 테이프에 请在一米线外等候와 PLEASE WAIT OUTSIDE A NOODLE가 적힌 사진",
+      "intended": "1미터 선 밖에서 대기하세요",
+      "misread": "PLEASE WAIT OUTSIDE A NOODLE"
+    },
+    "sixi-roasted-husband": {
+      "description": "중식당 메뉴가 밀글루텐 요리 四喜烤麸를 四喜烤夫로 표기하고 ‘Sixi roasted husband(구운 남편)’로 직역했다.",
+      "alt": "四喜烤夫와 Sixi roasted husband가 적힌 중국 식당 메뉴판",
+      "intended": "사희고부(밀글루텐 조림)",
+      "misread": "Sixi roasted husband"
+    },
+    "live-life-to-drugs": {
+      "description": "마약 예방 표어 珍爱生命远离毒品(생명을 아끼고 마약을 멀리하자)이 정반대 뜻인 ‘LIVE LIFE TO DRUGS’로 번역되었다.",
+      "alt": "벽면 금색 명판에 珍爱生命远离毒品과 LIVE LIFE TO DRUGS가 적힌 사진",
+      "intended": "생명을 아끼고 마약을 멀리하자",
+      "misread": "LIVE LIFE TO DRUGS"
     }
   },
   "sponsor": {
