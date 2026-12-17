@@ -17,6 +17,7 @@ const locales = [
 ]
 
 const galleryLocales = new Set(['ja', 'zh-Hans', 'zh-Hant', 'ko'])
+const atlasLocales = new Set(['en', 'ja', 'zh-Hans', 'zh-Hant', 'ko', 'vi'])
 
 const kindKeys = ['direction', 'layout', 'flipped', 'assembly', 'lookalike', 'typo', 'wording', 'unfamiliar', 'translation', 'conversion', 'damage']
 const langOrder = ['korean', 'chinese', 'japanese', 'english', 'french', 'spanish', 'german', 'italian', 'portuguese', 'thai', 'georgian', 'russian', 'ukrainian', 'vietnamese', 'hebrew', 'arabic', 'indonesian', 'hindi', 'welsh', 'other']
@@ -364,7 +365,7 @@ ${entries.map(entry => card(entry, locale, descriptions)).join('\n')}
 <p class="empty" hidden>${esc(t(code, 'empty'))}</p>
 </section>
 </main>
-<nav class="related" aria-label="${esc(t(code, 'footer.related'))}"><h2>${esc(t(code, 'footer.related'))}</h2><a href="https://glyphatlas.org/${code}">${esc(t(code, 'footer.atlas'))} ↗</a><a href="https://rare.glyphatlas.org/${code}">${esc(t(code, 'footer.compendium'))} ↗</a><a href="https://moji.mkpo.li/${galleryLocales.has(code) ? `${code}/` : ''}">${esc(t(code, 'footer.gallery'))} ↗</a><a href="https://chat.glyphatlas.org/#/room/#writing-fails:glyphatlas.org">${esc(t(code, 'footer.chat'))} ↗</a></nav>
+<nav class="related" aria-label="${esc(t(code, 'footer.related'))}"><h2>${esc(t(code, 'footer.related'))}</h2><a href="https://glyphatlas.org/${code}">${esc(t(code, 'footer.atlas'))} ↗</a><a href="https://rare.glyphatlas.org/${code}">${esc(t(code, 'footer.compendium'))} ↗</a><a href="https://moji.mkpo.li/${galleryLocales.has(code) ? `${code}/` : ''}">${esc(t(code, 'footer.gallery'))} ↗</a><a href="https://chat.glyphatlas.org/#/room/#writing-fails:glyphatlas.org">${esc(t(code, 'footer.chat'))} ↗</a><a href="https://glyphatlas.org/${atlasLocales.has(code) ? code : 'en'}/contact">集字淵藪｜Glyphotheca ↗</a></nav>
 <footer><span>${format(esc(t(code, 'footer.license')), { cc0: '<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>' })}</span><a class="footer-brand" href="#top">${footerBrand}</a><span></span><a href="#top">${esc(t(code, 'footer.backToTop'))}</a></footer>
 ${sponsorDialog(code, prefix)}
 <script src="${prefix}script.js"></script>
