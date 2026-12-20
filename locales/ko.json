@@ -1490,6 +1490,12 @@
       "alt": "파스타 사진 아래 车打芝士腌肉蘑菇面과 The car hit cheese bacon mushroom face가 적힌 메뉴판",
       "intended": "체다 치즈 베이컨 버섯 면",
       "misread": "The car hit cheese bacon mushroom face"
+    },
+    "fii-whxu-tafd": {
+      "description": "만리장성 경고 표지판이 ‘未修缮长城’(미복원 장성)의 영문 병기 자리에 오필86 입력 코드 fii(未), whxu(修缮), tafd(长城)를 그대로 적어 ‘Fii Whxu Tafd’로 표기했고, 아래 ‘禁止攀登’(등반 금지)은 ‘Debar Clamber’로 옮겼다.",
+      "alt": "풀숲에 덮인 장성 유적 앞의 흰색 경고 표지판에 ‘未修缮长城’, ‘Fii Whxu Tafd’, ‘禁止攀登’, ‘Debar Clamber’가 적힌 모습",
+      "intended": "미복원 장성",
+      "misread": "Fii Whxu Tafd"
     }
   },
   "sponsor": {

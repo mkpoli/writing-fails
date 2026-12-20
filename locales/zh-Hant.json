@@ -1490,6 +1490,12 @@
       "alt": "餐廳菜單展示奶油義大利麵，下方寫著「车打芝士腌肉蘑菇面」與The car hit cheese bacon mushroom face",
       "intended": "切達起司培根蘑菇麵",
       "misread": "The car hit cheese bacon mushroom face"
+    },
+    "fii-whxu-tafd": {
+      "description": "長城警示牌把「未修缮长城」的86版五筆編碼fii（未）、whxu（修缮）、tafd（长城）當成英文印成「Fii Whxu Tafd」，下方「禁止攀登」也生硬譯作「Debar Clamber」。",
+      "alt": "荒草與殘牆旁的白底金屬警示牌，寫著「未修缮长城」「Fii Whxu Tafd」「禁止攀登」「Debar Clamber」",
+      "intended": "未修繕長城",
+      "misread": "Fii Whxu Tafd"
     }
   },
   "sponsor": {

@@ -4518,5 +4518,25 @@
     "reading": null,
     "keywords": "Chinese English menu 车打芝士腌肉蘑菇面 The car hit cheese bacon mushroom face cheddar noodles translation",
     "number": 226
+  },
+  {
+    "id": "fii-whxu-tafd",
+    "type": "sign",
+    "language": "chinese",
+    "kind": "translation",
+    "title": "Fii Whxu Tafd",
+    "titleLang": "en",
+    "image": {
+      "src": "assets/fii-whxu-tafd.jpg",
+      "href": "https://x.com/gyankotsu/status/2134597532739138009"
+    },
+    "credit": {
+      "role": "spotted-by",
+      "label": "@GYANKOTSU",
+      "href": "https://x.com/gyankotsu/status/2134597532739138009"
+    },
+    "reading": null,
+    "keywords": "Chinese English sign Great Wall 未修缮长城 禁止攀登 Fii Whxu Tafd Debar Clamber Wubi Wubi86 五笔 translation",
+    "number": 227
   }
 ]
