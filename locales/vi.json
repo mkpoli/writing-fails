@@ -1490,6 +1490,12 @@
       "alt": "Trang thực đơn có ảnh đĩa mì ghi 车打芝士腌肉蘑菇面 và The car hit cheese bacon mushroom face",
       "intended": "Mì nấm thịt xông khói phô mai Cheddar",
       "misread": "The car hit cheese bacon mushroom face"
+    },
+    "fii-whxu-tafd": {
+      "description": "Biển cảnh báo tại Vạn Lý Trường Thành in mã gõ Ngũ Bút 86 của 未修缮长城 (“Trường Thành chưa tu sửa”)—fii (未), whxu (修缮), tafd (长城)—vào vị trí tiếng Anh thành “Fii Whxu Tafd”, bên dưới còn dịch 禁止攀登 (“cấm trèo”) thành “Debar Clamber”.",
+      "alt": "Biển cảnh báo kim loại màu trắng trước đoạn Trường Thành phủ đầy cây cỏ, ghi 未修缮长城, Fii Whxu Tafd, 禁止攀登 và Debar Clamber",
+      "intended": "Trường Thành chưa tu sửa",
+      "misread": "Fii Whxu Tafd"
     }
   },
   "sponsor": {

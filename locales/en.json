@@ -1490,6 +1490,12 @@
       "alt": "A restaurant menu item showing creamy pasta labeled 车打芝士腌肉蘑菇面 and The car hit cheese bacon mushroom face",
       "intended": "Cheddar cheese bacon mushroom noodles",
       "misread": "The car hit cheese bacon mushroom face"
+    },
+    "fii-whxu-tafd": {
+      "description": "A Great Wall warning sign prints the Wubi86 input codes for 未修缮长城 (“unrestored Great Wall”)—fii (未), whxu (修缮), tafd (长城)—as the English gloss “Fii Whxu Tafd,” above “Debar Clamber” for 禁止攀登 (“no climbing”).",
+      "alt": "A white metal warning sign beside overgrown stone ruins of the Great Wall reading 未修缮长城, Fii Whxu Tafd, 禁止攀登, and Debar Clamber",
+      "intended": "Unrestored Great Wall",
+      "misread": "Fii Whxu Tafd"
     }
   },
   "sponsor": {

@@ -2392,5 +2392,30 @@
       "lang": "zh-Hans",
       "occurrence": 1
     }
+  ],
+  "fii-whxu-tafd": [
+    {
+      "text": "未修缮长城",
+      "lang": "zh-Hans"
+    },
+    {
+      "text": "未",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "修缮",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "长城",
+      "lang": "zh-Hans",
+      "occurrence": 1
+    },
+    {
+      "text": "禁止攀登",
+      "lang": "zh-Hans"
+    }
   ]
 }

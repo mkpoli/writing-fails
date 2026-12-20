@@ -1490,6 +1490,12 @@
       "alt": "パスタ写真の下に「车打芝士腌肉蘑菇面」とThe car hit cheese bacon mushroom faceと書かれたメニュー",
       "intended": "チェダーチーズ・ベーコン・マッシュルーム麺",
       "misread": "The car hit cheese bacon mushroom face"
+    },
+    "fii-whxu-tafd": {
+      "description": "万里の長城の警告看板が、「未修缮长城（未修復の長城）」の英語訳の欄に五筆86型の入力コードfii（未）・whxu（修缮）・tafd（长城）をそのまま載せて「Fii Whxu Tafd」とし、下の「禁止攀登（登攀禁止）」も「Debar Clamber」と訳している。",
+      "alt": "草木に覆われた長城の石垣の前に立つ白い警告看板。「未修缮长城」「Fii Whxu Tafd」「禁止攀登」「Debar Clamber」と書かれている",
+      "intended": "未修復の長城",
+      "misread": "Fii Whxu Tafd"
     }
   },
   "sponsor": {
